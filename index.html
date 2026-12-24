@@ -846,7 +846,7 @@
 
     /* ================= 数据加载（仅一次） ================= */
     document.addEventListener('DOMContentLoaded', () => {
-      fetch('https://www.meowtool.com/miaonav/api/pintree.php?lang=zh_CN')
+      fetch('json/pintree.json')
         .then(response => response.json())
         .then(data => {
           document.getElementById('loading-spinner').style.display = 'none';

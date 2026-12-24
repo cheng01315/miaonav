@@ -1397,7 +1397,7 @@
             "type": "link",
             "addDate": 1796582844608,
             "title": "Pangdonglai Live Crowd",
-            "icon": "assets/logo/pdl.aiforce.cloud.jpg",
+            "icon": "assets/logo/pdl.aiforce.cloud.png",
             "url": "https://pdl.aiforce.cloud/app/app_4jrry97a2t7bg",
             "description": "Check real-time crowd levels at Pangdonglai stores"
           },
@@ -1491,7 +1491,7 @@
             "type": "link",
             "addDate": 1796584943249,
             "title": "Bailing API",
-            "icon": "assets/logo/api.brtl.cn.ico",
+            "icon": "assets/logo/api.brtl.cn.png",
             "url": "https://api.brtl.cn",
             "description": "A one-stop API interface service platform, with a massive number of interface supporting online documents and debugging, supported by a distributed architecture, and 7 × 24 technical support for developers to access."
           },
@@ -1514,7 +1514,7 @@
             "type": "link",
             "addDate": 1796584943341,
             "title": "Wuming API",
-            "icon": "assets/logo/jkapi.com.ico",
+            "icon": "assets/logo/jkapi.com.png",
             "url": "https://jkapi.com",
             "description": "A free and convenient API platform, covering webmaster tools, IP and phone number ownership, daily life queries, and image and video interfaces."
           }
@@ -2109,7 +2109,7 @@
             "type": "link",
             "addDate": 1796585308637,
             "title": "MixVoice Voice Cloning",
-            "icon": "assets/logo/aiclonevoicefree.com.ico",
+            "icon": "assets/logo/aiclonevoicefree.com.png",
             "url": "https://aiclonevoicefree.com/zh",
             "description": "Free online AI sound cloning, no registration required for trial listening, with options for original sound, emotion, or language skipping generation effects."
           }
@@ -2870,7 +2870,7 @@
             "type": "link",
             "addDate": 1796586039976,
             "title": "Moely",
-            "icon": "assets/logo/www.moely.link.ico",
+            "icon": "assets/logo/www.moely.link.png",
             "url": "https://www.moely.link/",
             "description": "Cute anime beauty map and wallpaper station"
           },
@@ -2878,7 +2878,7 @@
             "type": "link",
             "addDate": 1796586039998,
             "title": "Yuanqi Desktop",
-            "icon": "assets/logo/desk.duba.com.ico",
+            "icon": "assets/logo/desk.duba.com.png",
             "url": "https://desk.duba.com/",
             "description": "Dynamic Wallpaper and Desktop Beautification Tools"
           },
@@ -2886,7 +2886,7 @@
             "type": "link",
             "addDate": 1796586040071,
             "title": "Tooopen Gallery",
-            "icon": "assets/logo/desk.tooopen.com.ico",
+            "icon": "assets/logo/desk.tooopen.com.png",
             "url": "https://desk.tooopen.com/",
             "description": "High definition mobile wallpaper and beautiful picture download"
           },
@@ -2894,7 +2894,7 @@
             "type": "link",
             "addDate": 1796586040094,
             "title": "Baozang Gallery",
-            "icon": "assets/logo/www.baozangtuku.com.ico",
+            "icon": "assets/logo/www.baozangtuku.com.png",
             "url": "https://www.baozangtuku.com/",
             "description": "Commercial images and 4K wallpapers without watermarks"
           }
@@ -2925,7 +2925,7 @@
             "type": "link",
             "addDate": 1796586039288,
             "title": "Hexo",
-            "icon": "assets/logo/hexo.io.ico",
+            "icon": "assets/logo/hexo.io.png",
             "url": "https://hexo.io/zh-cn/",
             "description": "A static blog generation framework based on Node.js"
           },
@@ -3112,7 +3112,7 @@
             "type": "link",
             "addDate": 1796580795746,
             "title": "V2EX",
-            "icon": "assets/logo/www.v2ex.com.jpg",
+            "icon": "assets/logo/www.v2ex.com.png",
             "url": "https://www.v2ex.com",
             "description": "Community for programmers and geeks to share and discuss"
           },
@@ -3512,7 +3512,7 @@
             "type": "link",
             "addDate": 1796586041220,
             "title": "Panda Search Nav",
-            "icon": "assets/logo/xmsoushu.com.ico",
+            "icon": "assets/logo/xmsoushu.com.png",
             "url": "https://xmsoushu.com/",
             "description": "E-book and Learning Resource Aggregation Search Navigation"
           }
@@ -3566,7 +3566,7 @@
             "type": "link",
             "addDate": 1796586041357,
             "title": "AniFun",
-            "icon": "assets/logo/anifun.cn.jpg",
+            "icon": "assets/logo/anifun.cn.png",
             "url": "https://anifun.cn/",
             "description": "Anime and ACG Resource Navigation"
           }
@@ -3796,7 +3796,7 @@
             "type": "link",
             "addDate": 1796582215844,
             "title": "GeekTyper",
-            "icon": "assets/logo/geektyper.com.jpg",
+            "icon": "assets/logo/geektyper.com.png",
             "url": "https://geektyper.com",
             "description": "Turn your desktop into a movie-style hacker screen"
           }
