@@ -368,28 +368,49 @@
     position: relative;
   }
 
+  /* 标签滚动容器：细滚动条 + 鼠标拖拽 + 滚轮横滚，不加遮罩、不加箭头 */
   .mn-tags {
     display: flex;
     gap: 0.5rem;
     overflow-x: auto;
+    overflow-y: hidden;
     flex: 1;
     min-width: 0;
-    -ms-overflow-style: none;
-    scrollbar-width: none;
-    /* 渐变边缘提示可滚动 */
-    mask-image: linear-gradient(to right, black 85%, transparent 100%);
-    -webkit-mask-image: linear-gradient(to right, black 85%, transparent 100%);
-    padding: 0.25rem 0;
+    padding: 0.25rem 0 0.5rem;
+    scrollbar-width: thin;
+    scrollbar-color: rgb(203 213 225) transparent;
+    overscroll-behavior-x: contain;
+    cursor: grab;
+  }
+
+  .mn-tags.dragging {
+    cursor: grabbing;
+    user-select: none;
   }
 
   .mn-tags::-webkit-scrollbar {
-    display: none;
+    height: 5px;
   }
 
-  /* 滚动后左侧渐变（JS 动态添加 .scroll-left） */
-  .mn-tags.scroll-left {
-    mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
-    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+  .mn-tags::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .mn-tags::-webkit-scrollbar-thumb {
+    background: rgb(203 213 225);
+    border-radius: 9999px;
+  }
+
+  .mn-tags::-webkit-scrollbar-thumb:hover {
+    background: rgb(148 163 184);
+  }
+
+  .dark .mn-tags {
+    scrollbar-color: rgb(75 85 99) transparent;
+  }
+
+  .dark .mn-tags::-webkit-scrollbar-thumb {
+    background: rgb(75 85 99);
   }
 
   .mn-tag {
@@ -434,7 +455,7 @@
     color: #ffffff;
   }
 
-  /* ---- 三级联动标签行（横向滚动） ---- */
+  /* ---- 三级联动标签行（与二级共用滚动条+拖拽） ---- */
   .mn-subtags-row {
     max-height: 0;
     overflow: hidden;
@@ -445,24 +466,6 @@
     max-height: none;
     overflow: visible;
     margin-bottom: 0.875rem;
-  }
-
-  .mn-subtags-row.open .mn-tags {
-    overflow-x: auto;
-    -ms-overflow-style: none;
-    scrollbar-width: none;
-    mask-image: linear-gradient(to right, black 85%, transparent 100%);
-    -webkit-mask-image: linear-gradient(to right, black 85%, transparent 100%);
-    padding: 0.25rem 0;
-  }
-
-  .mn-subtags-row.open .mn-tags.scroll-left {
-    mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
-    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
-  }
-
-  .mn-subtags-row.open .mn-tags::-webkit-scrollbar {
-    display: none;
   }
 
   .mn-subtags-row .mn-tag {

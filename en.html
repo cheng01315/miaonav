@@ -407,7 +407,7 @@
       });
 
       initSectionObserver();
-      bindTagScrollHints();
+      bindTagScrollDrag();
     }
 
     function buildCategorySection(cat, index) {
@@ -493,9 +493,8 @@
           subTagsBox.appendChild(btn);
         });
         subRow.classList.add('open');
-        if (subTagsBox.dataset.hintBound) {
-          subTagsBox.classList.toggle('scroll-left', subTagsBox.scrollLeft > 4);
-        }
+        // 三级标签是动态渲染的，补绑拖拽/滚轮
+        bindTagScrollDrag();
       }
 
       // 二级标签
@@ -523,16 +522,49 @@
       return section;
     }
 
-    /* ================= 标签行滚动边缘提示 ================= */
-    function bindTagScrollHints() {
+    /* ================= 标签行：鼠标拖拽 + 竖向滚轮横滚 ================= */
+    function bindTagScrollDrag() {
       document.querySelectorAll('.mn-tags').forEach(box => {
-        if (box.dataset.hintBound) return;
-        box.dataset.hintBound = '1';
-        const update = () => {
-          box.classList.toggle('scroll-left', box.scrollLeft > 4);
-        };
-        box.addEventListener('scroll', update, { passive: true });
-        update();
+        if (box.dataset.dragBound) return;
+        box.dataset.dragBound = '1';
+        let down = false, moved = false, startX = 0, startLeft = 0;
+        box.addEventListener('mousedown', e => {
+          if (e.button !== 0) return;
+          down = true;
+          moved = false;
+          startX = e.pageX;
+          startLeft = box.scrollLeft;
+        });
+        window.addEventListener('mousemove', e => {
+          if (!down) return;
+          const dx = e.pageX - startX;
+          if (Math.abs(dx) > 5) {
+            moved = true;
+            box.classList.add('dragging');
+            box.scrollLeft = startLeft - dx;
+          }
+        });
+        window.addEventListener('mouseup', () => {
+          if (!down) return;
+          down = false;
+          box.classList.remove('dragging');
+        });
+        // 拖拽结束后抑制误触点击
+        box.addEventListener('click', e => {
+          if (moved) {
+            e.preventDefault();
+            e.stopPropagation();
+            moved = false;
+          }
+        }, true);
+        // 竖向滚轮在可横滚时转为横向滚动
+        box.addEventListener('wheel', e => {
+          if (box.scrollWidth <= box.clientWidth) return;
+          if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+            e.preventDefault();
+            box.scrollLeft += e.deltaY;
+          }
+        }, { passive: false });
       });
     }
 
