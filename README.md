@@ -5,7 +5,7 @@
 一个由浏览器书签生成的静态「精选工具网站导航页」，支持分类平铺、标签联动筛选、暗色模式、中英双语，并附带一个桌面可视化编辑工具。
 
 - 🌐 无英语分页版本：**https://github.com/cheng01315/miaonav/tree/v1.01_miaonav**
-- 🌐 在线演示：**https://www.meowtool.com/miaonav**
+- 🌐 在线演示：**https://chipper-phoenix-fb6332.netlify.app/**
 - 🍴 派生自：[Pintree `pintree-old-pages` 分支](https://github.com/Pintree-io/pintree/tree/pintree-old-pages)
 - ✍️ 作者：Cheng
 
