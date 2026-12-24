@@ -365,6 +365,7 @@
     align-items: center;
     gap: 0.75rem;
     margin-bottom: 0.875rem;
+    position: relative;
   }
 
   .mn-tags {
@@ -375,10 +376,20 @@
     min-width: 0;
     -ms-overflow-style: none;
     scrollbar-width: none;
+    /* 渐变边缘提示可滚动 */
+    mask-image: linear-gradient(to right, black 85%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, black 85%, transparent 100%);
+    padding: 0.25rem 0;
   }
 
   .mn-tags::-webkit-scrollbar {
     display: none;
+  }
+
+  /* 滚动后左侧渐变（JS 动态添加 .scroll-left） */
+  .mn-tags.scroll-left {
+    mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
   }
 
   .mn-tag {
@@ -423,7 +434,7 @@
     color: #ffffff;
   }
 
-  /* ---- 三级联动标签行（展开动画） ---- */
+  /* ---- 三级联动标签行（横向滚动） ---- */
   .mn-subtags-row {
     max-height: 0;
     overflow: hidden;
@@ -431,8 +442,27 @@
   }
 
   .mn-subtags-row.open {
-    max-height: 3.25rem;
+    max-height: none;
+    overflow: visible;
     margin-bottom: 0.875rem;
+  }
+
+  .mn-subtags-row.open .mn-tags {
+    overflow-x: auto;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    mask-image: linear-gradient(to right, black 85%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, black 85%, transparent 100%);
+    padding: 0.25rem 0;
+  }
+
+  .mn-subtags-row.open .mn-tags.scroll-left {
+    mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+  }
+
+  .mn-subtags-row.open .mn-tags::-webkit-scrollbar {
+    display: none;
   }
 
   .mn-subtags-row .mn-tag {

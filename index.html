@@ -416,6 +416,7 @@
       });
 
       initSectionObserver();
+      bindTagScrollHints();
     }
 
     function buildCategorySection(cat, index) {
@@ -501,6 +502,10 @@
           subTagsBox.appendChild(btn);
         });
         subRow.classList.add('open');
+        // 重新绑定滚动提示（内容已更新）
+        if (subTagsBox.dataset.hintBound) {
+          subTagsBox.classList.toggle('scroll-left', subTagsBox.scrollLeft > 4);
+        }
       }
 
       // 二级标签
@@ -526,6 +531,19 @@
 
       renderGrid();
       return section;
+    }
+
+    /* ================= 标签行滚动边缘提示 ================= */
+    function bindTagScrollHints() {
+      document.querySelectorAll('.mn-tags').forEach(box => {
+        if (box.dataset.hintBound) return;
+        box.dataset.hintBound = '1';
+        const update = () => {
+          box.classList.toggle('scroll-left', box.scrollLeft > 4);
+        };
+        box.addEventListener('scroll', update, { passive: true });
+        update();
+      });
     }
 
     /* ================= 滚动联动高亮 ================= */
