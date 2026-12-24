@@ -3,73 +3,106 @@
     "type": "folder",
     "addDate": 1718526478000,
     "title": "search tool",
-    "emoji": "🔍",
     "children": [
       {
         "type": "link",
-        "addDate": 1718526478001,
-        "title": "Felo",
-        "icon": "assets/logo/felo.ai.png",
-        "url": "https://felo.ai/search",
-        "description": "Intelligent search platform based on artificial intelligence technology"
-      },
-      {
-        "type": "link",
-        "addDate": 1718526478002,
-        "title": "Perplexity",
-        "icon": "assets/logo/www.perplexity.ai.png",
-        "url": "https://www.perplexity.ai/",
-        "description": "AI search engine/AI Q&A platform"
+        "addDate": 1792163954248,
+        "title": "17so Search",
+        "icon": "https://www.meowtool.com/miaonav/assets/logo/www.17so.cn.png",
+        "url": "https://www.17so.cn/",
+        "description": "17so is a free multi-engine aggregation search tool: type a keyword once to search Google, Baidu, Bing and more at the same time, and sync the query to AI assistants such as ChatGPT and DeepSeek."
       },
       {
         "type": "link",
         "addDate": 1718526478003,
         "title": "Search 123",
-        "icon": "assets/logo/sousuo123.com.png",
+        "icon": "https://www.meowtool.com/miaonav/assets/logo/sousuo123.com.png",
         "url": "https://sousuo123.com/",
         "description": "Easily search for resources across the internet and quickly locate the information and content you need."
+      },
+      {
+        "type": "link",
+        "addDate": 1718526478005,
+        "title": "Secret Tower AI Search",
+        "icon": "https://www.meowtool.com/miaonav/assets/logo/metaso.cn.png",
+        "url": "https://metaso.cn/",
+        "description": "Mita AI Search is a new generation intelligent search engine developed by Mita Technology."
+      },
+      {
+        "type": "link",
+        "addDate": 1718526478007,
+        "title": "Insect Tribe Quick Search",
+        "icon": "https://www.meowtool.com/miaonav/assets/logo/search.chongbuluo.com.png",
+        "url": "https://search.chongbuluo.com/",
+        "description": "Worm Tribe Quick Search is a professional aggregation search navigation platform aimed at providing users with efficient and convenient one-stop information retrieval services."
+      },
+      {
+        "type": "link",
+        "addDate": 1718526478008,
+        "title": "Flower Cat Search",
+        "icon": "https://www.meowtool.com/miaonav/assets/logo/s.huamaodh.com.png",
+        "url": "https://s.huamaodh.com/",
+        "description": "Huamao Search is an online search platform that focuses on massive data retrieval and intelligent information aggregation."
       }
-    ]
+    ],
+    "emoji": "🔍"
   },
   {
     "type": "folder",
     "addDate": 1718526478014,
     "title": "Utility tools",
-    "emoji": "🛠️",
     "children": [
       {
         "type": "folder",
         "addDate": 1718526478015,
-        "title": "format conversion",
+        "title": "Format conversion",
         "children": [
           {
             "type": "folder",
             "addDate": 1718526478016,
-            "title": "Universal Conversion",
+            "title": "General Conversion",
             "children": [
               {
                 "type": "link",
                 "addDate": 1718526478017,
                 "title": "Convertio",
-                "icon": "assets/logo/convertio.co.png",
-                "url": "https://convertio.co/zh/",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/convertio.co.png",
+                "url": "https://convertio.co/",
+                "langUrl": "https://convertio.co/",
                 "description": "Convertio is a powerful online file format conversion tool"
               },
               {
                 "type": "link",
-                "addDate": 1718526478018,
-                "title": "Covert2",
-                "icon": "assets/logo/convert2.cn.png",
-                "url": "https://convert2.cn/",
-                "description": "Covert2 is an online tool platform dedicated to file format conversion"
+                "addDate": 1718526478025,
+                "title": "ImageMatrix",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/imagematrix.net.png",
+                "url": "https://imagematrix.net/en",
+                "langUrl": "https://imagematrix.net/en",
+                "description": "ImageMatrix is a free online all-in-one format converter that focuses on one click format conversion of images, videos, and documents."
               },
               {
                 "type": "link",
                 "addDate": 1718526478019,
                 "title": "File conversion tool",
-                "icon": "assets/logo/cdkm.com.png",
-                "url": "https://cdkm.com/cn/",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/cdkm.com.png",
+                "url": "https://cdkm.com/",
                 "description": "A website for converting multiple file formats"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478021,
+                "title": "Converter Factory",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/converterfactory.com.png",
+                "url": "https://converterfactory.com/",
+                "description": "Converter Factory is a professional online file format conversion platform"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478024,
+                "title": "AConvert",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.aconvert.com.png",
+                "url": "https://www.aconvert.com/",
+                "description": "AConvert is a comprehensive and user-friendly online document and multimedia file conversion platform."
               }
             ]
           },
@@ -82,25 +115,94 @@
                 "type": "link",
                 "addDate": 1718526478031,
                 "title": "JinaConvert",
-                "icon": "assets/logo/jinaconvert.com.png",
-                "url": "https://jinaconvert.com/cn/index.php",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/jinaconvert.com.png",
+                "url": "https://jinaconvert.com/",
+                "langUrl": "https://jinaconvert.com/",
                 "description": "JinaConvert is a professional tool dedicated to online image format conversion."
               },
               {
                 "type": "link",
                 "addDate": 1718526478032,
                 "title": "Image format conversion",
-                "icon": "assets/logo/omnifile.co.png",
-                "url": "https://omnifile.co/zh-cn/",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/omnifile.co.png",
+                "url": "https://omnifile.co/",
+                "langUrl": "https://omnifile.co/",
                 "description": "OmniFile is a free and universal image converter that runs entirely on the browser side"
               },
               {
                 "type": "link",
-                "addDate": 1718526478033,
-                "title": "SVG Converter",
-                "icon": "assets/logo/svgconverter.com.png",
-                "url": "https://svgconverter.com/zh/",
-                "description": "SVG Converter is an online tool platform dedicated to converting vector graphics formats."
+                "addDate": 1718526478034,
+                "title": "Vectorizer.com",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/vectorizer.com.png",
+                "url": "https://vectorizer.com/",
+                "langUrl": "https://vectorizer.com/",
+                "description": "Vectorizer.com is a professional online image format conversion tool"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478036,
+                "title": "ImageToSTL Photo to 3D",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/imagetostl.im.png",
+                "url": "https://imagetostl.im/",
+                "description": "One photo → a textured 3D model you can print"
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1718526478037,
+            "title": "Other conversion tools",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478040,
+                "title": "URL to other files",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.urltoany.com.png",
+                "url": "https://urltoany.com/",
+                "langUrl": "https://urltoany.com/",
+                "description": "Convert webpage URLs to various commonly used file formats"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478046,
+                "title": "Markdown To Word",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/markdowntoword.io.png",
+                "url": "https://markdowntoword.io",
+                "langUrl": "https://markdowntoword.io",
+                "description": "Efficiently and accurately convert Markdown formatted documents into Microsoft Word documents."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478047,
+                "title": "Online ipynb to PDF tool",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/ipynb2pdf.org.png",
+                "url": "https://ipynb2pdf.org",
+                "langUrl": "https://ipynb2pdf.org",
+                "description": "Quickly convert your. ipynb file to a clean and well formatted PDF"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478045,
+                "title": "Markdown to Word",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/mdtoword.org.png",
+                "url": "https://mdtoword.org/",
+                "description": "Easily convert Markdown documents to Word format, supporting online editing and batch processing."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478048,
+                "title": "NBLM2PPTX",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/github.com.png",
+                "url": "https://github.com/laihenyi/NBLM2PPTX",
+                "description": "NBLM2PPTX utilizes Gemini AI to convert PDF/images into editable PPTX presentations with separated text and background images."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478346,
+                "title": "ePub Converter",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/v.magiconch.com.png",
+                "url": "https://v.magiconch.com/epub-transform",
+                "description": "Easily convert e-books between traditional and simplified Chinese."
               }
             ]
           }
@@ -113,37 +215,1318 @@
         "children": [
           {
             "type": "link",
-            "addDate": 1718526478050,
-            "title": "Image/PDF compression",
-            "icon": "assets/logo/docsmall.com.png",
-            "url": "https://docsmall.com/",
-            "description": "The main functions include: image compression, GIF compression, PDF compression, PDF merging, and PDF segmentation."
-          },
-          {
-            "type": "link",
-            "addDate": 1718526478051,
-            "title": "PDFREAL",
-            "icon": "assets/logo/pdfreal.com.png",
-            "url": "https://pdfreal.com/",
-            "description": "PDFREAL is an online tool platform dedicated to PDF document processing"
-          },
-          {
-            "type": "link",
             "addDate": 1718526478052,
             "title": "PDF24 Tools",
-            "icon": "assets/logo/tools.pdf24.org.png",
-            "url": "https://tools.pdf24.org/zh/",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/tools.pdf24.org.png",
+            "url": "https://tools.pdf24.org/",
             "description": "PDF24 Tools is a comprehensive and completely free online PDF processing toolkit."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478054,
+            "title": "iLovePDF",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.ilovepdf.com.png",
+            "url": "https://www.ilovepdf.com/",
+            "description": "ILovePDF is a comprehensive and user-friendly online PDF processing tool platform."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478055,
+            "title": "i2PDF",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.i2pdf.com.png",
+            "url": "https://www.i2pdf.com/",
+            "description": "I2PDF is an online tool platform dedicated to PDF file processing and format conversion."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478065,
+            "title": "PDF Candy",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/pdfcandy.com.png",
+            "url": "https://pdfcandy.com/",
+            "description": "PDF Candy is a comprehensive online PDF processing toolkit"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478063,
+            "title": "PDF2GO",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.pdf2go.com.png",
+            "url": "https://www.pdf2go.com/",
+            "description": "PDF2GO is a comprehensive and user-friendly online PDF processing platform."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478068,
+        "title": "image processing",
+        "children": [
+          {
+            "type": "folder",
+            "addDate": 1718526478069,
+            "title": "image editing",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478377,
+                "title": "Invert-colors",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/invert-colors.com.png",
+                "url": "https://invert-colors.com/",
+                "langUrl": "https://invert-colors.com/",
+                "description": "Free online one click batch reversal of image and video colors, protecting privacy and completely free to use."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478073,
+                "title": "imagesTool",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/imagestool.com.png",
+                "url": "https://imagestool.com/",
+                "langUrl": "https://imagestool.com/",
+                "description": "One click online image editing, supporting practical functions such as format conversion, compression, and cropping."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478070,
+                "title": "Nano Banana",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/bananai.io.png",
+                "url": "https://bananai.io/",
+                "description": "Use Nano Banana, Nano Banana 2, and Nano Banana Pro for AI image editing, photo generation, and video creation — all in one free platform. Edit, gener"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478071,
+                "title": "Image Translator AI",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.imagetranslatorai.app.png",
+                "url": "https://www.imagetranslatorai.app/",
+                "description": "One click translation of images and text, accurately maintaining the original layout and layout"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478072,
+                "title": "Online image processing tool",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.iloveimg.com.png",
+                "url": "https://www.iloveimg.com/",
+                "description": "One click online editing, compression, and conversion of images, simple and efficient."
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1718526478086,
+            "title": "image compression",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478089,
+                "title": "Image compression optimization",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/picsmaller.com.png",
+                "url": "https://picsmaller.com/en-US/",
+                "langUrl": "https://picsmaller.com/en-US/",
+                "description": "Tuxiaoxiao is a professional tool platform dedicated to online image compression and optimization."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478091,
+                "title": "Online image optimizer",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/imagecompressor.com.png",
+                "url": "https://imagecompressor.com/",
+                "langUrl": "https://imagecompressor.com/",
+                "description": "Free online image compression, intelligent optimization without distortion, easy to improve loading speed."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478092,
+                "title": "Online image compression tool",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/tinypng.com.png",
+                "url": "https://tinypng.com/",
+                "description": "Intelligent compression of image size, maintaining lossless image quality, and quickly improving webpage loading speed."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478095,
+                "title": "AI image enhancement and restoration",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/shaoapp.com.png",
+                "url": "https://shaoapp.com/image",
+                "description": "Shao is an online platform dedicated to image processing and optimization"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478096,
+                "title": "Intelligent image compression",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.yasuotu.com.png",
+                "url": "https://www.yasuotu.com/",
+                "description": "Free online image compression tool, one click intelligent optimization of image size and quality."
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1718526478098,
+            "title": "Image enlargement",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478100,
+                "title": "Intelligent image enlargement",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.iloveimg.com.png",
+                "url": "https://www.iloveimg.com/upscale-image",
+                "description": "Free online image resolution enhancement, AI intelligent amplification without distortion."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478101,
+                "title": "Improve image clarity",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/cappuccino.moe.png",
+                "url": "https://cappuccino.moe/",
+                "description": "Easily improve image resolution with AI technology, making blurry photos instantly clearer."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478102,
+                "title": "Anime image enhancement tool",
+                "icon": "https://favicon.im/aihdanime.com",
+                "url": "https://aihdanime.com/",
+                "description": "Improve the quality of old anime images"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478099,
+                "title": "BenVista PhotoZoom Pro ",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/bigjpg.com.png",
+                "url": "https://bigjpg.com/",
+                "description": "Using AI technology to intelligently enlarge images, making low resolution images high-definition while maintaining clear details."
+              },
+              {
+                "type": "link",
+                "addDate": 1796578456460,
+                "title": "Qingtu",
+                "icon": "assets/logo/qingtu.cn.png",
+                "url": "https://qingtu.cn",
+                "description": "AI photo enhancer that sharpens blurry pictures and restores old photos online."
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1718526478104,
+            "title": "Size adjustment",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478105,
+                "title": "Image size adjustment",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/imageresizer.com.png",
+                "url": "https://imageresizer.com/",
+                "description": "Quickly adjust image size online, supporting multiple formats, with simple and efficient operation."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478106,
+                "title": "Reduce/resize images online",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.shrink.media.png",
+                "url": "https://www.shrink.media/",
+                "description": "Shrink.media is a professional online image processing tool that focuses on providing users with fast and convenient image resizing and file compression services."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478107,
+                "title": "Online Image Size Modifier",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.sojson.com.png",
+                "url": "https://www.sojson.com/image/change.html",
+                "description": "Easily adjust image size online to maintain the same image quality, fast and convenient."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478108,
+                "title": "ResizeOn",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/resizeon.com.png",
+                "url": "https://resizeon.com/",
+                "description": "ResizeOn is a professional tool website dedicated to online image processing."
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1718526478109,
+            "title": "Element erasure",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478111,
+                "title": "Intelligent removal of image objects",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/objectremover.com.png",
+                "url": "https://objectremover.com/",
+                "description": "Intelligent AI removes excess objects from images online with just one click, leaving no trace."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478110,
+                "title": "AI erasing of image elements",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/jpgrm.com.png",
+                "url": "https://jpgrm.com/",
+                "description": "AI intelligently erases excess elements in images, making photos as clean as before with just one click."
+              },
+              {
+                "type": "link",
+                "addDate": 1796578455517,
+                "title": "Magic Eraser",
+                "icon": "assets/logo/www.magiceraser.io.png",
+                "url": "https://www.magiceraser.io",
+                "description": "AI magic eraser — brush over objects or passers-by and it fills in the background in seconds."
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1718526478112,
+            "title": "Remove background",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478123,
+                "title": "One click removal of image background",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/remove.photos.png",
+                "url": "https://remove.photos/",
+                "description": "The core function of RemovePhotos is to remove the background of an image with just one click. Its AI algorithm can automatically recognize the subject and background in the image, and accurately separate the background."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478113,
+                "title": "Image background removal",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/huggingface.co.png",
+                "url": "https://huggingface.co/spaces/briaai/BRIA-RMBG-2.0",
+                "description": "One click precise removal of image background, AI intelligent image cutout, free online use."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478116,
+                "title": "One click background removal tool",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/d1tools.com.png",
+                "url": "https://d1tools.com/tools/background-removal/",
+                "description": "The core function is AI driven intelligent image cutout, which can automatically recognize and separate foreground and background in images."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478117,
+                "title": "AI intelligent image cutout",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/koukoukou.cn.png",
+                "url": "https://koukoukou.cn/",
+                "description": "An intelligent tool designed specifically for image cutout, capable of removing backgrounds with just one click and achieving precise image separation quickly."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478121,
+                "title": "AI automatic image cutout",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/zh.bgsub.com.png",
+                "url": "https://zh.bgsub.com/webapp/",
+                "description": "One click intelligent image cutout, free background replacement online, AI precise recognition, easy image editing."
+              },
+              {
+                "type": "link",
+                "addDate": 1796578439173,
+                "title": "Xianyi AI Cutout",
+                "icon": "assets/logo/kt.94xy.com.png",
+                "url": "https://kt.94xy.com",
+                "description": "A free, fully offline AI background remover for Windows and macOS — cut out subjects in one click."
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1718526478126,
+            "title": "watermark",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478127,
+                "title": "Add watermark to images",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.onlinedo.cn.png",
+                "url": "https://www.onlinedo.cn/img-shuiyin",
+                "description": "Free online image watermarking, copyright protection, easy to use."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478128,
+                "title": "watermark",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/jiashuiyin.com.png",
+                "url": "https://jiashuiyin.com/",
+                "description": "Add custom watermarks to images, PDF documents, and video files."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478129,
+                "title": "Free watermark addition",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/wm.weilkq.com.png",
+                "url": "https://wm.weilkq.com/",
+                "description": "Free online watermarking to protect image copyright, easy to operate."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478130,
+                "title": "Watermark Treasure",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/watermark.chiloh.cn.png",
+                "url": "https://watermark.chiloh.cn/",
+                "description": "Image watermarking tool"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478131,
+                "title": "Watermark Cloud",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.shuiyinyun.com.png",
+                "url": "https://www.shuiyinyun.com/",
+                "description": "Provide watermark addition and removal services"
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1718526478133,
+            "title": "remove watermark",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478134,
+                "title": "Remove Watermarks",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/watermarkcleaner.com.png",
+                "url": "https://watermarkcleaner.com",
+                "description": "Use AI driven WatermarkCleaner to remove watermarks from photos and images for free. Instantly erase logos, text, and watermarks"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478135,
+                "title": "Image watermark removal tool",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.apeaksoft.com.png",
+                "url": "https://www.apeaksoft.com/watermark-remover/",
+                "description": "Easily remove image watermarks, preserve original image quality, easy to operate with just one click."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478136,
+                "title": "Go go go",
+                "icon": "https://favicon.im/quququ.cn",
+                "url": "https://quququ.cn/",
+                "description": "Support one click application to remove watermarks, text, or logos, and AI intelligent background filling to achieve seamless effect."
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1796583338269,
+            "title": "OCR",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478368,
+                "title": "Deep OCR",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/deepocr.cc.png",
+                "url": "https://deepocr.cc/",
+                "description": "DeepOCR is an online tool dedicated to OCR technology, created by an independent developer."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478325,
+                "title": "AI Text Recognition (OCR)",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/d1tools.com.png",
+                "url": "https://d1tools.com/tools/ai-ocr/",
+                "description": "AI text recognition tool, accurate extraction of image text, one click free conversion."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478327,
+                "title": "Image to text conversion",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/pearocr.com.png",
+                "url": "https://pearocr.com/",
+                "description": "One click recognition of image text, free online conversion, accurate and efficient."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478356,
+                "title": "Brush drawing ORC",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/web.baimiaoapp.com.png",
+                "url": "https://web.baimiaoapp.com/",
+                "description": "Online white line OCR, accurately recognizes image text, supports multilingual translation, and efficiently converts document formats."
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1718526478137,
+            "title": "Other image tools",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478312,
+                "title": "picDone! Ultimate Image Knife",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/picdone.com.png",
+                "url": "https://picdone.com/",
+                "langUrl": "https://picdone.com/",
+                "description": "Free and powerful online image viewer and image toolbox, no registration required, images not uploaded to the server, 10 seconds to output."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478140,
+                "title": "PixTrim",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/pixtrim.com.png",
+                "url": "https://pixtrim.com/",
+                "langUrl": "https://pixtrim.com/",
+                "description": "PixTrim is a free and simple online image processing tool"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478313,
+                "title": "MagicView",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/pic.ghxi.com.png",
+                "url": "https://pic.ghxi.com/en/",
+                "description": "MagicView: A free image viewer that supports mainstream and professional cameras, design format images, and provides a lightning fast, ad free, and pure viewing experience."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478361,
+                "title": "Local font preview",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.fontshow.com.png",
+                "url": "https://www.fontshow.com/",
+                "description": "Quick preview of local fonts, real-time viewing of effects, and easy selection of suitable fonts."
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478141,
+                "title": "ImageToText",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/imagetotext.club.png",
+                "url": "https://imagetotext.club/",
+                "description": "ImageToText is a free online image to text tool"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478143,
+        "title": "audio processing",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478144,
+            "title": "FlowSpeech",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/flowspeech.io.png",
+            "url": "https://flowspeech.io/",
+            "langUrl": "https://flowspeech.io/",
+            "description": "Revolutionary AI speech generator/advanced text to speech (TTS) technology developed by ByteDance"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478145,
+            "title": "MusicMake.ai",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/musicmake.ai.png",
+            "url": "https://musicmake.ai/",
+            "description": "AI Music Creation Assistant/Intelligent Composition Tool"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478148,
+            "title": "Online audio converter",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/audio-convert.com.png",
+            "url": "https://audio-convert.com/",
+            "description": "Free online conversion of audio formats, supports multiple formats, and is easy and fast to operate."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478149,
+            "title": "text-to-speech",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/ttsmaker.com.png",
+            "url": "https://ttsmaker.com/",
+            "description": "Professional text to speech tool, supports multiple languages, and generates natural speech online for free."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478158,
+        "title": "video processing",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478329,
+            "title": "GIF production",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.mnggiflab.com.png",
+            "url": "https://gif-master.com/en",
+            "langUrl": "https://gif-master.com/en",
+            "description": "One click online creation of GIF animations, supporting video to GIF conversion and image to GIF synthesis, with simple operation and no need to download."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478382,
+            "title": "Deskreen",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/deskreen.com.png",
+            "url": "https://deskreen.com",
+            "langUrl": "https://deskreen.com",
+            "description": "Deskreen: A free and open-source computer screen casting tool that allows real-time sharing of screens to any device."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478161,
+            "title": "Preview image/cover image production",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/framegrab.cc.png",
+            "url": "https://framegrab.cc/en",
+            "langUrl": "https://framegrab.cc/en",
+            "description": "Freeze the exciting moment in one frame and easily extract the video cover and preview image."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478163,
+            "title": "Video with subtitles",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/aimu.app.png",
+            "url": "https://artplayer.org/subtitle-editor/",
+            "description": "Easily add subtitles to videos, support multilingual recognition, and quickly enhance the viewing experience."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478159,
+            "title": "Ezremove Sora to remove watermarks",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/ezremove.ai.png",
+            "url": "https://ezremove.ai/video-watermark-remover/",
+            "description": "Ezremove Sora Watermark Remover is a free online tool designed to remove watermarks from videos generated by OpenAI Sora models."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478172,
+            "title": "Video subtitle stitching tool",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/imagestool.com.png",
+            "url": "https://imagestool.com/webp2jpg-online/splicing",
+            "description": "Intelligent stitching of videos and subtitles"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478174,
+        "title": "Online Toolbox",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478186,
+            "title": "123apps",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/123apps.com.png",
+            "url": "https://123apps.com/",
+            "langUrl": "https://123apps.com/",
+            "description": "Free online processing of audio and video files, no need to download or install any software."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478215,
+            "title": "FreeCompress",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/freecompress.com.png",
+            "url": "https://freecompress.com",
+            "langUrl": "https://freecompress.com",
+            "description": "Easily compress images and PDFs online to maintain quality without compromising."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478195,
+            "title": "Hamster Toolbox",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.hamstertools.org.png",
+            "url": "https://www.hamstertools.org/",
+            "description": "Hamster Toolbox provides convenient online coding and development tools, free and practical, ready to use."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478198,
+            "title": "Web Tools",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/wangchujiang.com.png",
+            "url": "https://wangchujiang.com/tools/",
+            "description": "One stop web toolkit, a free online toolbox for improving efficiency."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478216,
+            "title": "vidmore",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.vidmore.com.png",
+            "url": "https://www.vidmore.com/",
+            "description": "Vidmore provides a one-stop audio and video editing and conversion tool that is simple to use and powerful in functionality."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478178,
+            "title": "Online Tool Collection",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/d1tools.com.png",
+            "url": "https://d1tools.com/tools/",
+            "description": "Collect rich and practical online tools to solve daily needs with just one click."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478179,
+            "title": "Jiangxia Technology",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.onlinedo.cn.png",
+            "url": "https://www.onlinedo.cn/",
+            "description": "The official website of Jiangxia Technology provides efficient and convenient online document processing and format conversion tools."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478231,
+        "title": "File Transfer",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478256,
+            "title": "File.Kiwi",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/file.kiwi.png",
+            "url": "https://file.kiwi/",
+            "langUrl": "https://file.kiwi/",
+            "description": "File.Kiwi is a large file transfer platform, whose core is to provide a shared Internet file storage space called \"web folder\"."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478233,
+            "title": "ShareDrop",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/sharedrop.io.png",
+            "url": "https://sharedrop.io/",
+            "description": "No need to log in, a lightweight transfer tool for quick peer-to-peer file sharing and privacy protection."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478252,
+            "title": "Hostize",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.hostize.com.png",
+            "url": "https://www.hostize.com/",
+            "description": "Global intelligent cloud service platform, secure and stable, easy to deploy."
+          },
+          {
+            "type": "link",
+            "addDate": 1796581934763,
+            "title": "LocalSend",
+            "icon": "assets/logo/localsend.org.png",
+            "url": "https://localsend.org/",
+            "description": "Open-source cross-platform file sharing over your local network"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478232,
+            "title": "File Quick Transfer",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.airportal.cn.png",
+            "url": "https://www.airportal.cn/",
+            "description": "No need to log in, fast upload and download, secure and private file transfer tool."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478259,
+        "title": "Temporary Email",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478357,
+            "title": "Temp Mail Temporary Email",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/temp-mail.org.png",
+            "url": "https://temp-mail.org/",
+            "langUrl": "https://temp-mail.org/",
+            "description": "Temp Mail provides a free, anonymous temporary email address to receive verification emails at any time, protecting privacy and security."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478262,
+            "title": "Temp Mail",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/mail.tm.png",
+            "url": "https://mail.tm/en/",
+            "langUrl": "https://mail.tm/en/",
+            "description": "Temp Mail provides a free anonymous temporary email address that protects privacy and does not require registration, making it available anytime."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478264,
+            "title": "Snapmail",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.snapmail.cc.png",
+            "url": "https://www.snapmail.cc/en",
+            "langUrl": "https://www.snapmail.cc/en",
+            "description": "Snapmail: A free temporary email service that quickly generates disposable emails to protect privacy."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478323,
+            "title": "Temporary Email",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/tempmail100.com.png",
+            "url": "https://tempmail100.com/",
+            "description": "One click generation of temporary email, protecting privacy and allowing for quick email reception without registration."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478261,
+            "title": "Temp Mail",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/22.do.png",
+            "url": "https://22.do/",
+            "description": "Anonymous email sending and receiving, privacy protection, and temporary email service that can be used without registration."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478267,
+        "title": "Online photo bed",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478268,
+            "title": "Image upload and link acquisition",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/tiny.photos.png",
+            "url": "https://tiny.photos/",
+            "description": "One click image upload and link acquisition"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478344,
+            "title": "Postimages Bed",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/postimages.org.png",
+            "url": "https://postimages.org/",
+            "description": "Free photo bed, one click upload, easy to share pictures, supports external link permanent storage."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478269,
+            "title": "Image Upload",
+            "icon": "https://favicon.im/sm.ms",
+            "url": "https://sm.ms/migration",
+            "description": "Free and fast image upload, supports multiple formats, and one click access to sharing links."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478270,
+            "title": "Passing by the picture bed",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/imgchr.com.png",
+            "url": "https://imgchr.com/",
+            "description": "A free and high-speed image hosting platform with one click upload and permanent external links."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478272,
+        "title": "Mind map",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478276,
+            "title": "Firra",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/firra.cn.png",
+            "url": "https://firra.cn/en/",
+            "langUrl": "https://firra.cn/en/",
+            "description": "Create flowcharts and mind maps"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478279,
+            "title": "AmyMind",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/amymind.com.png",
+            "url": "https://amymind.com/",
+            "description": "AI mind mapping tool"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478273,
+            "title": "Concave brain diagram",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/aonaotu.com.png",
+            "url": "https://aonaotu.com/home",
+            "description": "A concise and beautiful online mind mapping tool that supports one click creation and real-time collaboration."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478274,
+            "title": "GitMind",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/gitmind.cn.png",
+            "url": "https://gitmind.cn/",
+            "description": "GitMind is an online mind mapping tool that supports multi person collaboration and cloud synchronization, helping users efficiently organize their thoughts."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478275,
+            "title": "Xmind",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/xmind.cn.png",
+            "url": "https://xmind.cn/",
+            "description": "A powerful tool for creating mind maps, helping you efficiently organize your thoughts and inspire creative inspiration."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478283,
+        "title": "flowchart",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478348,
+            "title": "Excalidraw",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/excalidraw.com.png",
+            "url": "https://excalidraw.com/",
+            "description": "An online whiteboard tool that easily draws hand drawn style charts and supports real-time collaboration among multiple people."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478284,
+            "title": "draw.io",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.drawio.com.png",
+            "url": "https://www.drawio.com/",
+            "description": "Free online drawing tool to easily create flowcharts, UML diagrams, and technical diagrams."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478285,
+            "title": "Tilipa",
+            "icon": "https://favicon.im/tilipa.zlsam.com",
+            "url": "https://tilipa.zlsam.com/",
+            "description": "Engineering Drawing/Hand drawn Style Drawing/ASCII Text Drawing"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478286,
+            "title": "Quick Drawing",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.liuchengtu.com.png",
+            "url": "https://www.liuchengtu.com/",
+            "description": "Swift Drawing: Draw flowcharts and mind maps online, simple and efficient, to help you organize your thoughts."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478288,
+            "title": "SVG Workflow Editor",
+            "icon": "https://favicon.im/itools-c0d6d0ca.maozi.io",
+            "url": "https://itools-c0d6d0ca.maozi.io/pages/svg_workflow_editor.html",
+            "description": "Graphic Drawing and Workflow Editing Tools"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478289,
+        "title": "Office/Chart/Whiteboard",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796581935352,
+            "title": "Tianzige Generator",
+            "icon": "assets/logo/www.an2.net.png",
+            "url": "https://www.an2.net/en",
+            "langUrl": "https://www.an2.net/en",
+            "description": "Tianzige grid worksheet generator for handwriting practice"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478308,
+            "title": "MathTool",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.imathtool.com.png",
+            "url": "https://www.meowtool.com/en/",
+            "langUrl": "https://www.meowtool.com/en/",
+            "description": "Free online math calculator and problem-solving tools"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478294,
+            "title": "PostBot",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/github.com.png",
+            "url": "https://github.com/gitcoffee-os/postbot",
+            "description": "PostBot: An open-source tool that allows users to synchronize and publish content to major platforms such as WeChat, Weibo, Bilibili, and Xiaohongshu with just one click."
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935312,
+            "title": "PaperMe",
+            "icon": "assets/logo/paperme.toolooz.com.png",
+            "url": "https://paperme.toolooz.com",
+            "description": "Design and print custom paper templates online"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478291,
+            "title": "Office document batch printer",
+            "icon": "https://favicon.im/wwln.lanzoul.com",
+            "url": "https://wwln.lanzoul.com/b0sxw14wb",
+            "description": "Office Document Batch Printer: One click drag and drop batch processing of multi format documents, efficient printing of custom settings."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478293,
+            "title": "bm.md",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/bm.md.png",
+            "url": "https://bm.md/",
+            "description": "Bm.md is a Markdown typesetting tool, which can be adapted to the WeChat official account Zhihu Nugget with one click, and supports exporting pictures."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796583074192,
+        "title": "Network & Hardware Tests",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478372,
+            "title": "IPPure",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/ippure.com.png",
+            "url": "https://ippure.com",
+            "description": "IPPure is a professional IP address information and purity detection tool"
+          },
+          {
+            "type": "link",
+            "addDate": 1796583072881,
+            "title": "IP111",
+            "icon": "assets/logo/ip111.cn.png",
+            "url": "https://ip111.cn/",
+            "description": "Check your public IP and how traffic is routed across regions"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582844556,
+            "title": "Net.Coffee IP Check",
+            "icon": "assets/logo/ip.net.coffee.png",
+            "url": "https://ip.net.coffee/",
+            "description": "IP lookup and routing test, including AI service risk checks"
+          },
+          {
+            "type": "link",
+            "addDate": 1796583072899,
+            "title": "Speedtest.cn",
+            "icon": "assets/logo/www.speedtest.cn.png",
+            "url": "https://www.speedtest.cn/",
+            "description": "Popular Chinese bandwidth test for broadband and Wi-Fi"
+          },
+          {
+            "type": "link",
+            "addDate": 1796583072937,
+            "title": "ScreenX Display Test",
+            "icon": "assets/logo/screenx.hecara.com.png",
+            "url": "https://screenx.hecara.com/",
+            "description": "Online display test for dead pixels, color and refresh rate"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796583342888,
+        "title": "Text & Docs",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478340,
+            "title": "Text comparison tool",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/diffsuite.com.png",
+            "url": "https://diffsuite.com/",
+            "langUrl": "https://diffsuite.com/",
+            "description": "Compare text differences online and quickly identify changes in content."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478385,
+            "title": "Compare2Word",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/compare2word.com.png",
+            "url": "https://compare2word.com/",
+            "langUrl": "https://compare2word.com/",
+            "description": "Compare 2Word: A free online document comparison tool that supports formats such as Word/Excel/PDF/PPT to quickly and accurately identify differences."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478375,
+            "title": "CopyuniCode",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/copyunicode.com.png",
+            "url": "https://copyunicode.com/en/",
+            "langUrl": "https://copyunicode.com/en/",
+            "description": "Instant online 'special symbol library'"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478378,
+            "title": "Island Editor",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/editor.islenote.com.png",
+            "url": "https://editor.islenote.com/",
+            "description": "Island Editor: A modern open-source rich text editor that supports rich text, block, and Markdown editing, efficient and out of the box."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478390,
+            "title": "FileCompare",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/filecompare.org.png",
+            "url": "https://filecompare.org/",
+            "description": "FileCompare is an online platform dedicated to providing file comparison services"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796583340612,
+        "title": "QR & Links",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478369,
+            "title": "QRBTF",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/qrbtf.com.png",
+            "url": "https://qrbtf.com/",
+            "description": "QRBTF is a free and open-source QR code generator"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478351,
+            "title": "QR Code Generator",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/qrcode.fun.png",
+            "url": "https://qrcode.fun/",
+            "description": "One click generation of multiple styles of QR codes, supporting personalized customization and real-time preview, free and convenient."
+          },
+          {
+            "type": "link",
+            "addDate": 1796583073029,
+            "title": "CLI.im QR Code",
+            "icon": "assets/logo/cli.im.png",
+            "url": "https://cli.im/",
+            "description": "QR code generator with dynamic codes, bulk tools and styling"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478365,
+            "title": "URL shortening",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.ft12.com.png",
+            "url": "https://www.ft12.com/",
+            "description": "One click shortening of long URLs, safe and convenient, supports custom short links."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478392,
+            "title": "html2.link",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/html2.link.png",
+            "url": "https://html2.link/",
+            "description": "Transform AI generated web pages, activity pages, code demos, or ZIP sites into shareable URLs. You are only responsible for pasting content, reviewing, hosting, renewing, and accelerating access to html2.link."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796583341126,
+        "title": "Security & Privacy",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478355,
+            "title": "VirusTotal",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.virustotal.com.png",
+            "url": "https://www.virustotal.com/gui/home/upload",
+            "description": "VirusTotal provides free online virus detection and supports multi engine scanning for file and website security."
+          },
+          {
+            "type": "link",
+            "addDate": 1796583073123,
+            "title": "VirSCAN",
+            "icon": "assets/logo/www.virscan.org.png",
+            "url": "https://www.virscan.org/",
+            "description": "Multi-engine online virus scanner"
+          },
+          {
+            "type": "link",
+            "addDate": 1796583073142,
+            "title": "Tencent Habo",
+            "icon": "assets/logo/habo.qq.com.png",
+            "url": "https://habo.qq.com/",
+            "description": "Tencent malware analysis platform for uploaded samples"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478360,
+            "title": "Stubborn Dog File Online Encryption",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/jm.dogged.cn.png",
+            "url": "https://jm.dogged.cn/",
+            "description": "Stubborn Dog files are encrypted online, with one click protection of privacy and worry free secure transmission."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478321,
+            "title": "SMS code receiving platform",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/bestsms.xyz.png",
+            "url": "https://bestsms.xyz/",
+            "description": "Free global mobile phone number to receive SMS, easy access to verification code, protecting personal privacy and security."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796583345341,
+        "title": "Lookup & Data",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478380,
+            "title": "App Store Price",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/appstoreprice.org.png",
+            "url": "https://appstoreprice.org/en",
+            "description": "App Store Price: One click comparison of global App Store prices, real-time crawling to discover the lowest price and money saving tool."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478388,
+            "title": "Webmaster Tools",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/tool.chinaz.com.png",
+            "url": "https://tool.chinaz.com/",
+            "description": "Website SEO query, keyword mining, and competitor analysis platform"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478322,
+            "title": "E-commerce historical price inquiry",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.lsjgcx.com.png",
+            "url": "https://www.lsjgcx.com/",
+            "description": "Easily check the historical prices of products to help you seize the best purchasing opportunity."
+          },
+          {
+            "type": "link",
+            "addDate": 1796583073160,
+            "title": "Market Cloud Map",
+            "icon": "assets/logo/52etf.site.png",
+            "url": "https://52etf.site/",
+            "description": "Visual dashboard of Chinese, US and global stock markets"
+          },
+          {
+            "type": "link",
+            "addDate": 1796583073178,
+            "title": "Versus",
+            "icon": "assets/logo/versus.com.png",
+            "url": "https://versus.com/cn",
+            "description": "Compare specs of any two products, cities or things"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796583338528,
+        "title": "Life Services",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796582844608,
+            "title": "Pangdonglai Live Crowd",
+            "icon": "assets/logo/pdl.aiforce.cloud.jpg",
+            "url": "https://pdl.aiforce.cloud/app/app_4jrry97a2t7bg",
+            "description": "Check real-time crowd levels at Pangdonglai stores"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582844750,
+            "title": "iPhone Holiday Calendar",
+            "icon": "assets/logo/www.maxiaobang.com.png",
+            "url": "https://www.maxiaobang.com/8163.html",
+            "description": "How to subscribe to China public holiday calendars"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582844713,
+            "title": "Ingredient Cookbook",
+            "icon": "assets/logo/cook.yunyoujun.cn.png",
+            "url": "https://cook.yunyoujun.cn",
+            "description": "Find recipes based on the ingredients and tools you have"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582844730,
+            "title": "Moments Likes Generator",
+            "icon": "assets/logo/akarin.dev.png",
+            "url": "https://akarin.dev/WechatMomentScreenshot",
+            "description": "Generate fake WeChat Moments like screenshots"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582844660,
+            "title": "Anitabi Map",
+            "icon": "assets/logo/www.anitabi.cn.png",
+            "url": "https://www.anitabi.cn/map",
+            "description": "Find real-world anime locations and plan pilgrimage routes"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796584571642,
+        "title": "Webmaster Tools",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796584572390,
+            "title": "5118 Webmaster Tools",
+            "icon": "assets/logo/www.5118.com.png",
+            "url": "https://www.5118.com",
+            "description": "A big data toolbox for keyword mining, industry lexicon, weight and ranking monitoring, intelligent rewriting, SEO, and content operation."
+          },
+          {
+            "type": "link",
+            "addDate": 1796584572411,
+            "title": "Aizhan",
+            "icon": "assets/logo/www.aizhan.com.png",
+            "url": "https://www.aizhan.com",
+            "description": "A veteran webmaster tool platform that provides comprehensive analysis of Baidu weight, keyword ranking, indexing queries, and website SEO."
+          },
+          {
+            "type": "link",
+            "addDate": 1796584572429,
+            "title": "Aizhan Analytics",
+            "icon": "assets/logo/tongji.aizhan.com.png",
+            "url": "https://tongji.aizhan.com",
+            "description": "Free website statistics and user behavior analysis, including source, event, channel attribution, and visual reports."
+          },
+          {
+            "type": "link",
+            "addDate": 1796584572446,
+            "title": "Juzi SEO",
+            "icon": "assets/logo/seo.juziseo.com.png",
+            "url": "https://seo.juziseo.com",
+            "description": "Batch query of external links and backlinks, mining of old domain names, snapshot of website building history, detection of title and keyword density."
+          },
+          {
+            "type": "link",
+            "addDate": 1796584572464,
+            "title": "ZZTool",
+            "icon": "assets/logo/www.zztool.com.png",
+            "url": "https://www.zztool.com",
+            "description": "A tool station for webmasters, SEO practitioners, and domain investors, including domain market analysis and various queries."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796584943226,
+        "title": "API Services",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796584943249,
+            "title": "Bailing API",
+            "icon": "assets/logo/api.brtl.cn.ico",
+            "url": "https://api.brtl.cn",
+            "description": "A one-stop API interface service platform, with a massive number of interface supporting online documents and debugging, supported by a distributed architecture, and 7 × 24 technical support for developers to access."
+          },
+          {
+            "type": "link",
+            "addDate": 1796584943285,
+            "title": "Suyan API",
+            "icon": "assets/logo/api.suyanw.cn.png",
+            "url": "https://api.suyanw.cn",
+            "description": "The free API data interface calling platform aims to provide commonly used data interfaces stably and quickly, with low access barriers and straightforward documentation."
+          },
+          {
+            "type": "link",
+            "addDate": 1796584943322,
+            "title": "Shanhe API",
+            "url": "https://api.shanhe.kim",
+            "description": "Shanhe Cloud's free API interface platform provides commonly used data and tool interfaces, supported by domestic advanced anti DDoS servers, with a focus on stability and speed."
+          },
+          {
+            "type": "link",
+            "addDate": 1796584943341,
+            "title": "Wuming API",
+            "icon": "assets/logo/jkapi.com.ico",
+            "url": "https://jkapi.com",
+            "description": "A free and convenient API platform, covering webmaster tools, IP and phone number ownership, daily life queries, and image and video interfaces."
           }
         ]
       }
-    ]
+    ],
+    "emoji": "🛠"
   },
   {
     "type": "folder",
     "addDate": 1718526478393,
     "title": "design materials",
-    "emoji": "🎨",
     "children": [
       {
         "type": "folder",
@@ -152,25 +1535,34 @@
         "children": [
           {
             "type": "link",
-            "addDate": 1718526478395,
-            "title": "Vector icon download",
-            "icon": "assets/logo/www.flaticon.com.png",
-            "url": "https://www.flaticon.com/",
-            "description": "Massive free vector icon downloads, supporting custom colors and formats to meet design needs."
+            "addDate": 1718526478405,
+            "title": "App Icon Generator",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/icon.wuruihong.com.png",
+            "url": "https://wuruihong.com",
+            "langUrl": "https://wuruihong.com",
+            "description": "One click generation of multi-scale application icons and startup images, compatible with iOS and Android platforms."
           },
           {
             "type": "link",
             "addDate": 1718526478396,
             "title": "Alibaba Vector Icon Library",
-            "icon": "assets/logo/www.iconfont.cn.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.iconfont.cn.png",
             "url": "https://www.iconfont.cn/",
             "description": "Alibaba Vector Icon Library provides massive free vector icon downloads and personalized customization services."
           },
           {
             "type": "link",
+            "addDate": 1718526478395,
+            "title": "Vector icon download",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.flaticon.com.png",
+            "url": "https://www.flaticon.com/",
+            "description": "Massive free vector icon downloads, supporting custom colors and formats to meet design needs."
+          },
+          {
+            "type": "link",
             "addDate": 1718526478397,
             "title": "IconBrew icon download",
-            "icon": "assets/logo/iconbrew.com.png",
+            "icon": "https://favicon.im/iconbrew.com",
             "url": "https://iconbrew.com/",
             "description": "Massive and exquisite icons for free download, easily improving design efficiency and creative expression."
           }
@@ -185,35 +1577,184 @@
             "type": "link",
             "addDate": 1718526478408,
             "title": "Character set",
-            "icon": "assets/logo/wordshub.github.io.png",
+            "icon": "https://favicon.im/wordshub.github.io",
             "url": "https://wordshub.github.io/free-font/",
             "description": "Free font library, carefully selected high-quality open-source fonts, easy to download and use."
           },
           {
             "type": "link",
-            "addDate": 1718526478409,
-            "title": "Best Free Font",
-            "icon": "assets/logo/bestfreefonts.com.png",
-            "url": "https://bestfreefonts.com/",
-            "description": "Massive free font resources provide designers with creative inspiration and practical tools."
+            "addDate": 1718526478410,
+            "title": "Miracle Show Black Font Library",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.qijishow.com.png",
+            "url": "https://www.qijishow.com/resource/fonts",
+            "description": "Massive free black font resources, easy to download applications with just one click."
           },
           {
             "type": "link",
-            "addDate": 1718526478410,
-            "title": "Miracle Show Black Font Library",
-            "icon": "assets/logo/www.qijishow.com.png",
-            "url": "https://www.qijishow.com/resource/fonts.html",
-            "description": "Massive free black font resources, easy to download applications with just one click."
+            "addDate": 1718526478411,
+            "title": "Cat Gnawing Network",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.maoken.com.png",
+            "url": "https://www.maoken.com/",
+            "description": "Maoni.com provides a massive amount of free commercially available font downloads to help you easily access design resources."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478413,
+            "title": "Webmaster font",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/font.chinaz.com.png",
+            "url": "https://font.chinaz.com/",
+            "description": "A professional platform that provides free font download and preview services"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478414,
+            "title": "Gray font navigation",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.pslkzs.com.png",
+            "url": "https://www.pslkzs.com/fonts.php",
+            "description": "Gray Large Font Navigation is a practical platform that focuses on sharing font resources. The website collects over a hundred types of fonts, covering various styles such as bold, Song, Kai, handwritten, pixel, and brush, to meet the needs of different scenarios such as advertising design, copywriting, video production, and daily office work."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478416,
+        "title": "Gallery",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478418,
+            "title": "Pixabay",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/pixabay.com.png",
+            "url": "https://pixabay.com/",
+            "description": "Free high-definition images, videos, and music materials, with massive resources for you to download."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478419,
+            "title": "pexels",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.pexels.com.png",
+            "url": "https://www.pexels.com/",
+            "description": "Free high-definition image material library, massive high-quality photos for free download and use."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478421,
+            "title": "Hippopx",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.hippopx.com.png",
+            "url": "https://www.hippopx.com/",
+            "description": "Massive high-definition free wallpaper website, CC0 authorized for commercial use, updated daily."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478436,
+            "title": "Shasha Ye",
+            "icon": "https://favicon.im/ssyer.com",
+            "url": "https://www.ssyer.com/",
+            "description": "Free high-definition image material library, providing massive genuine resources, updated daily, and available for download and use."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478441,
+        "title": "PowerPoint template",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478442,
+            "title": "High quality PPT templates",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.m1page.com.png",
+            "url": "http://www.m1page.com/s/aavfhc",
+            "description": "Professional and high-quality PPT template library, with a massive collection of exquisite designs available for free download."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478443,
+            "title": "PPT Design Tutorial Website",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.pptfans.cn.png",
+            "url": "https://www.pptfans.cn/707148.html",
+            "description": "Professional PPT design tutorials and a massive collection of exquisite templates for free download."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478444,
+            "title": "Thunder Station",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/zhan.xunlei.com.png",
+            "url": "https://zhan.xunlei.com/",
+            "description": "Thunder Mini Station provides massive resources for high-speed downloads, meeting your entertainment and office needs."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478445,
+            "title": "Premium PPT",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.ypppt.com.png",
+            "url": "https://www.ypppt.com/",
+            "description": "Free high-quality PPT template resource station, one click download of massive materials."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478446,
+            "title": "PPT Library",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/pptku.org.png",
+            "url": "https://pptku.org/",
+            "description": "10000+free PPT templates covering multiple fields such as work, education, healthcare, etc"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478447,
+        "title": "Design synthesis",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478448,
+            "title": "Haikei",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/haikei.app.png",
+            "url": "https://haikei.app/",
+            "description": "An online design tool dedicated to generating unique SVG visual content"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478450,
+            "title": "Love for the internet",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.aigei.com.png",
+            "url": "https://www.aigei.com/",
+            "description": "Massive free downloads of sound effects and video materials, providing one-stop resource services for creative workers."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478455,
+            "title": "World Color Palettes",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/hao.uisdc.com.png",
+            "url": "https://hao.uisdc.com/color/",
+            "description": "Gathering global traditional color inspiration, providing professional color schemes and practical design tools."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478457,
+            "title": "Miracle Show",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.qijishow.com.png",
+            "url": "https://www.qijishow.com/",
+            "description": "Miracle Show gathers top creative advertisements and visual blockbusters from around the world, presenting a stunning visual feast and inspiring inspiration."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478459,
+            "title": "Gaoding Design",
+            "icon": "https://www.meowtool.com/miaonav/assets/default-icon.svg",
+            "url": "https://m.gaoding.com/",
+            "description": "With the support of a massive collection of design templates, even those who don't know Photoshop can easily handle designs, such as designing posters and resumes online PPT、 Multiple design scenarios such as business cards, flyers, invitations, logos, etc., with 3-second image cutout, batch typesetting, and AI assisted design that are practical and convenient. Massive legitimate authorized resources, worry free for commercial use."
           }
         ]
       }
-    ]
+    ],
+    "emoji": "🎨"
   },
   {
     "type": "folder",
     "addDate": 1718526478460,
     "title": "AI Tool Library",
-    "emoji": "🤖",
     "children": [
       {
         "type": "folder",
@@ -222,9 +1763,18 @@
         "children": [
           {
             "type": "link",
+            "addDate": 1718526478464,
+            "title": "Kimi.ai",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.kimi.com.png",
+            "url": "https://www.kimi.com/en",
+            "langUrl": "https://www.kimi.com/en",
+            "description": "Kimi.ai is an intelligent assistant that supports uploading files and quickly parsing content, helping you efficiently obtain information."
+          },
+          {
+            "type": "link",
             "addDate": 1718526478462,
             "title": "Nano AI",
-            "icon": "assets/logo/bot.n.cn.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/bot.n.cn.png",
             "url": "https://bot.n.cn/",
             "description": "Nano AI, an intelligent assistant produced by 360, provides efficient and convenient AI dialogue and creative services."
           },
@@ -232,325 +1782,2185 @@
             "type": "link",
             "addDate": 1718526478463,
             "title": "Zero One Thing",
-            "icon": "assets/logo/platform.lingyiwanwu.com.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/platform.lingyiwanwu.com.png",
             "url": "https://platform.lingyiwanwu.com/chat",
             "description": "Explore the Zero One Thing AI platform and instantly experience intelligent dialogue and efficient creative services."
           },
           {
             "type": "link",
-            "addDate": 1718526478464,
-            "title": "Kimi.ai",
-            "icon": "assets/logo/www.kimi.com.png",
-            "url": "https://www.kimi.com/",
-            "description": "Kimi.ai is an intelligent assistant that supports uploading files and quickly parsing content, helping you efficiently obtain information."
+            "addDate": 1718526478470,
+            "title": "Conch AI",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/hailuoai.com.png",
+            "url": "https://hailuoai.com/",
+            "description": "Your intelligent Q&A assistant"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478472,
+            "title": "discuss",
+            "icon": "https://favicon.im/chat.sensetime.com",
+            "url": "https://chat.sensetime.com/",
+            "description": "SenseTime Big Model AI Assistant, intelligent dialogue, efficient answers, making communication easier."
           }
         ]
       },
       {
         "type": "folder",
         "addDate": 1718526478489,
-        "title": "Agent",
+        "title": "AI Agent",
         "children": [
           {
             "type": "link",
             "addDate": 1718526478490,
             "title": "DeepSeek Harness",
-            "icon": "assets/logo/www.deepseek.com.png",
-            "url": "https://www.deepseek.com/harness/",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.deepseek.com.png",
+            "url": "https://www.deepseek.com/en/harness/",
+            "langUrl": "https://www.deepseek.com/en/harness/",
             "description": "DeepSeek Harness Developer Preview is open for testing and open-source development by Harness developers worldwide. Each part of the Agent adopts a plug-in open architecture, which can be replaced and recombined."
-          },
-          {
-            "type": "link",
-            "addDate": 1718526478491,
-            "title": "Zhipu AutoClaw",
-            "icon": "assets/logo/autoclaw.zhipuai.cn.png",
-            "url": "https://autoclaw.zhipuai.cn/",
-            "description": "Official AI Agent partner of Zhipu Autoclaw (Aolong), supports one click installation and download of Zhipu Autoclaw, with over 50 built-in skills covering file generation, data analysis, browser automation, and IM collaboration."
           },
           {
             "type": "link",
             "addDate": 1718526478492,
             "title": "OpenClaw",
-            "icon": "assets/logo/openclaws.io.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/openclaws.io.png",
             "url": "https://openclaws.io/",
             "description": "OpenClaw is a free and open-source AI assistant that runs on your own computer. Supports over 30 platforms including WhatsApp, Telegram, Discord, etc."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478493,
+            "title": "Kimi Work",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.kimi.ai.png",
+            "url": "https://www.kimi.ai/products/kimi-work",
+            "description": "Download Kimi Work, automate workflows, organize local files, and operate across web pages. With the help of 300 agents, efficiently complete financial research, data analysis, and office tasks using desktop AI."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478497,
+        "title": "Agent Skills",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478505,
+            "title": "SkillsMP",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/skillsmp.com.png",
+            "url": "https://skillsmp.com",
+            "langUrl": "https://skillsmp.com",
+            "description": "An Agent skills directory spanning development, automation, and everyday productivity"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478506,
+            "title": "Skills.homes",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/skills.homes.png",
+            "url": "https://skills.homes/",
+            "langUrl": "https://skills.homes/",
+            "description": "Discover and manage a wide range of AI capabilities in a clean, categorized catalog"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478509,
+            "title": "Qoder Community",
+            "icon": "https://favicon.im/qoder-community.pages.dev",
+            "url": "https://qoder-community.pages.dev/",
+            "langUrl": "https://qoder-community.pages.dev/",
+            "description": "A community for AI development and intelligent workflows, with skills and resources"
+          },
+          {
+            "type": "link",
+            "addDate": 1796580488182,
+            "title": "AgentMatter",
+            "icon": "assets/logo/www.agentmatter.net.png",
+            "url": "https://www.agentmatter.net/",
+            "description": "A curated library of agent building blocks — skills, plugins, MCP servers and prompts."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478498,
+            "title": "Cocoloop",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/hub.cocoloop.cn.png",
+            "url": "https://hub.cocoloop.cn/",
+            "description": "Faster and safer AI Agent Skills store"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478512,
+        "title": "Prompt",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478521,
+            "title": "Banana Prompts",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/bananaprompts.org.png",
+            "url": "https://bananaprompts.org/",
+            "description": "A prompt word platform specifically designed for AI image generation tools such as Nano Banana"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478513,
+            "title": "AiShort-AI",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.aishort.top.png",
+            "url": "https://www.aishort.top",
+            "description": "Explore AiShort AI commands and select AI command libraries for real-life scenarios"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478514,
+            "title": "PromptHub",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.prompterhub.cn.png",
+            "url": "https://www.prompterhub.cn/",
+            "description": "PromptHub is a comprehensive AI prompt word management platform."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478515,
+            "title": "PromptPilot",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/promptpilot.volcengine.com.png",
+            "url": "https://promptpilot.volcengine.com/",
+            "description": "PromptPilot is an AI prompt word tool launched by Volcano Engine."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478516,
+            "title": "Front end Bar - AI Programming Tips List",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/rules.fecoder.cn.png",
+            "url": "https://rules.fecoder.cn/cursor-rules/about",
+            "description": "A Complete Guide to AI Programming Tips to Help Developers Write Better Code"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796581514584,
+        "title": "AI Coding",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478494,
+            "title": "Codex",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/openai.com.png",
+            "url": "https://openai.com/codex/",
+            "description": "The Codex in ChatGPT utilizes AI programming agents to assist engineering teams in accelerating development work. Complete various tasks such as Pull Request, code refactoring, code review, automation, etc. across parallel workflows."
+          },
+          {
+            "type": "link",
+            "addDate": 1796580476833,
+            "title": "Claude Code",
+            "icon": "assets/logo/claude.com.png",
+            "url": "https://claude.com/product/claude-code",
+            "description": "Anthropic's coding agent that reads your project, edits files and runs commands straight from the terminal."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478541,
+            "title": "Bolt.new",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/bolt.new.png",
+            "url": "https://bolt.new/",
+            "description": "Build websites through conversation, zero-code site generation"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478540,
+            "title": "Cursor",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/cursor.com.png",
+            "url": "https://cursor.com/",
+            "description": "AI coding assistant, free quota is enough for daily use"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478542,
+            "title": "v0",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/v0.app.png",
+            "url": "https://v0.app/",
+            "description": "AI frontend generator, generate a page from a one-line description"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796581515070,
+        "title": "AI Image Generation",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478524,
+            "title": "Slea.ai",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/slea.ai.png",
+            "url": "https://slea.ai/",
+            "langUrl": "https://slea.ai/",
+            "description": "Slea.ai is a free AI tool that quickly generates professional high-definition watermark free logos by inputting descriptions."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478527,
+            "title": "AppScreenshots",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.appscreenshots.net.png",
+            "url": "https://appscreenshots.net/",
+            "langUrl": "https://appscreenshots.net/",
+            "description": "Screenshot and Prototype Generation Tool for Online App Store"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478337,
+            "title": "AI image generation",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/stabledifffusion.com.png",
+            "url": "https://stabledifffusion.com/features/ai-image-generator",
+            "description": "Free AI image generator, input text description to quickly create exquisite images."
+          },
+          {
+            "type": "link",
+            "addDate": 1796572107954,
+            "title": "AI Image Editor Free",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/aiimageeditorfree.com.png",
+            "url": "https://aiimageeditorfree.com/",
+            "description": "免费在线 AI 图片编辑与增强工具，支持快速修图、背景处理与图像生成。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478358,
+            "title": "Draft AI tool",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/s.gd-share.cn.png",
+            "url": "https://www.gaoding.com/image?hmsr=qiyedh-qiyedh-gd--gdai-gdai-bdqd&utm_source=qiyedh",
+            "description": "Draft AI tool, one click intelligent generation of high-quality design content, simple and efficient."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796581507850,
+        "title": "AI Video Generation",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478523,
+            "title": "Sora2",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/openai.com.png",
+            "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+            "description": "AI video generation tool"
+          },
+          {
+            "type": "link",
+            "addDate": 1796572091873,
+            "title": "AI Video Generator Free",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/aivideogeneratorfree.org.png",
+            "url": "https://aivideogeneratorfree.org/",
+            "description": "免费在线 AI 视频生成工具，支持文生视频与图生视频，几秒内快速生成高清视频。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478529,
+            "title": "AI Video Maker",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/aivideomaker.ai.png",
+            "url": "https://aivideomaker.ai/",
+            "description": "Unlimited generation of AI videos. Farewell to Numbers and Points"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478537,
+            "title": "Kling AI",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/klingai.kuaishou.com.png",
+            "url": "https://klingai.com/app/",
+            "description": "Kuaishou Kling AI, excellent Chinese video generation quality"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796581509323,
+        "title": "AI Audio & Music",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478534,
+            "title": "ElevenLabs",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/elevenlabs.io.png",
+            "url": "https://elevenlabs.io/",
+            "description": "AI voice cloning, natural human voice from text in 5 seconds"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478550,
+            "title": "Otter.ai",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/otter.ai.png",
+            "url": "https://otter.ai/",
+            "description": "Real-time meeting transcription, 300 free minutes per month"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478535,
+            "title": "Suno",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/suno.com.png",
+            "url": "https://suno.com/",
+            "description": "Type lyrics or ideas, AI generates a complete song"
+          },
+          {
+            "type": "link",
+            "addDate": 1796580484175,
+            "title": "TTS Omni",
+            "icon": "assets/logo/ttsomni.com.png",
+            "url": "https://ttsomni.com/",
+            "description": "Free online AI text-to-speech with multiple languages, voices and adjustable speed."
+          },
+          {
+            "type": "link",
+            "addDate": 1796585308637,
+            "title": "MixVoice Voice Cloning",
+            "icon": "assets/logo/aiclonevoicefree.com.ico",
+            "url": "https://aiclonevoicefree.com/zh",
+            "description": "Free online AI sound cloning, no registration required for trial listening, with options for original sound, emotion, or language skipping generation effects."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796581509422,
+        "title": "AI Writing & Office",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478546,
+            "title": "Notion AI",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/notion.com.png",
+            "url": "https://www.notion.com/product/ai",
+            "description": "Notion AI, great at writing, summarizing and translating"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478520,
+            "title": "Secret Tower Writing Cat",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/xiezuocat.com.png",
+            "url": "https://xiezuocat.com/",
+            "description": "Intelligent writing assistant helps you efficiently write, rewrite, and polish, improving the quality of your text."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478528,
+            "title": "Better AI",
+            "icon": "https://favicon.im/better.wordlip.com",
+            "url": "https://better.wordlip.com/",
+            "description": "AI intelligent writing and text optimization assistant, text rewriting and stylization improvement"
+          },
+          {
+            "type": "link",
+            "addDate": 1796580487440,
+            "title": "Wawa Writer",
+            "icon": "assets/logo/wawawriter.com.png",
+            "url": "https://wawawriter.com/",
+            "description": "AI fiction and screenplay writer that turns a premise into a full draft, with continuation and rewriting."
+          },
+          {
+            "type": "link",
+            "addDate": 1796580489275,
+            "title": "Cappt PPT",
+            "icon": "assets/logo/www.cappt.cc.png",
+            "url": "https://www.cappt.cc/",
+            "description": "An AI-powered online PPT builder that generates decks from a prompt, a document or a template."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796581508812,
+        "title": "AI Search & Research",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478487,
+            "title": "Zhihu Direct Answer",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/zhida.zhihu.com.png",
+            "url": "https://zhida.zhihu.com/"
+          },
+          {
+            "type": "link",
+            "addDate": 1796580478345,
+            "title": "Yuanbao Search",
+            "icon": "assets/logo/so.qq.com.png",
+            "url": "https://so.qq.com/",
+            "description": "Tencent's AI search engine that retrieves and summarizes WeChat articles, channels and other content."
+          },
+          {
+            "type": "link",
+            "addDate": 1796580479144,
+            "title": "NotebookLM",
+            "icon": "assets/logo/notebooklm.google.png",
+            "url": "https://notebooklm.google/",
+            "description": "Google's AI notebook and research assistant that turns your sources into summaries, Q&A and audio overviews."
+          },
+          {
+            "type": "link",
+            "addDate": 1796581934724,
+            "title": "Dataify",
+            "icon": "assets/logo/www.dataify.com.png",
+            "url": "https://www.dataify.com/products/search",
+            "description": "Real-time search API that queries the live web and extracts page content for agents"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478517,
+        "title": "Other AI tools",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478466,
+            "title": "Heck.ai",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/heck.ai.png",
+            "url": "https://heck.ai/",
+            "description": "Heck.ai: Professional AI tool navigation helps you easily explore practical intelligent applications."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478482,
+            "title": "AI Chat Room _ AI Navigation",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/aidh.net.png",
+            "url": "https://www.aidh.net/ai-plus",
+            "description": "A comprehensive artificial intelligence chat service platform"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478525,
+            "title": "AI detector",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/contenttrue.org.png",
+            "url": "https://contenttrue.org",
+            "description": "AI Detector is an enterprise-level AI content detection tool optimized for high-context languages, dedicated to reducing misjudgment of human creations, with privacy protection and zero data retention"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478553,
+            "title": "Hugging Face Spaces",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/huggingface.co.png",
+            "url": "https://huggingface.co/spaces",
+            "description": "Open-source AI models to play with for free, online demos"
           }
         ]
       }
-    ]
+    ],
+    "emoji": "🤖"
   },
   {
     "type": "folder",
-    "addDate": 1718526478517,
+    "addDate": 1718526478559,
     "title": "software platform",
-    "emoji": "💻",
     "children": [
       {
         "type": "folder",
-        "addDate": 1718526478518,
+        "addDate": 1718526478560,
         "title": "Win software",
         "children": [
           {
             "type": "link",
-            "addDate": 1718526478519,
+            "addDate": 1718526478561,
             "title": "Core peeling",
-            "icon": "assets/logo/www.ghxi.com.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.ghxi.com.png",
             "url": "https://www.ghxi.com/",
             "description": "Core peeling, focusing on sharing free, safe, and ad free green software."
           },
           {
             "type": "link",
-            "addDate": 1718526478520,
-            "title": "Black Domain Base",
-            "icon": "assets/logo/www.hybase.com.png",
-            "url": "https://www.hybase.com/",
-            "description": "Black Domain Base: A comprehensive platform that provides the latest technological information, software resources, and practical technical tutorials."
+            "addDate": 1718526478563,
+            "title": "Browse Fans",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/liulanmi.com.png",
+            "url": "https://liulanmi.com/",
+            "description": "Browsing enthusiasts provide practical tools and the latest information to help you efficiently surf the internet and explore the online world."
           },
           {
             "type": "link",
-            "addDate": 1718526478521,
-            "title": "Browse Fans",
-            "icon": "assets/logo/liulanmi.com.png",
-            "url": "https://liulanmi.com/",
-            "description": "Browsing enthusiasts provide practical tools and the latest information to help you efficiently surf the internet and explore the online world."
+            "addDate": 1718526478565,
+            "title": "Anti Dou software",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.apprcn.com.png",
+            "url": "https://www.apprcn.com/",
+            "description": "Discover practical tools and niche software to improve macOS efficiency"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478566,
+            "title": "QiuQuan Blog",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.qiuquan.cc.png",
+            "url": "https://www.qiuquan.org/",
+            "description": "Optimization tool resource station for software enthusiasts"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478567,
+            "title": "QingKuanzhi",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.flighty.cn.png",
+            "url": "https://www.flighty.cn/",
+            "description": "Organizing and recommending various software tools, practical applications, and related resources"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478598,
+            "title": "Ma Xiaobang",
+            "icon": "https://favicon.im/maxiaobang.com",
+            "url": "https://www.maxiaobang.com/",
+            "description": "Focus on niche software recommendation, scientific online experience sharing, here are a variety of computer mobile phone use skills, as well as fun and useful Internet experience!"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478622,
+            "title": "Miracle Show Toolbox",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.qijishow.com.png",
+            "url": "https://www.qijishow.com/down/index",
+            "description": "Miracle Show Toolbox integrates practical tools and resource downloads, making it convenient and efficient."
           }
         ]
       },
       {
         "type": "folder",
-        "addDate": 1718526478584,
+        "addDate": 1718526478626,
         "title": "Win system",
         "children": [
           {
             "type": "link",
-            "addDate": 1718526478585,
-            "title": "Minimalist System",
-            "icon": "assets/logo/www.sysmini.com.png",
+            "addDate": 1718526478627,
+            "title": "Minimalist system",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.sysmini.com.png",
             "url": "https://www.sysmini.com/",
             "description": "Provide a pure version of the Windows operating system image and commonly used software"
           },
           {
             "type": "link",
-            "addDate": 1718526478586,
+            "addDate": 1718526478628,
             "title": "Puresys Pure System",
-            "icon": "assets/logo/www.puresys.net.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.puresys.net.png",
             "url": "https://www.puresys.net/",
             "description": "Pure version Windows system download"
           },
           {
             "type": "link",
-            "addDate": 1718526478587,
+            "addDate": 1718526478629,
             "title": "The original version of the MSN system",
-            "icon": "assets/logo/www.imsdn.cn.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.imsdn.cn.png",
             "url": "https://www.imsdn.cn/",
             "description": "Provide Microsoft's official original Windows operating system image file"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478632,
+            "title": "MSN System Library",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.xitongku.com.png",
+            "url": "https://www.xitongku.com/",
+            "description": "Focused on providing Windows operating system image files"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478635,
+            "title": "LDTools",
+            "icon": "https://favicon.im/tool.pc.wiki",
+            "url": "https://tool.pc.wiki/",
+            "description": "Focused on providing a free, convenient, and secure online tool collection website"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582490996,
+            "title": "Windows / Office Activation Guide",
+            "icon": "assets/logo/www.maxiaobang.com.png",
+            "url": "https://www.maxiaobang.com/12476.html",
+            "description": "How to use HEU_KMS activator, with download notes"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478645,
+        "title": "Mac software",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478646,
+            "title": "Mac Poison",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.macdo.cn.png",
+            "url": "https://www.macdo.cn/",
+            "description": "Free software resource download/Mac usage tips and system tutorials"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478647,
+            "title": "Marco Pineapple",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.macbl.com.png",
+            "url": "https://www.macbl.com/",
+            "description": "Mac/iPhone app discovery, recommendation, and tutorial sharing"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478649,
+            "title": "Apple Software Box",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.macappbox.com.png",
+            "url": "https://www.macappbox.com/",
+            "description": "A website dedicated to sharing Mac software"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478650,
+            "title": "Mark Meow",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.macat.vip.png",
+            "url": "https://www.macat.vip/",
+            "description": "Mac genuine software resource navigation/Mac usage tutorial sharing"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478651,
+            "title": "Digit77.com",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.digit77.com.png",
+            "url": "https://www.digit77.com/",
+            "description": "Digit77 focuses on digital marketing, providing one-stop solutions for SEO optimization, social media promotion, and more."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478664,
+        "title": "Mac system",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478665,
+            "title": "Black Apple House",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/imacos.top.png",
+            "url": "https://imacos.top/",
+            "description": "Download MAC system image resources"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478666,
+            "title": "Apple System Home",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/macoshome.com.png",
+            "url": "https://macoshome.com/",
+            "description": "Mac software, system sharing, and software tutorials"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478667,
+        "title": "Win driver",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478668,
+            "title": "Drive the Sky",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.drvsky.com.png",
+            "url": "https://www.drvsky.com/",
+            "description": "Drive Sky provides a massive number of genuine driver downloads, which are safe and reliable, and easily solve computer hardware driver problems."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478669,
+            "title": "IT Sky",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.itsk.com.png",
+            "url": "https://www.itsk.com/",
+            "description": "IT Sky focuses on system packaging and deployment technology, providing practical tools and rich tutorials."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478670,
+            "title": "CEO Driver",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.sysceo.com.png",
+            "url": "https://www.sysceo.com/",
+            "description": "One click installation of computer drivers, intelligent hardware recognition, and easy resolution of driver issues."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478671,
+        "title": "Android software",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796582215606,
+            "title": "Legado Reader",
+            "icon": "assets/logo/github.com.png",
+            "url": "https://github.com/gedoor/legado",
+            "description": "Open-source ebook reader with custom book sources"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215624,
+            "title": "Image Toolbox",
+            "icon": "assets/logo/github.com.png",
+            "url": "https://github.com/T8RIN/ImageToolbox",
+            "description": "All-in-one Android image editor for cropping, filters and conversion"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478570,
+            "title": "Translate application",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.iapps.me.png",
+            "url": "https://www.iapps.me/",
+            "description": "Curated picks of quality Android apps"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478673,
+            "title": "I3 Integrated Community",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.i3zh.com.png",
+            "url": "https://www.i3zh.com/",
+            "description": "Welcome to the i3 comprehensive community, share resources, exchange experiences, and explore the infinite possibilities of open source hardware together!"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478675,
+            "title": "Maple Sound Application",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.fy6b.com.png",
+            "url": "https://www.fy6b.com/",
+            "description": "A personal blog style resource site dedicated to sharing free, green, non-toxic and widely applicable practical software"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478676,
+            "title": "Huluxia official website",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/wap.huluxia.com.png",
+            "url": "https://wap.huluxia.com/?v=1",
+            "description": "One stop mobile game assistance and gaming community platform"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478677,
+            "title": "Coolapk",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.coolapk.com.png",
+            "url": "https://www.coolapk.com/",
+            "description": "Android application download/gaming technology exchange community"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478685,
+        "title": "Chrome plugin",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478697,
+            "title": "Recommended popular Chrome plugins",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/extensiondock.com.png",
+            "url": "https://extensiondock.com/en",
+            "langUrl": "https://extensiondock.com/en",
+            "description": "Your Chrome browser high-performance plugin hub"
+          },
+          {
+            "type": "link",
+            "addDate": 1796578736366,
+            "title": "AdGuard",
+            "icon": "assets/logo/adguard.com.png",
+            "url": "https://adguard.com/en/welcome.html",
+            "langUrl": "https://adguard.com/en/welcome.html",
+            "description": "A veteran ad blocker that removes ads, blocks trackers and filters malicious or phishing sites."
+          },
+          {
+            "type": "link",
+            "addDate": 1796578734713,
+            "title": "uBlock Origin",
+            "icon": "assets/logo/ublockorigin.com.png",
+            "url": "https://ublockorigin.com/",
+            "description": "Open-source, lightweight ad and tracker blocker with customizable filter lists."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478686,
+            "title": "Userscript.Zone",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.userscript.zone.png",
+            "url": "https://www.userscript.zone/",
+            "description": "One stop access and management of user scripts, easily enhancing browsing experience."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478687,
+            "title": "Greasy Fork",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/greasyfork.org.png",
+            "url": "https://greasyfork.org/",
+            "description": "A well-known user script sharing platform"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478698,
+        "title": "System PE",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478699,
+            "title": "Youqitong PE",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.itsk.com.png",
+            "url": "https://www.itsk.com/thread/431283",
+            "description": "Provide professional Windows PE system boot disk creation tools"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478700,
+            "title": "Hummingbird PE",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.fengpe.top.png",
+            "url": "https://www.fengpe.top/",
+            "description": "Focused on providing Windows PE tool downloads"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478701,
+            "title": "CMDPE Network Version",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.cmdpe.com.png",
+            "url": "https://www.cmdpe.com/",
+            "description": "CMDpe Network Edition provides an online PE system that supports remote system maintenance and data recovery."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478714,
+            "title": "Ventoy",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.ventoy.net.png",
+            "url": "https://www.ventoy.net/index.html",
+            "description": "New generation open-source multi system boot USB tool"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478715,
+            "title": "iVentoy",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.iventoy.com.png",
+            "url": "https://www.iventoy.com/index.html",
+            "description": "Innovator of open-source USB bootable tool"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478718,
+        "title": "Desktop beautification",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478719,
+            "title": "To beautify",
+            "icon": "https://favicon.im/zhutix.com",
+            "url": "https://zhutix.com/",
+            "description": "A website dedicated to beautifying Windows computer systems"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478721,
+        "title": "Other software tools",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478744,
+            "title": "Firefox browser",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.firefox.com.png",
+            "url": "https://www.firefox.com/en-CA/",
+            "langUrl": "https://www.firefox.com/en-CA/",
+            "description": "Free and open-source web browsers"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478725,
+            "title": "Everything",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.voidtools.com.png",
+            "url": "https://www.voidtools.com/",
+            "description": "Windows Platform File Search Tool"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478726,
+            "title": "Office Tool Plus",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/otp.landian.vip.png",
+            "url": "https://otp.landian.vip/",
+            "description": "One click deployment and activation of the Office family bucket, easy customization and personalized installation."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478743,
+            "title": "Google Chrome",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.google.com.png",
+            "url": "https://www.google.com/intl/en/chrome/",
+            "description": "Google Chrome official download, providing a secure and fast browsing experience."
           }
         ]
       }
-    ]
+    ],
+    "emoji": "💻"
   },
   {
     "type": "folder",
-    "addDate": 1718526478710,
-    "title": "Programming Development",
-    "emoji": "⌨️",
-    "children": [
-      {
-        "type": "link",
-        "addDate": 1718526478711,
-        "title": "Aura",
-        "icon": "assets/logo/aura.build.png",
-        "url": "https://aura.build",
-        "description": "Generate beautiful website pages, template browsing, and remix customization through AI"
-      },
-      {
-        "type": "link",
-        "addDate": 1718526478712,
-        "title": "Favicon.im",
-        "icon": "assets/logo/favicon.im.png",
-        "url": "https://favicon.im/",
-        "description": "One click generation of website icons, supporting multiple formats for download, simple and fast."
-      },
-      {
-        "type": "link",
-        "addDate": 1718526478713,
-        "title": "Visual Studio Code Download",
-        "icon": "assets/logo/code.visualstudio.com.png",
-        "url": "https://code.visualstudio.com/",
-        "description": "Microsoft's official free code editor supports multilingual development and rich plugin extensions."
-      }
-    ]
-  },
-  {
-    "type": "folder",
-    "addDate": 1718526478738,
-    "title": "Website Navigation",
-    "emoji": "🧭",
+    "addDate": 1796581937805,
+    "title": "Resource Library",
     "children": [
       {
         "type": "folder",
-        "addDate": 1718526478739,
+        "addDate": 1796586313196,
+        "title": "Ebooks & Rare Books",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796581934821,
+            "title": "Book Dash",
+            "icon": "assets/logo/bookdash.org.png",
+            "url": "https://bookdash.org/books",
+            "description": "Free children's picture books to read online, download or print"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581934848,
+            "title": "Ebook Treasure Chest",
+            "icon": "assets/logo/jbiaojerry.github.io.png",
+            "url": "https://jbiaojerry.github.io/ebook-treasure-chest",
+            "description": "Downloadable ebook collection"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581934868,
+            "title": "Memory of the World",
+            "icon": "assets/logo/library.memoryoftheworld.org.png",
+            "url": "https://library.memoryoftheworld.org",
+            "description": "Digital library of manuscripts, archives, maps and audiovisual heritage"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581934908,
+            "title": "ChinaTextbook",
+            "icon": "assets/logo/github.com.png",
+            "url": "https://github.com/TapXWorld/ChinaTextbook",
+            "description": "PDF textbooks from Chinese primary school to university"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935036,
+            "title": "Shuge",
+            "icon": "assets/logo/new.shuge.org.png",
+            "url": "https://new.shuge.org",
+            "description": "Curated digital library of Chinese rare books and scanned classics"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796586313386,
+        "title": "Academic & Papers",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796581934888,
+            "title": "China Standards Platform",
+            "icon": "assets/logo/std.samr.gov.cn.png",
+            "url": "https://std.samr.gov.cn",
+            "description": "Official platform for Chinese national and industry standards"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581934928,
+            "title": "Google Scholar Mirror",
+            "icon": "assets/logo/so.cljtscd.com.png",
+            "url": "https://so.cljtscd.com",
+            "description": "Working mirror of Google Scholar for paper search"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581934968,
+            "title": "PubScholar",
+            "icon": "assets/logo/pubscholar.cn.png",
+            "url": "https://pubscholar.cn",
+            "description": "CAS public academic platform for paper search and full text"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935076,
+            "title": "National Center for Philosophy and Social Sciences Documentation",
+            "icon": "assets/logo/www.ncpssd.cn.png",
+            "url": "https://www.ncpssd.cn",
+            "description": "Open-access humanities and social science literature platform"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796586313024,
+        "title": "Courses & Practice",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796581935096,
+            "title": "Kiddoworksheets",
+            "icon": "assets/logo/www.kiddoworksheets.com.png",
+            "url": "https://www.kiddoworksheets.com",
+            "description": "Free printable worksheets for preschool and primary school"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935115,
+            "title": "LingoHut",
+            "icon": "assets/logo/www.lingohut.com.png",
+            "url": "https://www.lingohut.com/zh",
+            "description": "Free language lessons in more than 45 languages"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935135,
+            "title": "EdClub",
+            "icon": "assets/logo/www.edclub.com.png",
+            "url": "https://www.edclub.com/zh/library",
+            "description": "Online pinyin and typing practice courses"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935174,
+            "title": "Xigua Creator Academy",
+            "icon": "assets/logo/daxue.ixigua.com.png",
+            "url": "https://daxue.ixigua.com",
+            "description": "Free courses on video creation for independent creators"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935213,
+            "title": "National Smart Education Platform",
+            "icon": "assets/logo/www.smartedu.cn.png",
+            "url": "https://www.smartedu.cn",
+            "description": "Official smart education platform of China's Ministry of Education"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796586313351,
+        "title": "Science & General Knowledge",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796581935250,
+            "title": "MuscleWiki",
+            "icon": "assets/logo/musclewiki.com.png",
+            "url": "https://musclewiki.com",
+            "langUrl": "https://musclewiki.com",
+            "description": "Exercise guides organized by muscle group"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935232,
+            "title": "Medical Micro-vision",
+            "icon": "assets/logo/www.mvyxws.com.png",
+            "url": "https://www.mvyxws.com",
+            "description": "Medical science video platform with expert explanations"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935289,
+            "title": "All History",
+            "icon": "assets/logo/www.allhistory.com.png",
+            "url": "https://www.allhistory.com",
+            "description": "History explained through timelines and relationship maps"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796586039246,
+        "title": "Wallpaper Sites",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796586039931,
+            "title": "Bizhib Wallpapers",
+            "icon": "assets/logo/www.bizhib.com.png",
+            "url": "https://www.bizhib.com/",
+            "description": "Free download of 4K computer, mobile phone, and fish screen wallpaper"
+          },
+          {
+            "type": "link",
+            "addDate": 1796586039976,
+            "title": "Moely",
+            "icon": "assets/logo/www.moely.link.ico",
+            "url": "https://www.moely.link/",
+            "description": "Cute anime beauty map and wallpaper station"
+          },
+          {
+            "type": "link",
+            "addDate": 1796586039998,
+            "title": "Yuanqi Desktop",
+            "icon": "assets/logo/desk.duba.com.ico",
+            "url": "https://desk.duba.com/",
+            "description": "Dynamic Wallpaper and Desktop Beautification Tools"
+          },
+          {
+            "type": "link",
+            "addDate": 1796586040071,
+            "title": "Tooopen Gallery",
+            "icon": "assets/logo/desk.tooopen.com.ico",
+            "url": "https://desk.tooopen.com/",
+            "description": "High definition mobile wallpaper and beautiful picture download"
+          },
+          {
+            "type": "link",
+            "addDate": 1796586040094,
+            "title": "Baozang Gallery",
+            "icon": "assets/logo/www.baozangtuku.com.ico",
+            "url": "https://www.baozangtuku.com/",
+            "description": "Commercial images and 4K wallpapers without watermarks"
+          }
+        ]
+      }
+    ],
+    "emoji": "📦"
+  },
+  {
+    "type": "folder",
+    "addDate": 1718526478752,
+    "title": "Programming Development",
+    "children": [
+      {
+        "type": "folder",
+        "addDate": 1796586039228,
+        "title": "Source Code & CMS",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796586039266,
+            "title": "YYDS Source",
+            "icon": "assets/logo/www.yydsym.com.png",
+            "url": "https://www.yydsym.com/",
+            "description": "Free PHP website source code, templates, and AI plugin download platform"
+          },
+          {
+            "type": "link",
+            "addDate": 1796586039288,
+            "title": "Hexo",
+            "icon": "assets/logo/hexo.io.ico",
+            "url": "https://hexo.io/zh-cn/",
+            "description": "A static blog generation framework based on Node.js"
+          },
+          {
+            "type": "link",
+            "addDate": 1796586039311,
+            "title": "Typecho",
+            "url": "https://typecho.org/",
+            "description": "Lightweight and open-source PHP blog and website building program"
+          },
+          {
+            "type": "link",
+            "addDate": 1796586039359,
+            "title": "Zhaoxi Studio",
+            "icon": "assets/logo/www.zxiyun.com.png",
+            "url": "https://www.zxiyun.com/",
+            "description": "Website building and technical blog for novice webmasters"
+          },
+          {
+            "type": "link",
+            "addDate": 1796586039382,
+            "title": "Shoufa Resources",
+            "icon": "assets/logo/www.sfzyw.com.png",
+            "url": "https://www.sfzyw.com/",
+            "description": "Free PHP source code and popular website building resources download"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796586313304,
+        "title": "Dev Tools",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478772,
+            "title": "Rookie Tools",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.jyshare.com.png",
+            "url": "https://www.jyshare.com/",
+            "description": "Provide developers with rich online tools and code snippets to assist in efficient programming."
+          },
+          {
+            "type": "link",
+            "addDate": 1796580795799,
+            "title": "Linux Command Search",
+            "icon": "assets/logo/wangchujiang.com.png",
+            "url": "https://wangchujiang.com/linux-command",
+            "description": "Searchable Linux command reference with usage examples"
+          },
+          {
+            "type": "link",
+            "addDate": 1796584572282,
+            "title": "BBjsencrypt",
+            "icon": "assets/logo/www.bbjsencrypt.com.png",
+            "url": "https://www.bbjsencrypt.com",
+            "description": "JS code is encrypted online, with multiple algorithms mixed and confused to protect front-end code from easy reading and theft."
+          },
+          {
+            "type": "link",
+            "addDate": 1796584572300,
+            "title": "JSjiami",
+            "icon": "assets/logo/www.jsjiami.com.png",
+            "url": "https://www.jsjiami.com",
+            "description": "JS obfuscation, encryption, and compression are integrated, and after encryption, they are irreversible, balancing code protection and running efficiency."
+          },
+          {
+            "type": "link",
+            "addDate": 1796584572264,
+            "title": "Xiake GitHub Proxy",
+            "icon": "assets/logo/xiake.pro.png",
+            "url": "https://xiake.pro",
+            "description": "GitHub download acceleration agent, supporting Releases, Archive, raw.githubusercontent.com, API, Git clone acceleration."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796586313287,
+        "title": "AI Coding Assistants",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478753,
+            "title": "Aura",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/aura.build.png",
+            "url": "https://www.aura.build/",
+            "description": "Generate beautiful website pages, template browsing, and remix customization through AI"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478771,
+            "title": "No-code",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/lingdaima.com.png",
+            "url": "https://lingdaima.com/",
+            "description": "Zero code allows even those who don't understand programming to easily build professional websites and applications."
+          },
+          {
+            "type": "link",
+            "addDate": 1796580795904,
+            "title": "TRAE AI Coding",
+            "icon": "assets/logo/www.trae.com.cn.png",
+            "url": "https://www.trae.com.cn/",
+            "description": "AI-assisted coding with auto-completion and fixes"
+          },
+          {
+            "type": "link",
+            "addDate": 1796580795922,
+            "title": "Doubao MarsCode",
+            "icon": "assets/logo/www.marscode.cn.png",
+            "url": "https://www.marscode.cn/",
+            "description": "ByteDance AI coding assistant with completion and chat"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796586312668,
+        "title": "Tutorials & Docs",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478768,
+            "title": "Rookie Tutorial",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.runoob.com.png",
+            "url": "https://www.runoob.com/",
+            "description": "Rookie Tutorial: Beginner's Programming with Zero Foundation, providing a free online learning platform with rich examples."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478769,
+            "title": "White Moon Black Feather",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.byhy.net.png",
+            "url": "https://www.byhy.net/",
+            "description": "Baiyue Heiyu: A practical tutorial website dedicated to Python and automated testing technology, providing free and systematic learning resources."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478770,
+            "title": "Markdown Tutorial",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/markdown.com.cn.png",
+            "url": "https://markdown.com.cn/",
+            "description": "Markdown syntax Chinese tutorial, providing quick start and practical examples to help you easily master efficient writing."
+          },
+          {
+            "type": "link",
+            "addDate": 1796580795817,
+            "title": "Java Full-Stack Knowledge Base",
+            "icon": "assets/logo/pdai.tech.png",
+            "url": "https://pdai.tech",
+            "description": "Structured Java learning site from basics to architecture"
+          },
+          {
+            "type": "link",
+            "addDate": 1796580795851,
+            "title": "Front-end Roadmap",
+            "icon": "assets/logo/objtube.github.io.png",
+            "url": "https://objtube.github.io/front-end-roadmap/",
+            "description": "Front-end learning roadmap with curated resources"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935057,
+            "title": "Free Chinese Programming Books",
+            "icon": "assets/logo/github.com.png",
+            "url": "https://github.com/justjavac/free-programming-books-zh_CN",
+            "description": "Index of free Chinese programming books by language"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796586312656,
+        "title": "Open Source & Community",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478758,
+            "title": "GitHub",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/github.com.png",
+            "url": "https://github.com/",
+            "description": "The world's largest open source community, a platform for developers to collaborate, host code, and share projects."
+          },
+          {
+            "type": "link",
+            "addDate": 1796580795746,
+            "title": "V2EX",
+            "icon": "assets/logo/www.v2ex.com.jpg",
+            "url": "https://www.v2ex.com",
+            "description": "Community for programmers and geeks to share and discuss"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478776,
+            "title": "Front end",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.fecoder.cn.png",
+            "url": "https://www.fecoder.cn/",
+            "description": "A community designed specifically for front-end developers to share technical expertise, practical tools, and the latest industry trends."
+          },
+          {
+            "type": "link",
+            "addDate": 1796580795782,
+            "title": "OSChina Open Source Library",
+            "icon": "assets/logo/www.oschina.net.png",
+            "url": "https://www.oschina.net/project",
+            "description": "Library of tens of thousands of open-source projects"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478763,
+            "title": "OneNav Open Source Bookmarks",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.onenav.top.png",
+            "url": "https://www.onenav.top/",
+            "description": "OneNav is a concise and efficient open-source bookmark management tool that supports cloud synchronization and fast retrieval."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796586312780,
+        "title": "Dev Environment & Hosting",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478755,
+            "title": "Visual Studio Code Download",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/code.visualstudio.com.png",
+            "url": "https://code.visualstudio.com/",
+            "description": "Microsoft's official free code editor supports multilingual development and rich plugin extensions."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478757,
+            "title": "Python.org",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.python.org.png",
+            "url": "https://www.python.org/",
+            "description": "Python official website, an authoritative learning resource and community communication platform."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478759,
+            "title": "Netlify",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/app.netlify.com.png",
+            "url": "https://app.netlify.com/",
+            "description": "Netlify is a modern website hosting platform that supports rapid deployment, continuous integration, and automated building."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478760,
+            "title": "Vercel",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/vercel.com.png",
+            "url": "https://vercel.com/",
+            "description": "A globally leading cloud platform that enables developers to quickly deploy websites and serverless functions."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478756,
+            "title": "Online Visual Studio Code",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/vscode.dev.png",
+            "url": "https://vscode.dev/?vscode-lang=zh-cn",
+            "description": "Run VS Code in the browser and program online anytime, anywhere."
+          }
+        ]
+      }
+    ],
+    "emoji": "⌨️"
+  },
+  {
+    "type": "folder",
+    "addDate": 1718526478780,
+    "title": "Website Navigation",
+    "children": [
+      {
+        "type": "folder",
+        "addDate": 1718526478781,
         "title": "Minimalist Start Page",
         "children": [
           {
             "type": "link",
-            "addDate": 1718526478740,
+            "addDate": 1718526478782,
             "title": "Lime Start Page",
-            "icon": "assets/logo/limestart.cn.png",
+            "icon": "https://favicon.im/limestart.cn",
             "url": "https://www.limestart.cn/",
             "description": "A fresh and simple browser start page that integrates search, bookmarks, and practical tools to help you efficiently start every day."
           },
           {
             "type": "link",
-            "addDate": 1718526478741,
-            "title": "iLinks",
-            "icon": "assets/logo/xydh.fun.png",
-            "url": "https://xydh.fun/",
-            "description": "A one-stop personal navigation website that aggregates commonly used URLs, making online life more efficient and convenient."
+            "addDate": 1718526478784,
+            "title": "Find a new tag",
+            "icon": "https://favicon.im/zyzwz.cn",
+            "url": "https://zyzwz.cn/",
+            "description": "Find new tags and intelligently recommend high-quality websites to help you efficiently discover the Xintiandi of the Internet."
           },
           {
             "type": "link",
-            "addDate": 1718526478742,
-            "title": "Find a new tag",
-            "icon": "assets/logo/zyzwz.cn.png",
-            "url": "https://zyzwz.cn/",
-            "description": "Find new tags and intelligently recommend high-quality websites to help you efficiently discover the Xintiandi of the Internet."
+            "addDate": 1718526478785,
+            "title": "Catch fish and duck",
+            "icon": "https://favicon.im/zhuayuya.com",
+            "url": "https://zhuayuya.com/",
+            "description": "Catch fish and ducks, gather online discount information, update daily, easy shopping and save money."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478786,
+            "title": "HiPC",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.haipc.cn.png",
+            "url": "https://www.haipc.cn/?10l_2307e",
+            "description": "HiPC: A one-stop AI assistant that helps with efficient learning, office work, and creation."
           }
         ]
       },
       {
         "type": "folder",
-        "addDate": 1718526478751,
+        "addDate": 1718526478793,
         "title": "Comprehensive navigation",
         "children": [
           {
             "type": "link",
-            "addDate": 1718526478752,
+            "addDate": 1718526478794,
             "title": "Jushen Shop Navigation",
-            "icon": "assets/logo/jspoo.com.png",
+            "icon": "https://favicon.im/jspoo.com",
             "url": "https://www.jspoo.com/",
             "description": "Jushenpu Navigation, a one-stop gathering of high-quality resources from the entire network, helps you efficiently reach the website you need."
           },
           {
             "type": "link",
-            "addDate": 1718526478753,
-            "title": "Longxuan Navigation",
-            "icon": "assets/logo/ilxdh.com.png",
-            "url": "http://ilxdh.com/",
-            "description": "Longxuan Navigation: Gathering high-quality resources from the entire network, providing a concise and efficient one-stop website navigation."
-          },
-          {
-            "type": "link",
-            "addDate": 1718526478754,
+            "addDate": 1718526478796,
             "title": "OpenI Internet Navigation",
-            "icon": "assets/logo/ai.openi.cn.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/ai.openi.cn.png",
             "url": "https://ai.openi.cn/",
             "description": "OpenI online navigation gathers various high-quality website resources to help you explore the Internet world efficiently."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "type": "folder",
-    "addDate": 1718526478976,
-    "title": "Content News",
-    "emoji": "📰",
-    "children": [
-      {
-        "type": "folder",
-        "addDate": 1718526478977,
-        "title": "personal website",
-        "children": [
-          {
-            "type": "link",
-            "addDate": 1718526478978,
-            "title": "AI Research Institute",
-            "icon": "assets/logo/www.aiyjs.com.png",
-            "url": "https://www.aiyjs.com/",
-            "description": "Focusing on sharing AI technology, gathering cutting-edge information and practical tools to help you explore the intelligent future."
           },
           {
             "type": "link",
-            "addDate": 1718526478979,
-            "title": "Artifact Collection",
-            "icon": "assets/logo/shenqi.io.png",
-            "url": "https://shenqi.io/",
-            "description": "Discover and download practical and useful computer software in the artifact collection."
+            "addDate": 1718526478797,
+            "title": "789 popular website navigation",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/789bh.com.png",
+            "url": "https://789bh.com/",
+            "description": "Selected popular website navigation, one-stop quick access to commonly used resources."
           },
           {
             "type": "link",
-            "addDate": 1718526478980,
-            "title": "One network, one craftsman",
-            "icon": "assets/logo/ywyj.cn.png",
-            "url": "https://ywyj.cn/",
-            "description": "Gathering exquisite craftsmanship, creating a one-stop quality home life."
+            "addDate": 1718526478798,
+            "title": "Maze Navigation",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.plnav.com.png",
+            "url": "https://www.plnav.com/",
+            "description": "Easily discover high-quality websites, and the Mi Lu navigation helps you quickly find your desired resources."
           }
         ]
       },
       {
         "type": "folder",
-        "addDate": 1718526478993,
+        "addDate": 1718526478910,
+        "title": "Design Navigation",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478911,
+            "title": "Search Map Navigation",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.91sotu.com.png",
+            "url": "https://www.91sotu.com/",
+            "description": "Collect massive image resources and easily obtain high-definition materials with one click search."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478912,
+            "title": "Black Navigation",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/heidh.com.png",
+            "url": "https://heidh.com/",
+            "description": "One stop black technology resource navigation, aggregating practical tools and premium websites across the entire network."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478913,
+            "title": "Goodbye Navigation",
+            "icon": "https://favicon.im/88sheji.cn",
+            "url": "https://www.88sheji.cn/",
+            "description": "Professional design resource navigation station, gathering massive inspiration and practical tools."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478914,
+            "title": "Art designer",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.meigong8.com.png",
+            "url": "https://www.meigong8.com/",
+            "description": "A professional art tutorial and design resource sharing platform to help you easily improve your design skills."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478931,
+            "title": "Youshi Navigation Official Website",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/hao.uisdc.com.png",
+            "url": "https://hao.uisdc.com/",
+            "description": "Gather top design resources, update selected materials daily, and provide designers with a one-stop inspiration navigation."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478933,
+        "title": "IT technology navigation",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478934,
+            "title": "Technical Navigation Network",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.jishu5.com.png",
+            "url": "https://www.jishu5.com/",
+            "description": "Technical Navigation Network: Selected high-quality technical resources, one-stop discovery of essential tools and tutorials for programming and development."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478935,
+            "title": "VIPBIC navigation",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.vipbic.com.png",
+            "url": "https://www.vipbic.com/discover",
+            "description": "VIPBIC Navigation: Selected high-quality websites, one-stop quick access to commonly used resources."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478936,
+            "title": "Attentive iOS Navigation",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/93665.xin.png",
+            "url": "https://93665.xin/",
+            "description": "The most comprehensive and practical iOS app navigation, one-stop solution for your download needs."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478937,
+            "title": "Front end navigation",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/lee.js.org.png",
+            "url": "https://lee.js.org/My-Nav/FrontEnd/",
+            "description": "A must-have resource navigation for front-end developers, gathering various tools, frameworks, and learning materials."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478942,
+        "title": "AI tool navigation",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478975,
+            "title": "AIBase",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.aibase.com.png",
+            "url": "https://www.aibase.com/",
+            "langUrl": "https://www.aibase.com/",
+            "description": "A navigation platform for discovering and evaluating artificial intelligence tools"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478978,
+            "title": "ToolAI",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/toolai.io.png",
+            "url": "https://www.toolai.io/",
+            "langUrl": "https://www.toolai.io/",
+            "description": "Navigation website for artificial intelligence tools"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478944,
+            "title": "AI toolset official website",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/ai-bot.cn.png",
+            "url": "https://ai-bot.cn/",
+            "description": "Explore the official website of the AI toolset, discover practical AI tools, and improve efficiency and creativity."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478945,
+            "title": "AI Toolbox",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.aiodt.com.png",
+            "url": "https://www.aiodt.com/",
+            "description": "AI Toolbox, a one-stop aggregation of massive AI tools to help you efficiently solve work and creative problems."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478973,
+            "title": "AI navigation (aidh. net)",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/aidh.net.png",
+            "url": "https://www.aidh.net/",
+            "description": "A website dedicated to collecting and organizing artificial intelligence tools"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478980,
+        "title": "Office learning navigation",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478981,
+            "title": "Classic Navigation",
+            "icon": "https://favicon.im/m.505dh.com",
+            "url": "http://m.505dh.com/",
+            "description": "Provide online search and reading of classic ancient books to facilitate the acquisition of traditional Chinese cultural knowledge."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478982,
+            "title": "Push Pin Office Navigation",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.tudingyy.com.png",
+            "url": "https://www.tudingyy.com/",
+            "description": "One stop office resource navigation, massive tools and templates to help with efficient office work."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478986,
+            "title": "Office Navigation",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.bgrdh.com.png",
+            "url": "https://www.bgrdh.com/",
+            "description": "Focusing on improving office efficiency, aggregating a massive amount of practical tools and resources to help you work efficiently."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478988,
+            "title": "Learn Navigation",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.xue8nav.com.png",
+            "url": "https://www.xue8nav.com/",
+            "description": "Study Bar Navigation, a one-stop platform for discovering and sharing high-quality learning resources."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478992,
+        "title": "Image resource navigation",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478993,
+            "title": "Inspiration Navigation",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.jusotu.com.png",
+            "url": "https://www.jusotu.com/",
+            "description": "Inspiration navigation, discovering the starting point of creativity, gathering massive design resources and inspiration."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478995,
+        "title": "Movie Navigation",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478997,
+            "title": "BT Magnetic Search",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.cilimiao.cn.png",
+            "url": "https://www.cilimiao.cn/",
+            "description": "BT Magnetic Search provides massive magnetic link resources and supports fast and accurate search."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478998,
+            "title": "Thunder Magnetic Navigation",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/xunleis.cc.png",
+            "url": "https://xunleis.cc/",
+            "description": "A one-stop magnetic link search engine that aggregates resources from across the internet, making it easy to discover popular movies, TV shows, and downloadable content."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478999,
+            "title": "AnYi Film and Television Navigation",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/anee.cc.png",
+            "url": "https://anee.cc/",
+            "description": "Comfortable film and television navigation, precise classification of massive resources, one-stop access to favorite movies."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479000,
+            "title": "Top Film Nav",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/16ys.top.png",
+            "url": "https://16ys.top/",
+            "description": "Discover world-class film and television resources, with professional navigation leading you directly to exciting content."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526479005,
+        "title": "E-book navigation",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796586041220,
+            "title": "Panda Search Nav",
+            "icon": "assets/logo/xmsoushu.com.ico",
+            "url": "https://xmsoushu.com/",
+            "description": "E-book and Learning Resource Aggregation Search Navigation"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526479013,
+        "title": "Music Navigation",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526479014,
+            "title": "Zaimusic music navigation",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.zaimusic.cn.png",
+            "url": "http://www.zaimusic.cn/",
+            "description": "A professional music navigation station that selects high-quality music resources from across the internet to help you quickly find your favorite songs."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526479008,
+        "title": "AGC navigation",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526479009,
+            "title": "ACG Navigation",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.acgdh.top.png",
+            "url": "https://www.acgdh.top/",
+            "description": "One stop ACG resource navigation, easy to discover high-quality content such as anime, games, comics, etc."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479010,
+            "title": "Dimension Dog",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/acgdog.com.png",
+            "url": "https://acgdog.com/",
+            "description": "Gather popular anime resources and provide free high-definition online viewing and downloading."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479012,
+            "title": "Mio Navigation",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/nav.kasuie.cc.png",
+            "url": "https://nav.kasuie.cc/",
+            "description": "Mio Navigation: A concise and efficient personal website navigation that easily customizes your exclusive online starting point."
+          },
+          {
+            "type": "link",
+            "addDate": 1796586041357,
+            "title": "AniFun",
+            "icon": "assets/logo/anifun.cn.jpg",
+            "url": "https://anifun.cn/",
+            "description": "Anime and ACG Resource Navigation"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526479015,
+        "title": "Other navigation options",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526479016,
+            "title": "Boomcatcher",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/boomcatcher.com.png",
+            "url": "https://boomcatcher.com/",
+            "description": "Virtual amusement park! Small and fun fishing website navigation"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479017,
+            "title": "BlogDo Navigation",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.blog.do.png",
+            "url": "https://www.blog.do/",
+            "description": "Authoritative domestic blog and webmaster resource navigation website"
+          }
+        ]
+      }
+    ],
+    "emoji": "🧭"
+  },
+  {
+    "type": "folder",
+    "addDate": 1718526479018,
+    "title": "News & Media",
+    "children": [
+      {
+        "type": "folder",
+        "addDate": 1718526479019,
+        "title": "personal website",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526479029,
+            "title": "Blue Shirt Technology",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.bluelsqkj.com.png",
+            "url": "https://www.bluelsqkj.com/blog",
+            "description": "Blue Shirt Technology Blog shares cutting-edge technological insights and industry trends to help technology practitioners grow."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479022,
+            "title": "One network, one craftsman",
+            "icon": "https://favicon.im/ywyj.cn",
+            "url": "https://ywyj.cn/",
+            "description": "Gathering exquisite craftsmanship, creating a one-stop quality home life."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479023,
+            "title": "Interesting open-source community",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/hellogithub.com.png",
+            "url": "https://hellogithub.com/",
+            "description": "Discover and share interesting open-source projects, making it easy for tech enthusiasts to explore high-quality code."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479024,
+            "title": "ABABTOOLS",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/ababtools.com.png",
+            "url": "https://ababtools.com/",
+            "description": "Enjoy AI tools in one place, improve efficiency, and easily play with intelligent creation."
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526479035,
         "title": "Self media website",
         "children": [
           {
             "type": "link",
-            "addDate": 1718526478994,
+            "addDate": 1718526479036,
             "title": "Niche software",
-            "icon": "assets/logo/www.appinn.com.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.appinn.com.png",
             "url": "https://www.appinn.com/",
             "description": "Discover and share interesting and practical free software and mobile applications."
           },
           {
             "type": "link",
-            "addDate": 1718526478995,
+            "addDate": 1718526479037,
             "title": "Topbook",
-            "icon": "assets/logo/topbook.cc.png",
+            "icon": "https://favicon.im/topbook.cc",
             "url": "https://topbook.cc/",
             "description": "A digital tool and skill sharing platform dedicated to improving individual and team efficiency"
           },
           {
             "type": "link",
-            "addDate": 1718526478996,
+            "addDate": 1718526479038,
             "title": "Minority",
-            "icon": "assets/logo/sspai.com.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/sspai.com.png",
             "url": "https://sspai.com/",
             "description": "Discover high-quality applications and create an efficient digital lifestyle guide"
           }
         ]
       }
-    ]
+    ],
+    "emoji": "📰"
   },
   {
     "type": "folder",
-    "addDate": 1718526478997,
-    "title": "Fun website",
-    "emoji": "🎮",
+    "addDate": 1718526479039,
+    "title": "Fun & Leisure",
     "children": [
       {
-        "type": "link",
-        "addDate": 1718526478998,
-        "title": "FUUN.FUN",
-        "icon": "assets/logo/fuun.fun.png",
-        "url": "https://fuun.fun/",
-        "description": "FUUN.FUN: Discover creative inspiration, explore design aesthetics and practical tools."
+        "type": "folder",
+        "addDate": 1796582418648,
+        "title": "Pick & Play",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796582215920,
+            "title": "Tower Defense Games",
+            "icon": "assets/logo/www.tafang123.com.png",
+            "url": "http://www.tafang123.com/en/",
+            "langUrl": "http://www.tafang123.com/en/",
+            "description": "Browser tower defense games worth a whole afternoon"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479058,
+            "title": "OL Puzzle",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.olpuzzle.com.png",
+            "url": "https://www.olpuzzle.com",
+            "langUrl": "https://www.olpuzzle.com",
+            "description": "Online free puzzle game (OL Puzzle) is a platform that provides a large selection of high-quality free online puzzle games. It is committed to providing users with an intelligent and fun puzzle experience. Users can create, play, share puzzles on the platform, and compete with other users."
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215881,
+            "title": "Poki",
+            "icon": "assets/logo/poki.cn.png",
+            "url": "https://poki.com/",
+            "langUrl": "https://poki.com/",
+            "description": "Over 20,000 free browser games, no install needed"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215902,
+            "title": "Yikm Retro Games",
+            "icon": "assets/logo/www.yikm.net.png",
+            "url": "https://www.yikm.net",
+            "description": "Play classic Famicom-era games in the browser"
+          }
+        ]
       },
       {
-        "type": "link",
-        "addDate": 1718526478999,
-        "title": "Bookmark Earth",
-        "icon": "assets/logo/www.bookmarkearth.cn.png",
-        "url": "https://www.bookmarkearth.cn/",
-        "description": "Bookmark Earth: Collecting high-quality bookmarks shared by users worldwide, making it easy to discover and bookmark practical web resources."
+        "type": "folder",
+        "addDate": 1796582419045,
+        "title": "Brain Teasers",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796582215956,
+            "title": "Sudoku",
+            "icon": "assets/logo/sudoku.com.png",
+            "url": "https://sudoku.com/",
+            "langUrl": "https://sudoku.com/",
+            "description": "Free online sudoku with multiple difficulties and daily challenges"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215938,
+            "title": "Find the Invisible Cow",
+            "icon": "assets/logo/findtheinvisiblecow.com.png",
+            "url": "https://findtheinvisiblecow.com",
+            "description": "Find the hidden cow by following the sound"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215789,
+            "title": "Guess the Province",
+            "icon": "assets/logo/shengfen.top.png",
+            "url": "https://shengfen.top",
+            "description": "Guess Chinese provinces from the map"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215993,
+            "title": "SBTI Personality Test",
+            "icon": "assets/logo/www.sbti.sbs.png",
+            "url": "https://www.sbti.sbs",
+            "description": "Meme-flavored personality test with a shareable report"
+          }
+        ]
       },
       {
-        "type": "link",
-        "addDate": 1718526479000,
-        "title": "NASA",
-        "icon": "assets/logo/images.nasa.gov.png",
-        "url": "https://images.nasa.gov/",
-        "description": "Explore the wonders of the universe, download high-definition images for free from NASA's official image library."
+        "type": "folder",
+        "addDate": 1796582421979,
+        "title": "Simulators",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526479044,
+            "title": "GeoFS",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.geo-fs.com.png",
+            "url": "https://www.geo-fs.com/",
+            "description": "Fly around the world in a browser and experience a free flight simulator for real geographical environments."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479046,
+            "title": "Drive & Listen",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/drivenlisten.com.png",
+            "url": "https://drivefromhome.com/",
+            "description": "Simulate real driving, listen to various radio stations while driving, and experience global scenery."
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215826,
+            "title": "DJI Flight Simulator",
+            "icon": "assets/logo/start.dji.com.png",
+            "url": "https://start.dji.com",
+            "description": "Official DJI browser-based drone flight simulator"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215844,
+            "title": "GeekTyper",
+            "icon": "assets/logo/geektyper.com.jpg",
+            "url": "https://geektyper.com",
+            "description": "Turn your desktop into a movie-style hacker screen"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796582420674,
+        "title": "World Views",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526479061,
+            "title": "WindowSwap",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.window-swap.com.png",
+            "url": "https://www.window-swap.com/",
+            "description": "Share real window landscapes from around the world"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479048,
+            "title": "Global high-definition live camera",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.camscape.com.png",
+            "url": "https://www.camscape.com/showing/cityscapes/",
+            "description": "Stay at home and enjoy real-time street views of major cities around the world through high-definition cameras."
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215698,
+            "title": "AirPano",
+            "icon": "assets/logo/www.airpano.com.png",
+            "url": "https://www.airpano.com",
+            "description": "360-degree panoramas and videos of famous destinations worldwide"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215715,
+            "title": "NUKEMAP",
+            "icon": "assets/logo/nuclearsecrecy.com.png",
+            "url": "https://nuclearsecrecy.com/nukemap",
+            "description": "Visualize the blast effects of a nuclear weapon on a real map"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796582425531,
+        "title": "Time Killers",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526479043,
+            "title": "Sandcarving News",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/shadiao.plus.png",
+            "url": "https://shadiao.plus/",
+            "description": "A sand sculpture news hub that gathers bizarre and interesting stories from around the world, updated daily, and makes you laugh at your abs."
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215863,
+            "title": "Today Hot List",
+            "icon": "assets/logo/tophub.today.png",
+            "url": "https://tophub.today",
+            "description": "Aggregated trending lists across Chinese platforms"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479050,
+            "title": "Magical conch",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/x.magiconch.com.png",
+            "url": "https://x.magiconch.com/",
+            "description": "One click generation of meme images with 'electronic patina'"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935393,
+            "title": "Jiyao",
+            "icon": "assets/logo/www.cbaigui.com.png",
+            "url": "https://www.cbaigui.com/",
+            "description": "Illustrated catalogue of Chinese mythological creatures"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796582419895,
+        "title": "Craft & Create",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526479054,
+            "title": "Fold 'N Fly",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.foldnfly.com.png",
+            "url": "https://www.foldnfly.com/",
+            "description": "FoldNFly is a professional website dedicated to paper airplane design and folding teaching. Since its inception in 2008, it has developed into an essential online resource library for paper airplane enthusiasts worldwide."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479057,
+            "title": "PaperTexture",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/papertexture.io.png",
+            "url": "https://papertexture.io/",
+            "description": "PaperTexture is an AI driven retro paper background online generator designed to help designers and creators quickly generate high-quality paper texture images of various styles."
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479052,
+            "title": "Origami-Club",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/cn.origami-club.com.png",
+            "url": "http://cn.origami-club.com/",
+            "description": "Origami Club is an origami teaching platform that provides rich learning resources and communication spaces for origami enthusiasts worldwide."
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215751,
+            "title": "China Footprint Map",
+            "icon": "assets/logo/lab.magiconch.com.png",
+            "url": "https://lab.magiconch.com/china-ex",
+            "description": "Generate a map of the provinces you have visited"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796582421910,
+        "title": "Handy Gadgets",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526479063,
+            "title": "Recognizing Birds",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/birdfinder.app.png",
+            "url": "https://birdfinder.app",
+            "langUrl": "https://birdfinder.app",
+            "description": "Free AI bird recognition tool | Upload images to quickly identify tens of thousands of bird species in seconds"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479064,
+            "title": "Subway access",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.metroman.cn.png",
+            "url": "https://www.metroman.cn/en",
+            "langUrl": "https://www.metroman.cn/en",
+            "description": "Guide to Subway Line Inquiry and Transfer Planning in 50+Cities in China"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479059,
+            "title": "MyNoise",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/mynoise.net.png",
+            "url": "https://mynoise.net/",
+            "description": "MyNoise is a website that provides customized ambient sound"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479065,
+            "title": "To be Live",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/to-be-live.me.png",
+            "url": "https://to-be-live.me/login",
+            "description": "To Be Live: A minimalist and open-source secure check-in application for living alone, allowing people living alone to easily check in and report their safety every day, bidding farewell to the anxiety of being lost."
+          }
+        ]
       }
-    ]
+    ],
+    "emoji": "🎮"
   }
 ]

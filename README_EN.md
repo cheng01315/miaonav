@@ -29,6 +29,10 @@ A static, bookmark-generated "curated web tools directory" featuring category ti
 - Visual category emoji management (right-click "Set emoji…"; written into JSON on export)
 - Built-in Baidu / Tencent translation incrementally produces `pintree.en.json` (batched disk writes; interrupted jobs resume)
 - Ships in both a Chinese-UI build (`Website navigation tool.py`) and an English-UI build (`Website navigation tool EN.py`); the two are feature-equivalent
+
+**Also included**
+
+- Full SEO tags (canonical / Open Graph / Twitter Card)
 - Umami, Google Analytics and Microsoft Clarity analytics
 
 ---
@@ -120,6 +124,12 @@ Purely static — upload the whole directory to any static host. Every local res
 ---
 
 ## 4. Changelog
+
+### V2.1.1 (2026-12-24)
+
+- **Icon-download bug fix**: `api.faviconkit.com` is dead (301s every domain to a 70-byte 1×1 transparent placeholder). The old code accepted it as a valid icon; `download_one` then saw `size ≤ 70`, discarded it, and marked the whole domain as failed without trying the remaining APIs. Fix: ① removed faviconkit from `api_endpoints`; ② `get_favicon_url` now treats ≤70-byte "images" as placeholders, skips them, and falls through to the next API (yandex / icon.horse have real icons)
+- **Icon-source reordering**: China-accessible sources (favicon.im / yandex / icon.horse) first, overseas sources (duckduckgo / google) last; domestic 10s timeout, overseas 5s — blocked sources fail fast instead of hanging
+- Added `download_icons.py`: a headless batch downloader that needs no GUI — runs directly against `pintree.json` (supports `--force` to re-download and `--limit N` for small test batches)
 
 ### V2.1.0 (2026-09-24)
 

@@ -3,39 +3,54 @@
     "type": "folder",
     "addDate": 1718526478000,
     "title": "搜索工具",
-    "emoji": "🔍",
     "children": [
       {
         "type": "link",
-        "addDate": 1718526478001,
-        "title": "Felo",
-        "icon": "assets/logo/felo.ai.png",
-        "url": "https://felo.ai/search",
-        "description": "基于人工智能技术的智能搜索平台"
-      },
-      {
-        "type": "link",
-        "addDate": 1718526478002,
-        "title": "Perplexity",
-        "icon": "assets/logo/www.perplexity.ai.png",
-        "url": "https://www.perplexity.ai/",
-        "description": "AI搜索引擎/AI问答平台"
+        "addDate": 1792163954248,
+        "title": "一起搜",
+        "icon": "https://www.meowtool.com/miaonav/assets/logo/www.17so.cn.png",
+        "url": "https://www.17so.cn/",
+        "description": "一起搜是一个免费的多引擎聚合搜索工具，输入一次关键词即可同时打开 Google、百度、Bing 等多个搜索引擎，并支持将搜索词同步至 ChatGPT、DeepSeek 等 AI 助手。"
       },
       {
         "type": "link",
         "addDate": 1718526478003,
         "title": "搜索123",
-        "icon": "assets/logo/sousuo123.com.png",
+        "icon": "https://www.meowtool.com/miaonav/assets/logo/sousuo123.com.png",
         "url": "https://sousuo123.com/",
         "description": "轻松搜索全网资源，快速定位您所需的信息与内容。"
+      },
+      {
+        "type": "link",
+        "addDate": 1718526478005,
+        "title": "秘塔AI搜索",
+        "icon": "https://www.meowtool.com/miaonav/assets/logo/metaso.cn.png",
+        "url": "https://metaso.cn/",
+        "description": "秘塔AI搜索是一款由秘塔科技开发的新一代智能搜索引擎。"
+      },
+      {
+        "type": "link",
+        "addDate": 1718526478007,
+        "title": "虫部落快搜",
+        "icon": "https://www.meowtool.com/miaonav/assets/logo/search.chongbuluo.com.png",
+        "url": "https://search.chongbuluo.com/",
+        "description": "虫部落快搜是一个专业的聚合搜索导航平台，旨在为用户提供高效、便捷的一站式信息检索服务。"
+      },
+      {
+        "type": "link",
+        "addDate": 1718526478008,
+        "title": "花猫搜索",
+        "icon": "https://www.meowtool.com/miaonav/assets/logo/s.huamaodh.com.png",
+        "url": "https://s.huamaodh.com/",
+        "description": "花猫搜索是一个专注于海量数据检索与智能信息聚合的在线搜索平台。"
       }
-    ]
+    ],
+    "emoji": "🔍"
   },
   {
     "type": "folder",
     "addDate": 1718526478014,
     "title": "实用工具",
-    "emoji": "🛠️",
     "children": [
       {
         "type": "folder",
@@ -49,27 +64,48 @@
             "children": [
               {
                 "type": "link",
-                "addDate": 1718526478017,
-                "title": "Convertio",
-                "icon": "assets/logo/convertio.co.png",
-                "url": "https://convertio.co/zh/",
-                "description": "Convertio是一款功能强大的在线文件格式转换工具"
+                "addDate": 1718526478025,
+                "title": "ImageMatrix",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/imagematrix.net.png",
+                "url": "https://imagematrix.net/zh",
+                "langUrl": "https://imagematrix.net/zh",
+                "description": "ImageMatrix 是一个免费在线全能格式转换器，主要专注于图片、视频和文档的一键格式转换。"
               },
               {
                 "type": "link",
-                "addDate": 1718526478018,
-                "title": "Covert2",
-                "icon": "assets/logo/convert2.cn.png",
-                "url": "https://convert2.cn/",
-                "description": "Covert2是一个专注于文件格式转换的在线工具平台"
+                "addDate": 1718526478017,
+                "title": "Convertio",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/convertio.co.png",
+                "url": "https://convertio.co/zh/",
+                "langUrl": "https://convertio.co/zh/",
+                "description": "Convertio是一款功能强大的在线文件格式转换工具"
               },
               {
                 "type": "link",
                 "addDate": 1718526478019,
                 "title": "文件转换工具",
-                "icon": "assets/logo/cdkm.com.png",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/cdkm.com.png",
                 "url": "https://cdkm.com/cn/",
+                "langUrl": "https://cdkm.com/cn/",
                 "description": "一个多文件格式转换网站"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478021,
+                "title": "Converter Factory",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/converterfactory.com.png",
+                "url": "https://converterfactory.com/cn",
+                "langUrl": "https://converterfactory.com/cn",
+                "description": "Converter Factory是一个专业的在线文件格式转换平台"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478024,
+                "title": "AConvert",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.aconvert.com.png",
+                "url": "https://www.aconvert.com/cn/",
+                "langUrl": "https://www.aconvert.com/cn/",
+                "description": "AConvert是一个功能全面、操作便捷的在线文档与多媒体文件转换平台。"
               }
             ]
           },
@@ -82,25 +118,88 @@
                 "type": "link",
                 "addDate": 1718526478031,
                 "title": "JinaConvert",
-                "icon": "assets/logo/jinaconvert.com.png",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/jinaconvert.com.png",
                 "url": "https://jinaconvert.com/cn/index.php",
+                "langUrl": "https://jinaconvert.com/cn/index.php",
                 "description": "JinaConvert是一个专注于在线图片格式转换的专业工具。"
               },
               {
                 "type": "link",
                 "addDate": 1718526478032,
                 "title": "图像格式转换",
-                "icon": "assets/logo/omnifile.co.png",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/omnifile.co.png",
                 "url": "https://omnifile.co/zh-cn/",
+                "langUrl": "https://omnifile.co/zh-cn/",
                 "description": "OmniFile是一款完全在浏览器端运行的免费通用图像转换器"
               },
               {
                 "type": "link",
-                "addDate": 1718526478033,
-                "title": "SVG Converter",
-                "icon": "assets/logo/svgconverter.com.png",
-                "url": "https://svgconverter.com/zh/",
-                "description": "SVG Converter是一个专注于矢量图形格式转换的在线工具平台。"
+                "addDate": 1718526478034,
+                "title": "Vectorizer.com",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/vectorizer.com.png",
+                "url": "https://vectorizer.com/zh/",
+                "langUrl": "https://vectorizer.com/zh/",
+                "description": "Vectorizer.com是一个专业的在线图像格式转换工具"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478036,
+                "title": "ImageToSTL Photo to 3D",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/imagetostl.im.png",
+                "url": "https://imagetostl.im/zh/",
+                "langUrl": "https://imagetostl.im/zh/",
+                "description": "One photo → a textured 3D model you can print"
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1718526478037,
+            "title": "其他转换工具",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478040,
+                "title": "URL转其他文件",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.urltoany.com.png",
+                "url": "https://urltoany.com/zh",
+                "langUrl": "https://urltoany.com/zh",
+                "description": "将网页URL转换为多种常用文件格式"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478045,
+                "title": "Markdown转Word",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/mdtoword.org.png",
+                "url": "https://mdtoword.org/zh",
+                "langUrl": "https://mdtoword.org/zh",
+                "description": "轻松将Markdown文档转换为Word格式，支持在线编辑和批量处理。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478046,
+                "title": "Markdown To Word",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/markdowntoword.io.png",
+                "url": "https://markdowntoword.io/zh",
+                "langUrl": "https://markdowntoword.io/zh",
+                "description": "将Markdown格式的文档高效、准确地转换为Microsoft Word文档。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478047,
+                "title": "在线 ipynb 转 PDF工具",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/ipynb2pdf.org.png",
+                "url": "https://ipynb2pdf.org/zh",
+                "langUrl": "https://ipynb2pdf.org/zh",
+                "description": "将您的 .ipynb 文件快速转换为干净、格式良好的 PDF"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478346,
+                "title": "ePub 繁简转换",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/v.magiconch.com.png",
+                "url": "https://v.magiconch.com/epub-transform",
+                "description": "轻松将电子书在繁体和简体中文间互转。"
               }
             ]
           }
@@ -113,37 +212,1387 @@
         "children": [
           {
             "type": "link",
-            "addDate": 1718526478050,
-            "title": "图片/PDF压缩",
-            "icon": "assets/logo/docsmall.com.png",
-            "url": "https://docsmall.com/",
-            "description": "主要功能包括：图片压缩、GIF压缩、PDF压缩、PDF合并、PDF分割。"
-          },
-          {
-            "type": "link",
-            "addDate": 1718526478051,
-            "title": "PDFREAL",
-            "icon": "assets/logo/pdfreal.com.png",
-            "url": "https://pdfreal.com/",
-            "description": "PDFREAL是一个专注于PDF文档处理的在线工具平台"
-          },
-          {
-            "type": "link",
             "addDate": 1718526478052,
             "title": "PDF24 Tools",
-            "icon": "assets/logo/tools.pdf24.org.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/tools.pdf24.org.png",
             "url": "https://tools.pdf24.org/zh/",
+            "langUrl": "https://tools.pdf24.org/zh/",
             "description": "PDF24 Tools是一个功能全面且完全免费的在线PDF处理工具集。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478054,
+            "title": "iLovePDF",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.ilovepdf.com.png",
+            "url": "https://www.ilovepdf.com/zh-cn",
+            "langUrl": "https://www.ilovepdf.com/zh-cn",
+            "description": "iLovePDF是一个功能全面、操作便捷的在线PDF处理工具平台。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478055,
+            "title": "i2PDF",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.i2pdf.com.png",
+            "url": "https://www.i2pdf.com/zh/",
+            "langUrl": "https://www.i2pdf.com/zh/",
+            "description": "i2PDF是一个专注于PDF文件处理与格式转换的在线工具平台。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478063,
+            "title": "PDF2GO",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.pdf2go.com.png",
+            "url": "https://www.pdf2go.com/zh",
+            "langUrl": "https://www.pdf2go.com/zh",
+            "description": "PDF2GO是一个功能全面、操作便捷的在线PDF处理平台。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478065,
+            "title": "PDF Candy",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/pdfcandy.com.png",
+            "url": "https://pdfcandy.com/cn/",
+            "langUrl": "https://pdfcandy.com/cn/",
+            "description": "PDF Candy 是一个功能全面的在线PDF处理工具集"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478068,
+        "title": "图片处理",
+        "children": [
+          {
+            "type": "folder",
+            "addDate": 1718526478069,
+            "title": "图片编辑",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478377,
+                "title": "Invert-colors",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/invert-colors.com.png",
+                "url": "https://invert-colors.com/zh/",
+                "langUrl": "https://invert-colors.com/zh/",
+                "description": "免费在线一键批量反转图片视频颜色，保护隐私完全免费使用。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478070,
+                "title": "Nano Banana",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/bananai.io.png",
+                "url": "https://bananai.io/zh",
+                "langUrl": "https://bananai.io/zh",
+                "description": "Use Nano Banana, Nano Banana 2, and Nano Banana Pro for AI image editing, photo generation, and video creation — all in one free platform. Edit, gener"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478071,
+                "title": "Image Translator AI",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.imagetranslatorai.app.png",
+                "url": "https://www.imagetranslatorai.app/zh",
+                "langUrl": "https://www.imagetranslatorai.app/zh",
+                "description": "一键翻译图片文字，精准保持原始版式排版"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478072,
+                "title": "在线图像处理工具",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.iloveimg.com.png",
+                "url": "https://www.iloveimg.com/zh-cn",
+                "langUrl": "https://www.iloveimg.com/zh-cn",
+                "description": "一键在线编辑、压缩和转换图片，简单高效。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478073,
+                "title": "imagesTool",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/imagestool.com.png",
+                "url": "https://imagestool.com/zh_CN/",
+                "langUrl": "https://imagestool.com/zh_CN/",
+                "description": "一键在线编辑图片，支持格式转换、压缩、裁剪等实用功能。"
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1718526478086,
+            "title": "图片压缩",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478089,
+                "title": "图片压缩优化",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/picsmaller.com.png",
+                "url": "https://picsmaller.com/zh-CN/",
+                "langUrl": "https://picsmaller.com/zh-CN/",
+                "description": "图小小是一个专注于在线图片压缩与优化的专业工具平台。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478091,
+                "title": "在线图像优化器",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/imagecompressor.com.png",
+                "url": "https://imagecompressor.com/zh/",
+                "langUrl": "https://imagecompressor.com/zh/",
+                "description": "免费在线压缩图片，智能优化不失真，轻松提升加载速度。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478092,
+                "title": "在线图片压缩工具",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/tinypng.com.png",
+                "url": "https://tinypng.com/zh",
+                "langUrl": "https://tinypng.com/zh",
+                "description": "智能压缩图片大小，保持画质无损，快速提升网页加载速度。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478095,
+                "title": "AI图像增强与修复",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/shaoapp.com.png",
+                "url": "https://shaoapp.com/image",
+                "description": "Shao是一个专注于图像处理与优化的在线平台"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478096,
+                "title": "智能图片压缩",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.yasuotu.com.png",
+                "url": "https://www.yasuotu.com/",
+                "description": "免费在线图片压缩工具，一键智能优化图片大小与质量。"
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1718526478098,
+            "title": "图片放大",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478099,
+                "title": "图片无损放大工具",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/bigjpg.com.png",
+                "url": "https://bigjpg.com/zh",
+                "langUrl": "https://bigjpg.com/zh",
+                "description": "使用AI技术智能放大图片，让低分辨率图片变高清，同时保持细节清晰。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478100,
+                "title": "智能图像放大",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.iloveimg.com.png",
+                "url": "https://www.iloveimg.com/zh-cn/upscale-image",
+                "langUrl": "https://www.iloveimg.com/zh-cn/upscale-image",
+                "description": "免费在线提升图像分辨率，AI智能放大不失真。"
+              },
+              {
+                "type": "link",
+                "addDate": 1796578456460,
+                "title": "清图",
+                "icon": "assets/logo/qingtu.cn.png",
+                "url": "https://qingtu.cn",
+                "description": "在线把模糊照片变清晰的 AI 画质修复工具，支持老照片修复与人像增强。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478101,
+                "title": "提高图片清晰度",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/cappuccino.moe.png",
+                "url": "https://cappuccino.moe/",
+                "description": "用AI技术轻松提升图片分辨率，让模糊照片瞬间变清晰。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478102,
+                "title": "动漫图像增强工具",
+                "icon": "https://favicon.im/aihdanime.com",
+                "url": "https://aihdanime.com/",
+                "description": "提高老旧的动漫图像画质"
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1718526478104,
+            "title": "大小调整",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478105,
+                "title": "图片尺寸调整",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/imageresizer.com.png",
+                "url": "https://imageresizer.com/zh",
+                "langUrl": "https://imageresizer.com/zh",
+                "description": "在线快速调整图片尺寸，支持多种格式，操作简单高效。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478106,
+                "title": "在线缩小/调整图像大小",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.shrink.media.png",
+                "url": "https://www.shrink.media/zh",
+                "langUrl": "https://www.shrink.media/zh",
+                "description": "Shrink.media 是一个专业的在线图像处理工具，专注于为用户提供快速、便捷的图像尺寸调整与文件大小压缩服务。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478108,
+                "title": "ResizeOn",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/resizeon.com.png",
+                "url": "https://resizeon.com/zh-cn",
+                "langUrl": "https://resizeon.com/zh-cn",
+                "description": "ResizeOn是一个专注于在线图片处理的专业工具网站。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478107,
+                "title": "在线图片大小修改器",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.sojson.com.png",
+                "url": "https://www.sojson.com/image/change.html",
+                "description": "轻松在线调整图片尺寸，保持画质不变，快速便捷。"
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1718526478109,
+            "title": "要素擦除",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478110,
+                "title": "图片元素AI擦除",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/jpgrm.com.png",
+                "url": "https://jpgrm.com/zh",
+                "langUrl": "https://jpgrm.com/zh",
+                "description": "AI智能擦除图片多余元素，一键让照片干净如初。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478111,
+                "title": "智能去除图片物体",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/objectremover.com.png",
+                "url": "https://objectremover.com/zh",
+                "langUrl": "https://objectremover.com/zh",
+                "description": "智能AI在线移除图片中多余物体，一键清除，不留痕迹。"
+              },
+              {
+                "type": "link",
+                "addDate": 1796578455517,
+                "title": "魔术橡皮擦",
+                "icon": "assets/logo/www.magiceraser.io.png",
+                "url": "https://www.magiceraser.io",
+                "description": "AI 魔法橡皮擦，涂抹照片里想去掉的物体或路人，自动填补背景，几秒完成修图。"
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1718526478112,
+            "title": "移除背景",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478117,
+                "title": "AI智能抠图",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/koukoukou.cn.png",
+                "url": "https://koukoukou.cn/zh",
+                "langUrl": "https://koukoukou.cn/zh",
+                "description": "专为抠图设计的智能工具，一键去除背景，快速实现图片精准分离。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478123,
+                "title": "一键移除图片背景",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/remove.photos.png",
+                "url": "https://remove.photos/zh-cn/",
+                "langUrl": "https://remove.photos/zh-cn/",
+                "description": "RemovePhotos的核心功能是一键移除图片背景，其AI算法能够自动识别图片中的主体与背景，并精确地将背景分离。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478116,
+                "title": "一键背景去除工具",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/d1tools.com.png",
+                "url": "https://d1tools.com/tools/background-removal/",
+                "description": "核心功能为AI驱动的智能抠图，能够自动识别并分离图像中的前景与背景。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478121,
+                "title": "AI自动抠图",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/zh.bgsub.com.png",
+                "url": "https://zh.bgsub.com/webapp/",
+                "description": "一键智能抠图，在线免费更换背景，AI 精准识别，轻松搞定图片编辑。"
+              },
+              {
+                "type": "link",
+                "addDate": 1796578439173,
+                "title": "鲜艺AI抠图",
+                "icon": "assets/logo/kt.94xy.com.png",
+                "url": "https://kt.94xy.com",
+                "description": "完全免费、可离线运行的 AI 抠图工具，支持 Windows 与 macOS，一键去除图片背景。"
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1718526478126,
+            "title": "加水印",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478127,
+                "title": "图片加水印",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.onlinedo.cn.png",
+                "url": "https://www.onlinedo.cn/img-shuiyin",
+                "description": "免费在线图片加水印，保护版权，简单易用。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478128,
+                "title": "加水印",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/jiashuiyin.com.png",
+                "url": "https://jiashuiyin.com/",
+                "description": "为图片、PDF文档及视频文件添加自定义水印。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478129,
+                "title": "免费加水印",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/wm.weilkq.com.png",
+                "url": "https://wm.weilkq.com/",
+                "description": "免费在线添加水印，保护图片版权，简单操作即可完成。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478130,
+                "title": "水印宝",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/watermark.chiloh.cn.png",
+                "url": "https://watermark.chiloh.cn/",
+                "description": "图片加水印工具"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478131,
+                "title": "水印云",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.shuiyinyun.com.png",
+                "url": "https://www.shuiyinyun.com/",
+                "description": "提供水印添加与移除服务"
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1718526478133,
+            "title": "去水印",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478134,
+                "title": "Remove Watermarks",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/watermarkcleaner.com.png",
+                "url": "https://watermarkcleaner.com/zh/",
+                "langUrl": "https://watermarkcleaner.com/zh/",
+                "description": "使用 AI 驱动的 WatermarkCleaner 免费去除照片和图片上的水印。即时擦除标志、文字和水印"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478135,
+                "title": "图片去水印工具",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.apeaksoft.com.png",
+                "url": "https://www.apeaksoft.com/watermark-remover/",
+                "description": "轻松移除图片水印，保留原画质，操作简单一键搞定。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478136,
+                "title": "去去去",
+                "icon": "https://favicon.im/quququ.cn",
+                "url": "https://quququ.cn/",
+                "description": "支持一键涂抹去除水印、文字或标志，AI智能填充背景，实现无痕效果。"
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1796583338269,
+            "title": "OCR 文字识别",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478325,
+                "title": "AI文字识别(OCR)",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/d1tools.com.png",
+                "url": "https://d1tools.com/tools/ai-ocr/",
+                "description": "AI文字识别工具，精准提取图片文字，一键免费转换。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478327,
+                "title": "图片转文字",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/pearocr.com.png",
+                "url": "https://pearocr.com/",
+                "description": "一键识别图片文字，免费在线转换，准确高效。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478356,
+                "title": "白描ORC",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/web.baimiaoapp.com.png",
+                "url": "https://web.baimiaoapp.com/",
+                "description": "在线白描OCR，精准识别图片文字，支持多语言翻译，高效转换文档格式。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478368,
+                "title": "Deep OCR",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/deepocr.cc.png",
+                "url": "https://deepocr.cc/",
+                "description": "DeepOCR是一个专注于OCR技术的在线工具，由一位独立开发者倾心打造。"
+              }
+            ]
+          },
+          {
+            "type": "folder",
+            "addDate": 1718526478137,
+            "title": "其他图片工具",
+            "children": [
+              {
+                "type": "link",
+                "addDate": 1718526478312,
+                "title": "picDone! 极致图刀",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/picdone.com.png",
+                "url": "https://picdone.com/zh",
+                "langUrl": "https://picdone.com/zh",
+                "description": "免费强大在线图片查看器，和图片工具箱，无需注册，图片不上传服务器，10秒出图。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478313,
+                "title": "MagicView",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/pic.ghxi.com.png",
+                "url": "https://pic.ghxi.com/zh/",
+                "langUrl": "https://pic.ghxi.com/zh/",
+                "description": "MagicView：免费图片查看器，支持主流及专业相机、设计格式图片，提供闪电般快速、无广告的纯净看图体验。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478361,
+                "title": "本地字体预览",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/www.fontshow.com.png",
+                "url": "https://www.fontshow.com/zh",
+                "langUrl": "https://www.fontshow.com/zh",
+                "description": "快速预览本地字体，实时查看效果，轻松选择适合的字体。"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478140,
+                "title": "PixTrim",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/pixtrim.com.png",
+                "url": "https://pixtrim.com/zh-cn",
+                "langUrl": "https://pixtrim.com/zh-cn",
+                "description": "PixTrim是一款免费且简单的在线图片处理工具"
+              },
+              {
+                "type": "link",
+                "addDate": 1718526478141,
+                "title": "ImageToText",
+                "icon": "https://www.meowtool.com/miaonav/assets/logo/imagetotext.club.png",
+                "url": "https://imagetotext.club/zh",
+                "langUrl": "https://imagetotext.club/zh",
+                "description": "ImageToText 是一款免费在线图片转文字工具"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478143,
+        "title": "音频处理",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478343,
+            "title": "音乐伴奏人声分离",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.vocalremoveroak.com.png",
+            "url": "https://vocalremoveroak.com/zh-CN",
+            "langUrl": "https://vocalremoveroak.com/zh-CN",
+            "description": "一键分离人声与伴奏，免费在线AI工具，保留无损音质。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478144,
+            "title": "FlowSpeech",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/flowspeech.io.png",
+            "url": "https://flowspeech.io/zh",
+            "langUrl": "https://flowspeech.io/zh",
+            "description": "革命性AI语音生成器 / 由字节跳动开发的先进文本转语音(TTS)技术"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478145,
+            "title": "MusicMake.ai",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/musicmake.ai.png",
+            "url": "https://musicmake.ai/zh/",
+            "langUrl": "https://musicmake.ai/zh/",
+            "description": "AI 音乐创作助手 / 智能作曲工具"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478148,
+            "title": "在线音频转换器",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/audio-convert.com.png",
+            "url": "https://audio-convert.com/cn",
+            "langUrl": "https://audio-convert.com/cn",
+            "description": "免费在线转换音频格式，支持多种格式，操作简单快捷。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478149,
+            "title": "文字转语音",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/ttsmaker.com.png",
+            "url": "https://ttsmaker.com/zh-cn",
+            "langUrl": "https://ttsmaker.com/zh-cn",
+            "description": "专业文字转语音工具，支持多国语言，免费在线生成自然语音。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478158,
+        "title": "视频处理",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478161,
+            "title": "预览图/封面图制作",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/framegrab.cc.png",
+            "url": "https://framegrab.cc/zh/",
+            "langUrl": "https://framegrab.cc/zh/",
+            "description": "一帧定格精彩瞬间，轻松提取视频封面与预览图。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478329,
+            "title": "gif制作",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.mnggiflab.com.png",
+            "url": "https://gif-master.com/zh",
+            "langUrl": "https://gif-master.com/zh",
+            "description": "一键在线制作GIF动图，支持视频转GIF、图片合成GIF，操作简单，无需下载。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478382,
+            "title": "Deskreen",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/deskreen.com.png",
+            "url": "https://deskreen.com/zh-CN/",
+            "langUrl": "https://deskreen.com/zh-CN/",
+            "description": "Deskreen：免费开源电脑投屏工具，实时共享屏幕到任何设备。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478159,
+            "title": "Ezremove Sora去水印",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/ezremove.ai.png",
+            "url": "https://ezremove.ai/zh/video-watermark-remover/",
+            "langUrl": "https://ezremove.ai/zh/video-watermark-remover/",
+            "description": "Ezremove Sora Watermark Remover是一款免费在线工具，专为去除OpenAI Sora模型生成视频中的水印而生。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478163,
+            "title": "视频加字幕",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/aimu.app.png",
+            "url": "https://artplayer.org/zh-CN/subtitle-editor/",
+            "langUrl": "https://artplayer.org/zh-CN/subtitle-editor/",
+            "description": "为视频轻松添加字幕，支持多语言识别，快速提升观看体验。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478174,
+        "title": "在线工具箱",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478196,
+            "title": "MikuTools",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/tools.miku.ac.png",
+            "url": "https://okmiku.com/",
+            "langUrl": "https://okmiku.com/",
+            "description": "轻量实用的在线工具集合，无需下载，打开即用。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478186,
+            "title": "123apps",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/123apps.com.png",
+            "url": "https://123apps.com/cn/",
+            "langUrl": "https://123apps.com/cn/",
+            "description": "免费在线处理音视频文件，无需下载安装任何软件。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478195,
+            "title": "仓鼠工具箱",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.hamstertools.org.png",
+            "url": "https://www.hamstertools.org/zh",
+            "langUrl": "https://www.hamstertools.org/zh",
+            "description": "仓鼠工具箱，提供便捷的在线编码和开发工具，免费实用，即开即用。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478215,
+            "title": "FreeCompress",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/freecompress.com.png",
+            "url": "https://freecompress.com/zh-cn",
+            "langUrl": "https://freecompress.com/zh-cn",
+            "description": "轻松在线压缩图片与PDF，保持质量不缩水。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478216,
+            "title": "vidmore",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.vidmore.com.png",
+            "url": "https://www.vidmore.com/zh/",
+            "langUrl": "https://www.vidmore.com/zh/",
+            "description": "Vidmore 提供一站式音视频编辑与转换工具，简单易用，功能强大。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478231,
+        "title": "文件传输",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478233,
+            "title": "ShareDrop",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/sharedrop.io.png",
+            "url": "https://sharedrop.io/zh/",
+            "langUrl": "https://sharedrop.io/zh/",
+            "description": "无需登录，点对点快速分享文件，保护隐私的轻量级传输工具。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478252,
+            "title": "Hostize",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.hostize.com.png",
+            "url": "https://www.hostize.com/zh/",
+            "langUrl": "https://www.hostize.com/zh/",
+            "description": "全球智能云服务平台，安全稳定，轻松部署。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478256,
+            "title": "File.Kiwi",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/file.kiwi.png",
+            "url": "https://file.kiwi/zh",
+            "langUrl": "https://file.kiwi/zh",
+            "description": "File.Kiwi是一个大型文件传输平台，其核心是提供一种名为“web文件夹”的共享互联网文件存储空间。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581934763,
+            "title": "LocalSend",
+            "icon": "assets/logo/localsend.org.png",
+            "url": "https://localsend.org/zh-CN",
+            "langUrl": "https://localsend.org/zh-CN",
+            "description": "开源跨平台局域网文件传输，不依赖云服务"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478232,
+            "title": "文件快传",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.airportal.cn.png",
+            "url": "https://www.airportal.cn/",
+            "description": "无需登录，极速上传下载，安全私密的文件快传工具。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478259,
+        "title": "临时邮箱",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478323,
+            "title": "临时邮箱",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/tempmail100.com.png",
+            "url": "https://tempmail100.com/zh-cn/",
+            "langUrl": "https://tempmail100.com/zh-cn/",
+            "description": "一键生成临时邮箱，保护隐私、免注册快速接收邮件。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478357,
+            "title": "Temp Mail临时邮箱",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/temp-mail.org.png",
+            "url": "https://temp-mail.org/zh/",
+            "langUrl": "https://temp-mail.org/zh/",
+            "description": "Temp Mail 提供免费、匿名的临时邮箱，随时接收验证邮件，保护隐私安全。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478261,
+            "title": "Temp Mail",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/22.do.png",
+            "url": "https://22.do/zh/",
+            "langUrl": "https://22.do/zh/",
+            "description": "匿名收发邮件，保护隐私，无需注册即可使用的临时邮箱服务。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478262,
+            "title": "Temp Mail",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/mail.tm.png",
+            "url": "https://mail.tm/zh/",
+            "langUrl": "https://mail.tm/zh/",
+            "description": "Temp Mail 提供免费匿名临时邮箱，保护隐私且无需注册，随时可用。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478264,
+            "title": "Snapmail",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.snapmail.cc.png",
+            "url": "https://www.snapmail.cc/zh",
+            "langUrl": "https://www.snapmail.cc/zh",
+            "description": "Snapmail：免费临时邮箱服务，快速生成一次性邮箱，保护隐私。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478267,
+        "title": "在线图床",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478344,
+            "title": "Postimages图床",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/postimages.org.png",
+            "url": "https://postimages.org/zh-cn/",
+            "langUrl": "https://postimages.org/zh-cn/",
+            "description": "免费图床，一键上传，轻松分享图片，支持外链永久存储。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478269,
+            "title": "Image Upload",
+            "icon": "https://favicon.im/sm.ms",
+            "url": "https://sm.ms/migration",
+            "description": "免费快速上传图片，支持多种格式，一键获取分享链接。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478270,
+            "title": "路过图床",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/imgchr.com.png",
+            "url": "https://imgchr.com/",
+            "description": "免费、高速的图片托管平台，一键上传，外链永久可用。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478268,
+            "title": "图片上传与链接获取",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/tiny.photos.png",
+            "url": "https://tiny.photos/",
+            "description": "一键式图片上传与链接获取"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478272,
+        "title": "思维导图",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478279,
+            "title": "AmyMind",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/amymind.com.png",
+            "url": "https://amymind.com/zh-cn",
+            "langUrl": "https://amymind.com/zh-cn",
+            "description": "AI思维导图工具"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478273,
+            "title": "凹脑图",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/aonaotu.com.png",
+            "url": "https://aonaotu.com/home",
+            "description": "简洁美观的在线思维导图工具，支持一键创作与实时协作。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478274,
+            "title": "GitMind",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/gitmind.cn.png",
+            "url": "https://gitmind.cn/",
+            "description": "GitMind是一款在线思维导图工具，支持多人协作与云端同步，帮助用户高效梳理思路。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478275,
+            "title": "Xmind",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/xmind.cn.png",
+            "url": "https://xmind.cn/",
+            "description": "思维导图制作利器，助你高效梳理思路、激发创意灵感。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478276,
+            "title": "Firra",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/firra.cn.png",
+            "url": "https://firra.cn/",
+            "description": "制作流程图和思维导图"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478283,
+        "title": "流程图",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478286,
+            "title": "迅捷画图",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.liuchengtu.com.png",
+            "url": "https://www.liuchengtu.com/",
+            "description": "迅捷画图：在线绘制流程图、思维导图，简单高效，助你梳理思路。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478288,
+            "title": "SVG Workflow Editor",
+            "icon": "https://favicon.im/itools-c0d6d0ca.maozi.io",
+            "url": "https://itools-c0d6d0ca.maozi.io/pages/svg_workflow_editor.html",
+            "description": "图形绘制与工作流编辑工具"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478348,
+            "title": "Excalidraw",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/excalidraw.com.png",
+            "url": "https://excalidraw.com/",
+            "description": "轻松绘制手绘风格图表，支持多人实时协作的在线白板工具。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478284,
+            "title": "draw.io",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.drawio.com.png",
+            "url": "https://www.drawio.com/",
+            "description": "免费在线绘图工具，轻松创建流程图、UML图和技术图表。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478285,
+            "title": "Tilipa",
+            "icon": "https://favicon.im/tilipa.zlsam.com",
+            "url": "https://tilipa.zlsam.com/",
+            "description": "工程绘图/手绘风格绘图/ASCII文本绘图"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478289,
+        "title": "办公/图表/白板",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478308,
+            "title": "MathTool",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.imathtool.com.png",
+            "url": "https://www.meowtool.com/",
+            "langUrl": "https://www.meowtool.com/",
+            "description": "免费在线数学计算器与解题工具"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935312,
+            "title": "纸由我 PaperMe",
+            "icon": "assets/logo/paperme.toolooz.com.png",
+            "url": "https://paperme.toolooz.com",
+            "description": "在线设计并打印个性化纸张模板"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935352,
+            "title": "田字格生成器",
+            "icon": "assets/logo/www.an2.net.png",
+            "url": "https://www.an2.net",
+            "description": "田字格字帖生成，低年级练字用"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478291,
+            "title": "办公文档批量打印器",
+            "icon": "https://favicon.im/wwln.lanzoul.com",
+            "url": "https://wwln.lanzoul.com/b0sxw14wb",
+            "description": "办公文档批量打印器：一键拖拽批量处理多格式文档，高效打印自定义设置。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478293,
+            "title": "bm.md",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/bm.md.png",
+            "url": "https://bm.md/",
+            "description": "bm.md是一款Markdown排版工具，一键适配微信公众号知乎掘金，支持导出图片。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796583074192,
+        "title": "网络与硬件检测",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478372,
+            "title": "IPPure",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/ippure.com.png",
+            "url": "https://ippure.com",
+            "description": "IPPure是一款专业的IP地址信息和纯净度检测工具"
+          },
+          {
+            "type": "link",
+            "addDate": 1796583072881,
+            "title": "IP111 网络检测",
+            "icon": "assets/logo/ip111.cn.png",
+            "url": "https://ip111.cn/",
+            "description": "一键查看本机出口 IP 与国内外分流结果"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582844556,
+            "title": "IP 查询 Net.Coffee",
+            "icon": "assets/logo/ip.net.coffee.png",
+            "url": "https://ip.net.coffee/",
+            "description": "查 IP 归属与分流检测，支持 Claude / ChatGPT 风险 IP 检测"
+          },
+          {
+            "type": "link",
+            "addDate": 1796583072899,
+            "title": "测速网",
+            "icon": "assets/logo/www.speedtest.cn.png",
+            "url": "https://www.speedtest.cn/",
+            "description": "国内常用的网速测试，测宽带与 Wi-Fi 上下行"
+          },
+          {
+            "type": "link",
+            "addDate": 1796583072937,
+            "title": "尖叫直线 屏幕测试",
+            "icon": "assets/logo/screenx.hecara.com.png",
+            "url": "https://screenx.hecara.com/",
+            "description": "在线屏幕测试工具，检查坏点、色彩与刷新表现"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796583342888,
+        "title": "文本与文档",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478378,
+            "title": "岛屿编辑器（Isle Editor）",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/editor.islenote.com.png",
+            "url": "https://editor.islenote.com/zh",
+            "langUrl": "https://editor.islenote.com/zh",
+            "description": "岛屿编辑器（Isle Editor）：一款现代化开源富文本编辑器，支持富文本、块和Markdown编辑，高效且开箱即用。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478340,
+            "title": "文本对比工具",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/diffsuite.com.png",
+            "url": "https://diffsuite.com/zh/",
+            "langUrl": "https://diffsuite.com/zh/",
+            "description": "在线对比文本差异，快速找出内容变化。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478385,
+            "title": "Compare2Word",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/compare2word.com.png",
+            "url": "https://compare2word.com/zh",
+            "langUrl": "https://compare2word.com/zh",
+            "description": "Compare2Word：免费的在线文档对比工具，支持Word/Excel/PDF/PPT等格式，快速精准识别差异。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478390,
+            "title": "FileCompare",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/filecompare.org.png",
+            "url": "https://filecompare.org/zh-cn/",
+            "langUrl": "https://filecompare.org/zh-cn/",
+            "description": "FileCompare 是一款专注于提供文件比对服务的在线平台"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478375,
+            "title": "CopyuniCode",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/copyunicode.com.png",
+            "url": "https://copyunicode.com/zh/",
+            "langUrl": "https://copyunicode.com/zh/",
+            "description": "即用即走的在线“特殊符号库”"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796583340612,
+        "title": "二维码与链接",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478351,
+            "title": "二维码生成器",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/qrcode.fun.png",
+            "url": "https://qrcode.fun/zh-hans",
+            "langUrl": "https://qrcode.fun/zh-hans",
+            "description": "一键生成多种样式二维码，支持个性定制与实时预览，免费且便捷。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478369,
+            "title": "QRBTF",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/qrbtf.com.png",
+            "url": "https://qrbtf.com/zh",
+            "langUrl": "https://qrbtf.com/zh",
+            "description": "QRBTF是一款免费开源二维码生成器"
+          },
+          {
+            "type": "link",
+            "addDate": 1796583073029,
+            "title": "草料二维码",
+            "icon": "assets/logo/cli.im.png",
+            "url": "https://cli.im/",
+            "description": "二维码生成与管理，支持活码、批量与美化"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478365,
+            "title": "网址缩短",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.ft12.com.png",
+            "url": "https://www.ft12.com/",
+            "description": "一键缩短长网址，安全便捷，支持自定义短链接。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478392,
+            "title": "粘贴HTML,一键生成永久链接",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/html2.link.png",
+            "url": "https://html2.link/",
+            "description": "把 AI 生成的网页、活动页、代码 Demo 或 ZIP 站点变成可分享的网址。你只负责粘贴内容，审核、托管、续期和访问加速交给 html2.link。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796583341126,
+        "title": "安全与隐私",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478360,
+            "title": "顽狗文件在线加密",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/jm.dogged.cn.png",
+            "url": "https://jm.dogged.cn/",
+            "description": "顽狗文件在线加密，一键保护隐私，安全传输无忧。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478321,
+            "title": "短信接码平台",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/bestsms.xyz.png",
+            "url": "https://bestsms.xyz/",
+            "description": "免费全球手机号接收短信，验证码轻松获取，保护个人隐私安全。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478355,
+            "title": "VirusTotal",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.virustotal.com.png",
+            "url": "https://www.virustotal.com/gui/home/upload",
+            "description": "VirusTotal 提供免费在线病毒检测，支持多引擎扫描文件与网址安全。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796583073123,
+            "title": "VirSCAN",
+            "icon": "assets/logo/www.virscan.org.png",
+            "url": "https://www.virscan.org/",
+            "description": "多引擎在线病毒扫描，一次上传几十家引擎查杀"
+          },
+          {
+            "type": "link",
+            "addDate": 1796583073142,
+            "title": "腾讯哈勃分析系统",
+            "icon": "assets/logo/habo.qq.com.png",
+            "url": "https://habo.qq.com/",
+            "description": "腾讯的恶意软件分析平台，上传样本看行为"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796583345341,
+        "title": "查询与数据",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478380,
+            "title": "App Store Price",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/appstoreprice.org.png",
+            "url": "https://appstoreprice.org/zh",
+            "langUrl": "https://appstoreprice.org/zh",
+            "description": "App Store Price：一键比价全球App Store价格，实时抓取发现最低价省钱神器。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478388,
+            "title": "站长工具",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/tool.chinaz.com.png",
+            "url": "https://tool.chinaz.com/",
+            "description": "网站SEO查询、关键词挖掘与竞争对手分析平台"
+          },
+          {
+            "type": "link",
+            "addDate": 1796583073160,
+            "title": "大盘云图",
+            "icon": "assets/logo/52etf.site.png",
+            "url": "https://52etf.site/",
+            "description": "股票市场数据可视化，A股、美股、全球一眼看全"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478322,
+            "title": "电商历史价格查询",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.lsjgcx.com.png",
+            "url": "https://www.lsjgcx.com/",
+            "description": "轻松查询商品历史价格，助您把握最佳购买时机。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796583073178,
+            "title": "万物皆可对比",
+            "icon": "assets/logo/versus.com.png",
+            "url": "https://versus.com/cn",
+            "description": "任意两个产品、城市、事物的参数对比"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796583338528,
+        "title": "生活服务",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796582844608,
+            "title": "胖东来实时客流",
+            "icon": "assets/logo/pdl.aiforce.cloud.jpg",
+            "url": "https://pdl.aiforce.cloud/app/app_4jrry97a2t7bg",
+            "description": "查询胖东来各门店当前拥挤程度"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582844750,
+            "title": "iPhone 日历订阅",
+            "icon": "assets/logo/www.maxiaobang.com.png",
+            "url": "https://www.maxiaobang.com/8163.html",
+            "description": "订阅中国法定节假日日历的教程与链接"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582844713,
+            "title": "隔离食用手册",
+            "icon": "assets/logo/cook.yunyoujun.cn.png",
+            "url": "https://cook.yunyoujun.cn",
+            "description": "按家里现有食材和厨具组合出菜谱"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582844730,
+            "title": "朋友圈集赞生成器",
+            "icon": "assets/logo/akarin.dev.png",
+            "url": "https://akarin.dev/WechatMomentScreenshot",
+            "description": "一键生成微信朋友圈点赞截图"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582844660,
+            "title": "动画巡礼地图",
+            "icon": "assets/logo/www.anitabi.cn.png",
+            "url": "https://www.anitabi.cn/map",
+            "description": "在真实地图上找动漫取景地，规划圣地巡礼路线"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796584571642,
+        "title": "站长工具",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796584572390,
+            "title": "5118 站长工具",
+            "icon": "assets/logo/www.5118.com.png",
+            "url": "https://www.5118.com",
+            "description": "关键词挖掘、行业词库、权重与排名监控、智能改写，SEO 与内容运营的大数据工具箱。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796584572411,
+            "title": "爱站网",
+            "icon": "assets/logo/www.aizhan.com.png",
+            "url": "https://www.aizhan.com",
+            "description": "老牌站长工具平台，提供百度权重、关键词排名、收录查询与网站 SEO 综合分析。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796584572429,
+            "title": "爱站统计",
+            "icon": "assets/logo/tongji.aizhan.com.png",
+            "url": "https://tongji.aizhan.com",
+            "description": "免费网站统计与用户行为分析，来路、事件、渠道归因与可视化报表一应俱全。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796584572446,
+            "title": "桔子SEO",
+            "icon": "assets/logo/seo.juziseo.com.png",
+            "url": "https://seo.juziseo.com",
+            "description": "外链与反链批量查询、老域名挖掘、建站历史快照、标题与关键词密度检测。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796584572464,
+            "title": "万千站长工具",
+            "icon": "assets/logo/www.zztool.com.png",
+            "url": "https://www.zztool.com",
+            "description": "面向站长、SEO 从业者与域名投资者的工具站，含域名行情分析与各类查询。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796584943226,
+        "title": "API 接口",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796584943249,
+            "title": "百灵API",
+            "icon": "assets/logo/api.brtl.cn.ico",
+            "url": "https://api.brtl.cn",
+            "description": "一站式 API 接口服务平台，海量接口配套在线文档与在线调试，分布式架构加持，开发者接入后有 7×24 技术支持。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796584943285,
+            "title": "素颜API",
+            "icon": "assets/logo/api.suyanw.cn.png",
+            "url": "https://api.suyanw.cn",
+            "description": "免费 API 数据接口调用平台，目标是稳定、快速地提供常用数据接口，接入门槛低、文档直白。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796584943322,
+            "title": "山河API",
+            "url": "https://api.shanhe.kim",
+            "description": "山河云免费 API 接口平台，提供常用数据与工具类接口，国内高防服务器支撑，主打稳定与快速。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796584943341,
+            "title": "无铭API",
+            "icon": "assets/logo/jkapi.com.ico",
+            "url": "https://jkapi.com",
+            "description": "免费便民 API 平台，涵盖站长工具、IP 与手机号归属地、生活查询以及图片视频类接口。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796584943359,
+            "title": "星之阁API",
+            "icon": "assets/logo/api.xingzhige.com.png",
+            "url": "https://api.xingzhige.com",
+            "description": "个人开发者维护的免费接口集合，提供各类实用与趣味接口，文档简洁。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478311,
+        "title": "其他工具",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478767,
+            "title": "苹果捷径汇总",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/sspai.com.png",
+            "url": "https://sspai.com/page/playbook/zh-CN",
+            "langUrl": "https://sspai.com/page/playbook/zh-CN",
+            "description": "精选各类实用苹果捷径，提升iOS设备操作效率与便捷性。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478320,
+            "title": "在线解压",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/extract.me.png",
+            "url": "https://extract.me/cn/",
+            "langUrl": "https://extract.me/cn/",
+            "description": "一键在线解压各类压缩包，无需下载软件，安全便捷。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478359,
+            "title": "Flow-EPUB阅读器",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.flowoss.com.png",
+            "url": "https://www.flowoss.com/zh-CN/",
+            "langUrl": "https://www.flowoss.com/zh-CN/",
+            "description": "Flow-EPUB阅读器，支持多平台云端同步，为您带来沉浸式电子书阅读体验。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478370,
+            "title": "GigaZip",
+            "icon": "https://favicon.im/gigazip.toolooz.com",
+            "url": "https://gigazip.toolooz.com/zh",
+            "langUrl": "https://gigazip.toolooz.com/zh",
+            "description": "GigaZip是一个基于Web的在线文件压缩与解压工具，旨在为用户提供高效、便捷的文件处理服务。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478379,
+            "title": "柑橘 RSS",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.citrusreader.com.png",
+            "url": "https://www.citrusreader.com/zh-CN",
+            "langUrl": "https://www.citrusreader.com/zh-CN",
+            "description": "柑橘 RSS：专为 HarmonyOS 优化的原生 RSS 阅读器，智能推荐，助你轻松订阅阅读喜爱内容。"
           }
         ]
       }
-    ]
+    ],
+    "emoji": "🛠"
   },
   {
     "type": "folder",
     "addDate": 1718526478393,
     "title": "设计素材",
-    "emoji": "🎨",
     "children": [
       {
         "type": "folder",
@@ -152,9 +1601,27 @@
         "children": [
           {
             "type": "link",
+            "addDate": 1718526478405,
+            "title": "生成所有尺寸的应用图标/启动图",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/icon.wuruihong.com.png",
+            "url": "https://wuruihong.com",
+            "langUrl": "https://wuruihong.com",
+            "description": "一键生成多尺寸应用图标与启动图，适配iOS与Android平台。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478404,
+            "title": "icons8",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/icons8.com.png",
+            "url": "https://igoutu.cn/",
+            "langUrl": "https://igoutu.cn/",
+            "description": "提供海量精美图标和插图，支持免费下载与个性化定制，一站式满足设计需求。"
+          },
+          {
+            "type": "link",
             "addDate": 1718526478395,
             "title": "Vector图标下载",
-            "icon": "assets/logo/www.flaticon.com.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.flaticon.com.png",
             "url": "https://www.flaticon.com/",
             "description": "海量免费矢量图标下载，支持自定义颜色与格式，满足设计需求。"
           },
@@ -162,7 +1629,7 @@
             "type": "link",
             "addDate": 1718526478396,
             "title": "阿里矢量图标库",
-            "icon": "assets/logo/www.iconfont.cn.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.iconfont.cn.png",
             "url": "https://www.iconfont.cn/",
             "description": "阿里巴巴矢量图标库，提供海量免费矢量图标下载与个性化定制服务。"
           },
@@ -170,7 +1637,7 @@
             "type": "link",
             "addDate": 1718526478397,
             "title": "IconBrew图标下载",
-            "icon": "assets/logo/iconbrew.com.png",
+            "icon": "https://favicon.im/iconbrew.com",
             "url": "https://iconbrew.com/",
             "description": "海量精美图标免费下载，轻松提升设计效率与创意表达。"
           }
@@ -185,35 +1652,195 @@
             "type": "link",
             "addDate": 1718526478408,
             "title": "字集",
-            "icon": "assets/logo/wordshub.github.io.png",
+            "icon": "https://favicon.im/wordshub.github.io",
             "url": "https://wordshub.github.io/free-font/",
             "description": "免费字体库，精选优质开源字体，轻松下载使用。"
           },
           {
             "type": "link",
-            "addDate": 1718526478409,
-            "title": "最佳免费字体",
-            "icon": "assets/logo/bestfreefonts.com.png",
-            "url": "https://bestfreefonts.com/",
-            "description": "海量免费字体资源，为设计师提供创意灵感与实用工具。"
+            "addDate": 1718526478410,
+            "title": "奇迹秀黑体字体库",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.qijishow.com.png",
+            "url": "https://www.qijishow.com/resource/fonts",
+            "description": "海量免费黑体字体资源，一键下载轻松应用。"
           },
           {
             "type": "link",
-            "addDate": 1718526478410,
-            "title": "奇迹秀黑体字体库",
-            "icon": "assets/logo/www.qijishow.com.png",
-            "url": "https://www.qijishow.com/resource/fonts.html",
-            "description": "海量免费黑体字体资源，一键下载轻松应用。"
+            "addDate": 1718526478411,
+            "title": "猫啃网",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.maoken.com.png",
+            "url": "https://www.maoken.com/",
+            "description": "猫啃网提供海量免费可商用字体下载，助你轻松获取设计资源。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478413,
+            "title": "站长字体",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/font.chinaz.com.png",
+            "url": "https://font.chinaz.com/",
+            "description": "提供免费字体下载与预览服务的专业平台"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478414,
+            "title": "灰大字体导航",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.pslkzs.com.png",
+            "url": "https://www.pslkzs.com/fonts.php",
+            "description": "灰大字体导航是一款聚焦字体资源分享的实用平台，网站收录了上百款各类字体，覆盖黑体、宋体、楷体、手写体、像素体、毛笔体等多元风格，满足广告设计、文案排版、视频制作、日常办公等不同场景需求。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478416,
+        "title": "图库",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478418,
+            "title": "Pixabay",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/pixabay.com.png",
+            "url": "https://pixabay.com/zh/",
+            "langUrl": "https://pixabay.com/zh/",
+            "description": "免费高清图片、视频和音乐素材，海量资源任你下载。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478419,
+            "title": "pexels",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.pexels.com.png",
+            "url": "https://www.pexels.com/zh-cn/",
+            "langUrl": "https://www.pexels.com/zh-cn/",
+            "description": "免费高清图片素材库，海量高质量照片供免费下载使用。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478421,
+            "title": "Hippopx",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.hippopx.com.png",
+            "url": "https://www.hippopx.com/zh",
+            "langUrl": "https://www.hippopx.com/zh",
+            "description": "海量高清免费壁纸网站，CC0授权可商用，每日更新。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478436,
+            "title": "沙沙野",
+            "icon": "https://favicon.im/ssyer.com",
+            "url": "https://www.ssyer.com/",
+            "description": "免费高清图片素材库，提供海量正版资源，每日更新，下载即用。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935414,
+            "title": "Gallerix 名画博物馆",
+            "icon": "assets/logo/gallerix.asia.png",
+            "url": "https://gallerix.asia",
+            "description": "世界名画在线博物馆，可下载高清图"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478441,
+        "title": "ppt模板",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478443,
+            "title": "PPT设计教程网",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.pptfans.cn.png",
+            "url": "https://www.pptfans.cn/707148.html",
+            "description": "专业PPT设计教程与海量精美模板免费下载。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478444,
+            "title": "迅雷小站",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/zhan.xunlei.com.png",
+            "url": "https://zhan.xunlei.com/",
+            "description": "迅雷小站，提供海量资源高速下载，满足你的娱乐与办公需求。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478445,
+            "title": "优品PPT",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.ypppt.com.png",
+            "url": "https://www.ypppt.com/",
+            "description": "免费高质量PPT模板资源站，海量素材一键下载。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478442,
+            "title": "高品质PPT模版",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.m1page.com.png",
+            "url": "http://www.m1page.com/s/aavfhc",
+            "description": "专业高品质PPT模板库，海量精美设计免费下载。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478446,
+            "title": "PPT库",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/pptku.org.png",
+            "url": "https://pptku.org/",
+            "description": "10000+免费PPT模板覆盖工作、教育、医疗等多领域"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478447,
+        "title": "设计综合",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478450,
+            "title": "爱给网",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.aigei.com.png",
+            "url": "https://www.aigei.com/",
+            "description": "海量免费音效、视频素材下载，为创意工作者提供一站式资源服务。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478455,
+            "title": "各国传统配色",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/hao.uisdc.com.png",
+            "url": "https://hao.uisdc.com/color/",
+            "description": "汇聚全球传统色彩灵感，提供专业配色方案与实用设计工具。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478457,
+            "title": "奇迹秀",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.qijishow.com.png",
+            "url": "https://www.qijishow.com/",
+            "description": "奇迹秀汇集全球顶尖创意广告与视觉大片，呈现震撼的视觉盛宴与灵感启发。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478459,
+            "title": "稿定设计",
+            "icon": "https://www.meowtool.com/miaonav/assets/default-icon.svg",
+            "url": "https://m.gaoding.com/",
+            "description": "海量设计模板加持不会PS也能轻松搞定设计，在线设计海报、简历、PPT、名片、宣传单、邀请函、Logo等多种设计需求场景，3秒抠图、批量套版、AI辅助设计实用便捷。海量正版授权资源，商用无忧。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478448,
+            "title": "Haikei",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/haikei.app.png",
+            "url": "https://haikei.app/",
+            "description": "一个专注于生成独特SVG视觉内容的在线设计工具"
           }
         ]
       }
-    ]
+    ],
+    "emoji": "🎨"
   },
   {
     "type": "folder",
     "addDate": 1718526478460,
     "title": "AI工具库",
-    "emoji": "🤖",
     "children": [
       {
         "type": "folder",
@@ -224,7 +1851,7 @@
             "type": "link",
             "addDate": 1718526478462,
             "title": "纳米ai",
-            "icon": "assets/logo/bot.n.cn.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/bot.n.cn.png",
             "url": "https://bot.n.cn/",
             "description": "纳米AI，360出品的智能助手，提供高效、便捷的AI对话与创作服务。"
           },
@@ -232,7 +1859,7 @@
             "type": "link",
             "addDate": 1718526478463,
             "title": "零一万物",
-            "icon": "assets/logo/platform.lingyiwanwu.com.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/platform.lingyiwanwu.com.png",
             "url": "https://platform.lingyiwanwu.com/chat",
             "description": "探索零一万物AI平台，即刻体验智能对话与高效创作服务。"
           },
@@ -240,22 +1867,65 @@
             "type": "link",
             "addDate": 1718526478464,
             "title": "Kimi.ai",
-            "icon": "assets/logo/www.kimi.com.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.kimi.com.png",
             "url": "https://www.kimi.com/",
             "description": "Kimi.ai 是一款智能助手，支持上传文件并快速解析内容，助您高效获取信息。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478470,
+            "title": "海螺AI",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/hailuoai.com.png",
+            "url": "https://hailuoai.com/",
+            "description": "您的智能问答助手"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478472,
+            "title": "商量",
+            "icon": "https://favicon.im/chat.sensetime.com",
+            "url": "https://chat.sensetime.com/",
+            "description": "商汤大模型AI助手，智能对话、高效解答，让沟通更简单。"
           }
         ]
       },
       {
         "type": "folder",
         "addDate": 1718526478489,
-        "title": "Agent",
+        "title": "AI Agent",
         "children": [
+          {
+            "type": "link",
+            "addDate": 1796580476594,
+            "title": "MiniMax Agent",
+            "icon": "assets/logo/code.minimax.cn.png",
+            "url": "https://code.minimax.cn/about",
+            "langUrl": "https://code.minimax.cn/about",
+            "description": "MiniMax 推出的 AI Agent 工作台，可连接本地文件、终端与浏览器，直接完成代码开发、网页制作等任务。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478492,
+            "title": "OpenClaw",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/openclaws.io.png",
+            "url": "https://openclaws.io/zh/",
+            "langUrl": "https://openclaws.io/zh/",
+            "description": "OpenClaw 是一款免费开源的 AI 助手，运行在你自己的电脑上。支持 WhatsApp、Telegram、Discord 等 30 多个平台。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478493,
+            "title": "Kimi Work",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.kimi.ai.png",
+            "url": "https://www.kimi.ai/zh-hans/products/kimi-work",
+            "langUrl": "https://www.kimi.ai/zh-hans/products/kimi-work",
+            "description": "下载 Kimi Work，自动化工作流、整理本地文件并跨网页操作。借助 300 个 agent，用桌面 AI 高效完成金融研究、数据分析和办公任务。"
+          },
           {
             "type": "link",
             "addDate": 1718526478490,
             "title": "DeepSeek Harness",
-            "icon": "assets/logo/www.deepseek.com.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.deepseek.com.png",
             "url": "https://www.deepseek.com/harness/",
             "description": "DeepSeek Harness 开发者预览版面向全球 Harness 开发者开放测试并开放源代码。Agent 的各个部分均采用插件式开放架构，可以替换和重新组合。"
           },
@@ -263,294 +1933,2117 @@
             "type": "link",
             "addDate": 1718526478491,
             "title": "智谱AutoClaw",
-            "icon": "assets/logo/autoclaw.zhipuai.cn.png",
+            "icon": "https://favicon.im/autoclaw.zhipuai.cn",
             "url": "https://autoclaw.zhipuai.cn/",
             "description": "智谱AutoClaw（澳龙）官方AI Agent工作伙伴，支持智谱autoclaw一键安装与下载，内置50+预置技能，覆盖文件生成、数据分析、浏览器自动化与IM协作。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478497,
+        "title": "Agent 技能",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478509,
+            "title": "Qoder Community",
+            "icon": "https://favicon.im/qoder-community.pages.dev",
+            "url": "https://qoder-community.pages.dev/zh/",
+            "langUrl": "https://qoder-community.pages.dev/zh/",
+            "description": "面向 AI 开发与智能工作流的技能社区"
           },
           {
             "type": "link",
-            "addDate": 1718526478492,
-            "title": "OpenClaw",
-            "icon": "assets/logo/openclaws.io.png",
-            "url": "https://openclaws.io/",
-            "description": "OpenClaw 是一款免费开源的 AI 助手，运行在你自己的电脑上。支持 WhatsApp、Telegram、Discord 等 30 多个平台。"
+            "addDate": 1718526478505,
+            "title": "SkillsMP",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/skillsmp.com.png",
+            "url": "https://skillsmp.com/zh",
+            "langUrl": "https://skillsmp.com/zh",
+            "description": "涵盖开发、自动化与日常效率的 Agent 技能资源站"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478506,
+            "title": "Skills.homes",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/skills.homes.png",
+            "url": "https://skills.homes/zh-CN",
+            "langUrl": "https://skills.homes/zh-CN",
+            "description": "帮你发现与管理各类 AI 能力的技能目录"
+          },
+          {
+            "type": "link",
+            "addDate": 1796580488182,
+            "title": "AgentMatter",
+            "icon": "assets/logo/www.agentmatter.net.png",
+            "url": "https://www.agentmatter.net/zh",
+            "langUrl": "https://www.agentmatter.net/zh",
+            "description": "AI Agent 组件库，精选 Skills、插件、MCP 服务器与提示词，可直接取用。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478498,
+            "title": "Cocoloop",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/hub.cocoloop.cn.png",
+            "url": "https://hub.cocoloop.cn/",
+            "description": "更快更安全的 AI Agent Skills 商店"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478512,
+        "title": "提示词",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478521,
+            "title": "Banana Prompts",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/bananaprompts.org.png",
+            "url": "https://bananaprompts.org/zh",
+            "langUrl": "https://bananaprompts.org/zh",
+            "description": "专门为 AI 图像生成工具（如 Nano Banana）设计的提示词平台"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478513,
+            "title": "AiShort-AI",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.aishort.top.png",
+            "url": "https://www.aishort.top",
+            "description": "探索AiShort-AI指令，精选生活场景AI指令库"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478514,
+            "title": "PromptHub",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.prompterhub.cn.png",
+            "url": "https://www.prompterhub.cn/",
+            "description": "PromptHub是一个综合性AI提示词管理平台。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478516,
+            "title": "前端吧-AI 编程提示词大全",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/rules.fecoder.cn.png",
+            "url": "https://rules.fecoder.cn/cursor-rules/about",
+            "description": "AI 编程提示词大全，帮助开发者写出更好的代码"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478515,
+            "title": "PromptPilot",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/promptpilot.volcengine.com.png",
+            "url": "https://promptpilot.volcengine.com/",
+            "description": "PromptPilot是火山引擎推出的一款AI提示词工具。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796581514584,
+        "title": "AI 编程",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478540,
+            "title": "Cursor",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/cursor.com.png",
+            "url": "https://cursor.com/cn/",
+            "langUrl": "https://cursor.com/cn/",
+            "description": "AI 编程助手，免费额度日常够用"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478494,
+            "title": "Codex",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/openai.com.png",
+            "url": "https://openai.com/zh-Hans-CN/codex/",
+            "langUrl": "https://openai.com/zh-Hans-CN/codex/",
+            "description": "ChatGPT 中的 Codex 借助 AI 编程智能体，协助工程团队加速开发工作。跨并行工作流完成 Pull Request、代码重构、代码审查、自动化等各项任务。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478542,
+            "title": "v0",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/v0.app.png",
+            "url": "https://v0.app/",
+            "description": "AI 前端生成器，一句话生成页面描述"
+          },
+          {
+            "type": "link",
+            "addDate": 1796580476833,
+            "title": "Claude Code",
+            "icon": "assets/logo/claude.com.png",
+            "url": "https://claude.com/product/claude-code",
+            "description": "Anthropic 官方的 AI 编程智能体，可阅读项目代码、修改文件并运行命令，在终端里完成开发任务。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478541,
+            "title": "Bolt.new",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/bolt.new.png",
+            "url": "https://bolt.new/",
+            "description": "对话式建站，零代码快速生成网站"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796581515070,
+        "title": "AI 图像生成",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478337,
+            "title": "AI图像生成",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/stabledifffusion.com.png",
+            "url": "https://stabledifffusion.com/zh/features/ai-image-generator",
+            "langUrl": "https://stabledifffusion.com/zh/features/ai-image-generator",
+            "description": "免费AI图像生成器，输入文字描述，快速创作精美图片。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478524,
+            "title": "Slea.ai",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/slea.ai.png",
+            "url": "https://slea.ai/zh-CN",
+            "langUrl": "https://slea.ai/zh-CN",
+            "description": "Slea.ai免费AI工具，输入描述快速生成专业高清无水印Logo。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478527,
+            "title": "AppScreenshots",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.appscreenshots.net.png",
+            "url": "https://appscreenshots.net/zh",
+            "langUrl": "https://appscreenshots.net/zh",
+            "description": "在线应用商店截图与样机生成工具"
+          },
+          {
+            "type": "link",
+            "addDate": 1796572107954,
+            "title": "AI Image Editor Free",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/aiimageeditorfree.com.png",
+            "url": "https://aiimageeditorfree.com/zh",
+            "langUrl": "https://aiimageeditorfree.com/zh",
+            "description": "免费在线 AI 图片编辑与增强工具，支持快速修图、背景处理与图像生成。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478358,
+            "title": "稿定AI工具",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/s.gd-share.cn.png",
+            "url": "https://www.gaoding.com/image?hmsr=qiyedh-qiyedh-gd--gdai-gdai-bdqd&utm_source=qiyedh",
+            "description": "稿定AI工具，一键智能生成高质量设计内容，简单高效。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796581507850,
+        "title": "AI 视频生成",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478523,
+            "title": "Sora2",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/openai.com.png",
+            "url": "https://help.openai.com/zh-hans-cn/articles/20001152-what-to-know-about-the-sora-discontinuation",
+            "langUrl": "https://help.openai.com/zh-hans-cn/articles/20001152-what-to-know-about-the-sora-discontinuation",
+            "description": "AI视频生成工具"
+          },
+          {
+            "type": "link",
+            "addDate": 1796572091873,
+            "title": "AI Video Generator Free",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/aivideogeneratorfree.org.png",
+            "url": "https://aivideogeneratorfree.org/zh",
+            "langUrl": "https://aivideogeneratorfree.org/zh",
+            "description": "免费在线 AI 视频生成工具，支持文生视频与图生视频，几秒内快速生成高清视频。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478529,
+            "title": "AI 视频制作器",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/aivideomaker.ai.png",
+            "url": "https://aivideomaker.ai/zh",
+            "langUrl": "https://aivideomaker.ai/zh",
+            "description": "不限量生成 AI 视频。告别数积分"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478537,
+            "title": "可灵 AI",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/klingai.kuaishou.com.png",
+            "url": "https://klingai.com/app/",
+            "description": "快手可灵 AI，中文视频生成效果超赞"
+          },
+          {
+            "type": "link",
+            "addDate": 1796580478955,
+            "title": "HappyHorse",
+            "icon": "assets/logo/www.happyhorse.cn.png",
+            "url": "https://www.happyhorse.cn/",
+            "description": "阿里云自研的原生多模态 AI 视频生成大模型，支持文生视频与图生视频。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796581509323,
+        "title": "AI 音频音乐",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796580484175,
+            "title": "TTS Omni",
+            "icon": "assets/logo/ttsomni.com.png",
+            "url": "https://ttsomni.com/zh/",
+            "langUrl": "https://ttsomni.com/zh/",
+            "description": "免费在线 AI 文字转语音工具，多语言多音色，可调语速并直接导出音频。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796585308637,
+            "title": "MixVoice 声音克隆",
+            "icon": "assets/logo/aiclonevoicefree.com.ico",
+            "url": "https://aiclonevoicefree.com/zh",
+            "description": "免费在线 AI 声音克隆，无需注册即可试听，可选原声、情绪或跳语种生成效果。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478534,
+            "title": "ElevenLabs",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/elevenlabs.io.png",
+            "url": "https://elevenlabs.io/",
+            "description": "AI 语音克隆，输入文字 5 秒生成自然人声"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478535,
+            "title": "Suno",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/suno.com.png",
+            "url": "https://suno.com/",
+            "description": "输入歌词或灵感，AI 自动生成完整歌曲"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478550,
+            "title": "Otter.ai",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/otter.ai.png",
+            "url": "https://otter.ai/",
+            "description": "实时会议转录，每月免费 300 分钟"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796581509422,
+        "title": "AI 写作办公",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478528,
+            "title": "Better AI",
+            "icon": "https://favicon.im/better.wordlip.com",
+            "url": "https://better.wordlip.com/zh/",
+            "langUrl": "https://better.wordlip.com/zh/",
+            "description": "AI智能写作与文本优化助手，文本重写、风格化改进"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478546,
+            "title": "Notion AI",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/notion.com.png",
+            "url": "https://www.notion.com/zh-cn/product/ai",
+            "langUrl": "https://www.notion.com/zh-cn/product/ai",
+            "description": "Notion AI，写作、总结、翻译样样精通"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478520,
+            "title": "秘塔写作猫",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/xiezuocat.com.png",
+            "url": "https://xiezuocat.com/",
+            "description": "智能写作助手，帮你高效写作、改写与润色，提升文本质量。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796580487440,
+            "title": "蛙蛙写作",
+            "icon": "assets/logo/wawawriter.com.png",
+            "url": "https://wawawriter.com/",
+            "description": "AI 小说与剧本写作工具，输入设定即可一键成文，支持续写和改写。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796580489275,
+            "title": "咔片PPT",
+            "icon": "assets/logo/www.cappt.cc.png",
+            "url": "https://www.cappt.cc/",
+            "description": "AI 深度赋能的在线 PPT 工具，支持一键生成、导入文档生成和上传模板生成。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796581508812,
+        "title": "AI 搜索研究",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478487,
+            "title": "知乎直答",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/zhida.zhihu.com.png",
+            "url": "https://zhida.zhihu.com/"
+          },
+          {
+            "type": "link",
+            "addDate": 1796580478345,
+            "title": "元宝搜索",
+            "icon": "assets/logo/so.qq.com.png",
+            "url": "https://so.qq.com/",
+            "description": "腾讯推出的 AI 搜索引擎，可直接检索并总结微信公众号、视频号等内容。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581934724,
+            "title": "Dataify",
+            "icon": "assets/logo/www.dataify.com.png",
+            "url": "https://www.dataify.com/products/search",
+            "description": "Agent 实时搜索 API，按关键词检索实时网页并提取正文"
+          },
+          {
+            "type": "link",
+            "addDate": 1796580479144,
+            "title": "NotebookLM",
+            "icon": "assets/logo/notebooklm.google.png",
+            "url": "https://notebooklm.google/",
+            "description": "谷歌的 AI 笔记与研究助手，导入资料即可生成摘要、问答和播客式音频概览。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478517,
+        "title": "其他AI工具",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478466,
+            "title": "Heck.ai",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/heck.ai.png",
+            "url": "https://heck.ai/zh",
+            "langUrl": "https://heck.ai/zh",
+            "description": "Heck.ai：专业AI工具导航，助你轻松探索实用智能应用。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478482,
+            "title": "AI聊天室_AI导航",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/aidh.net.png",
+            "url": "https://www.aidh.net/ai-plus",
+            "description": "全面的人工智能聊天服务平台"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478525,
+            "title": "AI检测器",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/contenttrue.org.png",
+            "url": "https://contenttrue.org",
+            "description": "AI チェッカー是一款专为高语境语言优化的企业级 AI 内容检测工具，致力于大幅降低人类创作被误判的概率，并提供“数据零保留”的隐私保护"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478553,
+            "title": "Hugging Face Spaces",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/huggingface.co.png",
+            "url": "https://huggingface.co/spaces",
+            "description": "开源 AI 模型免费玩，在线体验"
           }
         ]
       }
-    ]
+    ],
+    "emoji": "🤖"
   },
   {
     "type": "folder",
-    "addDate": 1718526478517,
+    "addDate": 1718526478559,
     "title": "软件平台",
-    "emoji": "💻",
     "children": [
       {
         "type": "folder",
-        "addDate": 1718526478518,
+        "addDate": 1718526478560,
         "title": "Win软件",
         "children": [
           {
             "type": "link",
-            "addDate": 1718526478519,
+            "addDate": 1718526478561,
             "title": "果核剥壳",
-            "icon": "assets/logo/www.ghxi.com.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.ghxi.com.png",
             "url": "https://www.ghxi.com/",
             "description": "果核剥壳，专注分享免费、安全、无广告的绿色软件。"
           },
           {
             "type": "link",
-            "addDate": 1718526478520,
-            "title": "黑域基地",
-            "icon": "assets/logo/www.hybase.com.png",
-            "url": "https://www.hybase.com/",
-            "description": "黑域基地：提供最新科技资讯、软件资源与实用技术教程的综合平台。"
+            "addDate": 1718526478563,
+            "title": "浏览迷",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/liulanmi.com.png",
+            "url": "https://liulanmi.com/",
+            "description": "浏览迷提供实用工具与最新资讯，助你高效上网，探索网络世界。"
           },
           {
             "type": "link",
-            "addDate": 1718526478521,
-            "title": "浏览迷",
-            "icon": "assets/logo/liulanmi.com.png",
-            "url": "https://liulanmi.com/",
-            "description": "浏览迷提供实用工具与最新资讯，助你高效上网，探索网络世界。"
+            "addDate": 1718526478565,
+            "title": "反斗软件",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.apprcn.com.png",
+            "url": "https://www.apprcn.com/",
+            "description": "发现提升macOS效率的实用工具与小众软件"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478566,
+            "title": "QiuQuan' Blog：软件爱好者的优化工具资源站",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.qiuquan.cc.png",
+            "url": "https://www.qiuquan.org/",
+            "description": "软件爱好者的优化工具资源站"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478567,
+            "title": "轻狂志：一个为“效率洁癖者”打造的纯净软件宝库",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.flighty.cn.png",
+            "url": "https://www.flighty.cn/",
+            "description": "各类软件工具、实用应用及相关资源的整理与推荐"
           }
         ]
       },
       {
         "type": "folder",
-        "addDate": 1718526478584,
+        "addDate": 1718526478626,
         "title": "Win系统",
         "children": [
           {
             "type": "link",
-            "addDate": 1718526478585,
+            "addDate": 1718526478627,
             "title": "极简系统",
-            "icon": "assets/logo/www.sysmini.com.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.sysmini.com.png",
             "url": "https://www.sysmini.com/",
             "description": "提供纯净版Windows操作系统镜像和常用软件"
           },
           {
             "type": "link",
-            "addDate": 1718526478586,
+            "addDate": 1718526478628,
             "title": "Puresys纯净系统",
-            "icon": "assets/logo/www.puresys.net.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.puresys.net.png",
             "url": "https://www.puresys.net/",
             "description": "纯净版Windows系统下载"
           },
           {
             "type": "link",
-            "addDate": 1718526478587,
+            "addDate": 1718526478629,
             "title": "MSDN原版系统",
-            "icon": "assets/logo/www.imsdn.cn.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.imsdn.cn.png",
             "url": "https://www.imsdn.cn/",
             "description": "提供微软官方原版Windows操作系统镜像文件"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478632,
+            "title": "MSDN系统库",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.xitongku.com.png",
+            "url": "https://www.xitongku.com/",
+            "description": "专注于提供Windows操作系统镜像文件"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478635,
+            "title": "LDTools",
+            "icon": "https://favicon.im/tool.pc.wiki",
+            "url": "https://tool.pc.wiki/",
+            "description": "专注于提供免费、便捷、安全的在线工具集合网站"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478645,
+        "title": "Mac软件",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478646,
+            "title": "Mac毒",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.macdo.cn.png",
+            "url": "https://www.macdo.cn/",
+            "description": "免费软件资源下载/Mac使用技巧与系统教程"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478647,
+            "title": "马可菠萝",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.macbl.com.png",
+            "url": "https://www.macbl.com/",
+            "description": "Mac/iPhone应用发现与推荐和技巧教程分享"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478649,
+            "title": "苹果软件盒子",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.macappbox.com.png",
+            "url": "https://www.macappbox.com/",
+            "description": "专注于Mac软件分享的网站"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478650,
+            "title": "马克喵",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.macat.vip.png",
+            "url": "https://www.macat.vip/",
+            "description": "Mac正版软件资源导航/Mac使用教程分享"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478651,
+            "title": "Digit77.com",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.digit77.com.png",
+            "url": "https://www.digit77.com/",
+            "description": "Digit77专注数字营销，提供SEO优化、社交媒体推广等一站式解决方案。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478664,
+        "title": "Mac系统",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478666,
+            "title": "苹果系统之家",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/macoshome.com.png",
+            "url": "https://macoshome.com/",
+            "description": "Mac软件、系统分享与软件教程"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478665,
+            "title": "黑苹果屋",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/imacos.top.png",
+            "url": "https://imacos.top/",
+            "description": "MAC系统镜像资源下载"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478667,
+        "title": "Win驱动",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478668,
+            "title": "驱动天空",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.drvsky.com.png",
+            "url": "https://www.drvsky.com/",
+            "description": "驱动天空提供海量正版驱动下载，安全可靠，轻松解决电脑硬件驱动问题。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478669,
+            "title": "IT天空",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.itsk.com.png",
+            "url": "https://www.itsk.com/",
+            "description": "IT天空，专注系统封装与部署技术，提供实用工具与丰富教程。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478670,
+            "title": "驱动总裁",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.sysceo.com.png",
+            "url": "https://www.sysceo.com/",
+            "description": "一键安装电脑驱动，智能识别硬件，轻松解决驱动问题。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478671,
+        "title": "Android软件",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478570,
+            "title": "翻应用",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.iapps.me.png",
+            "url": "https://www.iapps.me/",
+            "description": "翻应用：专注发现优质安卓应用"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478673,
+            "title": "i3综合社区",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.i3zh.com.png",
+            "url": "https://www.i3zh.com/",
+            "description": "欢迎来到i3综合社区，分享资源、交流心得，一起探索开源硬件的无限可能！"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478675,
+            "title": "枫音应用",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.fy6b.com.png",
+            "url": "https://www.fy6b.com/",
+            "description": "专注分享免费、绿色、无毒无广的实用软件”为宗旨的个人博客式资源站点"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478676,
+            "title": "葫芦侠官网",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/wap.huluxia.com.png",
+            "url": "https://wap.huluxia.com/?v=1",
+            "description": "一站式手游辅助与玩机社区平台"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478677,
+            "title": "酷安",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.coolapk.com.png",
+            "url": "https://www.coolapk.com/",
+            "description": "安卓应用下载/玩机技术交流社区"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478685,
+        "title": "Chrome插件",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478687,
+            "title": "Greasy Fork",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/greasyfork.org.png",
+            "url": "https://greasyfork.org/zh-CN",
+            "langUrl": "https://greasyfork.org/zh-CN",
+            "description": "知名的用户脚本分享平台"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478697,
+            "title": "Chrome热门插件推荐",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/extensiondock.com.png",
+            "url": "https://extensiondock.com/cn",
+            "langUrl": "https://extensiondock.com/cn",
+            "description": "您的Chrome浏览器高效能插件集散地"
+          },
+          {
+            "type": "link",
+            "addDate": 1796578734713,
+            "title": "uBlock Origin",
+            "icon": "assets/logo/ublockorigin.com.png",
+            "url": "https://ublockorigin.com/zh",
+            "langUrl": "https://ublockorigin.com/zh",
+            "description": "开源高效的广告与追踪器拦截扩展，内存占用低，过滤规则可自定义。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796578736366,
+            "title": "AdGuard",
+            "icon": "assets/logo/adguard.com.png",
+            "url": "https://adguard.com/zh_cn/welcome.html",
+            "langUrl": "https://adguard.com/zh_cn/welcome.html",
+            "description": "老牌广告拦截扩展，可去广告、防追踪并过滤恶意与钓鱼网站。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478686,
+            "title": "Userscript.Zone",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.userscript.zone.png",
+            "url": "https://www.userscript.zone/",
+            "description": "一站式获取和管理用户脚本，轻松增强浏览体验。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478698,
+        "title": "系统PE",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478714,
+            "title": "Ventoy",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.ventoy.net.png",
+            "url": "https://www.ventoy.net/cn/index.html",
+            "langUrl": "https://www.ventoy.net/cn/index.html",
+            "description": "新一代开源多系统启动U盘制作工具"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478715,
+            "title": "iVentoy",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.iventoy.com.png",
+            "url": "https://www.iventoy.com/cn/index.html",
+            "langUrl": "https://www.iventoy.com/cn/index.html",
+            "description": "开源U盘启动工具革新者"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478699,
+            "title": "优启通PE",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.itsk.com.png",
+            "url": "https://www.itsk.com/thread/431283",
+            "description": "提供专业Windows PE系统启动盘制作工具"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478700,
+            "title": "蜂鸟PE",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.fengpe.top.png",
+            "url": "https://www.fengpe.top/",
+            "description": "专注于提供Windows PE工具下载"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478701,
+            "title": "cmdpe网络版",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.cmdpe.com.png",
+            "url": "https://www.cmdpe.com/",
+            "description": "CMDpe网络版提供在线PE系统，支持远程系统维护与数据恢复。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478718,
+        "title": "桌面美化",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478719,
+            "title": "致美化",
+            "icon": "https://favicon.im/zhutix.com",
+            "url": "https://zhutix.com/",
+            "description": "专注于Windows电脑系统美化的网站"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478721,
+        "title": "其他软件工具",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478729,
+            "title": "Bandizip",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.bandisoft.com.png",
+            "url": "https://cn.bandisoft.com/bandizip/",
+            "langUrl": "https://cn.bandisoft.com/bandizip/",
+            "description": "免费的压缩与解压缩软件"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478725,
+            "title": "Everything",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.voidtools.com.png",
+            "url": "https://www.voidtools.com/zh-cn/",
+            "langUrl": "https://www.voidtools.com/zh-cn/",
+            "description": "Windows平台文件搜索工具"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478726,
+            "title": "Office Tool Plus",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/otp.landian.vip.png",
+            "url": "https://otp.landian.vip/zh-cn/",
+            "langUrl": "https://otp.landian.vip/zh-cn/",
+            "description": "一键部署、激活Office全家桶，轻松定制个性化安装。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478743,
+            "title": "Google Chrome",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.google.com.png",
+            "url": "https://www.google.com/intl/zh-CN/chrome/",
+            "langUrl": "https://www.google.com/intl/zh-CN/chrome/",
+            "description": "Google Chrome官方下载，提供安全快速的浏览体验。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478744,
+            "title": "Firefox浏览器",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.firefox.com.png",
+            "url": "https://www.firefox.com/zh-CN/?utm_campaign=SET_DEFAULT_BROWSER",
+            "langUrl": "https://www.firefox.com/zh-CN/?utm_campaign=SET_DEFAULT_BROWSER",
+            "description": "自由开源的网络浏览器"
           }
         ]
       }
-    ]
+    ],
+    "emoji": "💻"
   },
   {
     "type": "folder",
-    "addDate": 1718526478710,
-    "title": "编程开发",
-    "emoji": "⌨️",
-    "children": [
-      {
-        "type": "link",
-        "addDate": 1718526478711,
-        "title": "Aura",
-        "icon": "assets/logo/aura.build.png",
-        "url": "https://aura.build",
-        "description": "通过AI生成美丽网站页面、模板浏览和remix自定义"
-      },
-      {
-        "type": "link",
-        "addDate": 1718526478712,
-        "title": "Favicon.im",
-        "icon": "assets/logo/favicon.im.png",
-        "url": "https://favicon.im/",
-        "description": "一键生成网站图标，支持多种格式下载，简单快捷。"
-      },
-      {
-        "type": "link",
-        "addDate": 1718526478713,
-        "title": "Visual Studio Code下载",
-        "icon": "assets/logo/code.visualstudio.com.png",
-        "url": "https://code.visualstudio.com/",
-        "description": "微软官方免费代码编辑器，支持多语言开发和丰富插件扩展。"
-      }
-    ]
-  },
-  {
-    "type": "folder",
-    "addDate": 1718526478738,
-    "title": "网站导航",
-    "emoji": "🧭",
+    "addDate": 1796581937805,
+    "title": "资源平台",
     "children": [
       {
         "type": "folder",
-        "addDate": 1718526478739,
+        "addDate": 1796586313196,
+        "title": "电子书与古籍",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796581934848,
+            "title": "Ebook Treasure Chest",
+            "icon": "assets/logo/jbiaojerry.github.io.png",
+            "url": "https://jbiaojerry.github.io/ebook-treasure-chest",
+            "description": "电子书下载资源库"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935036,
+            "title": "书格",
+            "icon": "assets/logo/new.shuge.org.png",
+            "url": "https://new.shuge.org",
+            "description": "有品格的数字古籍图书馆，影印本免费下载"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581934821,
+            "title": "Book Dash",
+            "icon": "assets/logo/bookdash.org.png",
+            "url": "https://bookdash.org/books",
+            "description": "免费儿童绘本，可在线阅读、下载和打印"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581934868,
+            "title": "Memory of the World",
+            "icon": "assets/logo/library.memoryoftheworld.org.png",
+            "url": "https://library.memoryoftheworld.org",
+            "description": "世界记忆：古籍、档案、地图与影音文献的数字馆藏"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581934908,
+            "title": "ChinaTextbook 教材库",
+            "icon": "assets/logo/github.com.png",
+            "url": "https://github.com/TapXWorld/ChinaTextbook",
+            "description": "国内小学到大学的 PDF 教材资源库"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796586313386,
+        "title": "学术与文献",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796581934888,
+            "title": "全国标准信息公共服务平台",
+            "icon": "assets/logo/std.samr.gov.cn.png",
+            "url": "https://std.samr.gov.cn",
+            "description": "国家标准、行业标准在线查阅的官方平台"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935076,
+            "title": "国家哲学社会科学文献中心",
+            "icon": "assets/logo/www.ncpssd.cn.png",
+            "url": "https://www.ncpssd.cn",
+            "description": "人文社科文献公益平台，注册后可下载期刊全文"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581934928,
+            "title": "谷歌学术镜像站",
+            "icon": "assets/logo/so.cljtscd.com.png",
+            "url": "https://so.cljtscd.com",
+            "description": "谷歌学术的可用镜像，用于检索学术论文"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581934968,
+            "title": "PubScholar",
+            "icon": "assets/logo/pubscholar.cn.png",
+            "url": "https://pubscholar.cn",
+            "description": "中国科学院公益学术平台，论文检索与全文获取"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796586313024,
+        "title": "在线课程与练习",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796581935135,
+            "title": "习字丛林",
+            "icon": "assets/logo/www.edclub.com.png",
+            "url": "https://www.edclub.com/zh/library",
+            "description": "拼音与打字的在线练习课程"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935174,
+            "title": "西瓜创作研究中心",
+            "icon": "assets/logo/daxue.ixigua.com.png",
+            "url": "https://daxue.ixigua.com",
+            "description": "自媒体视频创作的免费课程"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935213,
+            "title": "国家智慧教育平台",
+            "icon": "assets/logo/www.smartedu.cn.png",
+            "url": "https://www.smartedu.cn",
+            "description": "教育部官方智慧教育公共服务平台"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935096,
+            "title": "Kiddoworksheets",
+            "icon": "assets/logo/www.kiddoworksheets.com.png",
+            "url": "https://www.kiddoworksheets.com",
+            "description": "幼儿园到小学的免费可打印练习纸"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935115,
+            "title": "LingoHut",
+            "icon": "assets/logo/www.lingohut.com.png",
+            "url": "https://www.lingohut.com/zh",
+            "description": "支持 45 种以上语言的免费在线语言学习"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796586313351,
+        "title": "科普通识",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796581935232,
+            "title": "医学微视",
+            "icon": "assets/logo/www.mvyxws.com.png",
+            "url": "https://www.mvyxws.com",
+            "description": "医学科普视频平台，专家讲解常见疾病"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935250,
+            "title": "MuscleWiki",
+            "icon": "assets/logo/musclewiki.com.png",
+            "url": "https://musclewiki.com/zh-cn",
+            "description": "按肌肉群查动作的健身图文指南"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935289,
+            "title": "全历史",
+            "icon": "assets/logo/www.allhistory.com.png",
+            "url": "https://www.allhistory.com",
+            "description": "用时间轴和关系图讲历史的科普站"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796586039246,
+        "title": "壁纸网站",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796586039931,
+            "title": "壁纸吧",
+            "icon": "assets/logo/www.bizhib.com.png",
+            "url": "https://www.bizhib.com/",
+            "description": "4K 电脑、手机与带鱼屏壁纸免费下载"
+          },
+          {
+            "type": "link",
+            "addDate": 1796586039976,
+            "title": "萌哩",
+            "icon": "assets/logo/www.moely.link.ico",
+            "url": "https://www.moely.link/",
+            "description": "萌萌的二次元美图与壁纸站"
+          },
+          {
+            "type": "link",
+            "addDate": 1796586039998,
+            "title": "元气桌面",
+            "icon": "assets/logo/desk.duba.com.ico",
+            "url": "https://desk.duba.com/",
+            "description": "动态壁纸与桌面美化工具"
+          },
+          {
+            "type": "link",
+            "addDate": 1796586040071,
+            "title": "美图公社",
+            "icon": "assets/logo/desk.tooopen.com.ico",
+            "url": "https://desk.tooopen.com/",
+            "description": "高清手机壁纸与美图下载"
+          },
+          {
+            "type": "link",
+            "addDate": 1796586040094,
+            "title": "宝藏图库",
+            "icon": "assets/logo/www.baozangtuku.com.ico",
+            "url": "https://www.baozangtuku.com/",
+            "description": "无水印可商用图片与 4K 壁纸"
+          }
+        ]
+      }
+    ],
+    "emoji": "📦"
+  },
+  {
+    "type": "folder",
+    "addDate": 1718526478752,
+    "title": "编程开发",
+    "children": [
+      {
+        "type": "folder",
+        "addDate": 1796586039228,
+        "title": "源码与建站",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796586039266,
+            "title": "YYDS源码",
+            "icon": "assets/logo/www.yydsym.com.png",
+            "url": "https://www.yydsym.com/",
+            "description": "免费 PHP 网站源码、模板与 AI 插件下载平台"
+          },
+          {
+            "type": "link",
+            "addDate": 1796586039288,
+            "title": "Hexo",
+            "icon": "assets/logo/hexo.io.ico",
+            "url": "https://hexo.io/zh-cn/",
+            "description": "基于 Node.js 的静态博客生成框架"
+          },
+          {
+            "type": "link",
+            "addDate": 1796586039311,
+            "title": "Typecho",
+            "url": "https://typecho.org/",
+            "description": "轻量开源的 PHP 博客与建站程序"
+          },
+          {
+            "type": "link",
+            "addDate": 1796586039359,
+            "title": "朝晞小屋",
+            "icon": "assets/logo/www.zxiyun.com.png",
+            "url": "https://www.zxiyun.com/",
+            "description": "面向新手站长的建站与技术博客"
+          },
+          {
+            "type": "link",
+            "addDate": 1796586039382,
+            "title": "首发资源网",
+            "icon": "assets/logo/www.sfzyw.com.png",
+            "url": "https://www.sfzyw.com/",
+            "description": "免费 PHP 源码与热门建站资源下载"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796586313304,
+        "title": "开发工具",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478772,
+            "title": "菜鸟工具",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.jyshare.com.png",
+            "url": "https://www.jyshare.com/",
+            "description": "为开发者提供丰富的在线工具和代码片段，助力高效编程。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796580795799,
+            "title": "Linux命令搜索",
+            "icon": "assets/logo/wangchujiang.com.png",
+            "url": "https://wangchujiang.com/linux-command",
+            "description": "Linux 命令速查手册，支持搜索与用法示例"
+          },
+          {
+            "type": "link",
+            "addDate": 1796584572282,
+            "title": "BBjsencrypt",
+            "icon": "assets/logo/www.bbjsencrypt.com.png",
+            "url": "https://www.bbjsencrypt.com",
+            "description": "JS 代码在线加密，多种算法混合混淆，保护前端代码不被轻易读取与盗用。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796584572300,
+            "title": "JS 加密",
+            "icon": "assets/logo/www.jsjiami.com.png",
+            "url": "https://www.jsjiami.com",
+            "description": "JS 混淆、加密与压缩一体，加密后不可逆，兼顾代码保护与运行效率。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796584572264,
+            "title": "虾壳 GitHub 加速",
+            "icon": "assets/logo/xiake.pro.png",
+            "url": "https://xiake.pro",
+            "description": "GitHub 下载加速代理，支持 Releases、Archive、raw.githubusercontent.com 与 API、Git 克隆加速。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796586313287,
+        "title": "AI 编程助手",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478771,
+            "title": "零代码",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/lingdaima.com.png",
+            "url": "https://lingdaima.com/",
+            "description": "零代码，让不懂编程的你也能轻松搭建专业网站与应用。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796580795904,
+            "title": "TRAE-AI编程",
+            "icon": "assets/logo/www.trae.com.cn.png",
+            "url": "https://www.trae.com.cn/",
+            "description": "AI 辅助编程，代码自动补全与修复"
+          },
+          {
+            "type": "link",
+            "addDate": 1796580795922,
+            "title": "豆包MarsCode-AI编程助手",
+            "icon": "assets/logo/www.marscode.cn.png",
+            "url": "https://www.marscode.cn/",
+            "description": "字节跳动推出的 AI 编程助手，支持代码补全与问答"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478753,
+            "title": "Aura",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/aura.build.png",
+            "url": "https://www.aura.build/",
+            "description": "通过AI生成美丽网站页面、模板浏览和remix自定义"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796586312668,
+        "title": "学习教程",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478768,
+            "title": "菜鸟教程",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.runoob.com.png",
+            "url": "https://www.runoob.com/",
+            "description": "菜鸟教程：零基础入门编程，提供丰富实例的免费在线学习平台。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478769,
+            "title": "白月黑羽",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.byhy.net.png",
+            "url": "https://www.byhy.net/",
+            "description": "白月黑羽：专注于Python与自动化测试技术的实战教程网站，提供免费、系统化的学习资源。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478770,
+            "title": "Markdown教程",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/markdown.com.cn.png",
+            "url": "https://markdown.com.cn/",
+            "description": "Markdown 语法中文教程，提供快速入门与实用示例，助你轻松掌握高效写作。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796580795817,
+            "title": "Java全栈知识体系",
+            "icon": "assets/logo/pdai.tech.png",
+            "url": "https://pdai.tech",
+            "description": "Java 全栈知识学习站，从基础到架构"
+          },
+          {
+            "type": "link",
+            "addDate": 1796580795851,
+            "title": "前端学习路线图",
+            "icon": "assets/logo/objtube.github.io.png",
+            "url": "https://objtube.github.io/front-end-roadmap/",
+            "description": "前端学习路线与配套资料整理"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796586312656,
+        "title": "开源社区",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478776,
+            "title": "前端嘛",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.fecoder.cn.png",
+            "url": "https://www.fecoder.cn/",
+            "description": "专为前端开发者打造的社区，分享技术干货、实用工具和最新行业动态。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796580795782,
+            "title": "开源软件库",
+            "icon": "assets/logo/www.oschina.net.png",
+            "url": "https://www.oschina.net/project",
+            "description": "收录上万款开源软件的软件库"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478763,
+            "title": "OneNav开源书签",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.onenav.top.png",
+            "url": "https://www.onenav.top/",
+            "description": "OneNav是一款简洁高效的开源书签管理工具，支持云端同步与快速检索。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478758,
+            "title": "GitHub",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/github.com.png",
+            "url": "https://github.com/",
+            "description": "全球最大的开源社区，开发者协作、托管代码与分享项目的平台。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796580795746,
+            "title": "V2EX",
+            "icon": "assets/logo/www.v2ex.com.jpg",
+            "url": "https://www.v2ex.com",
+            "description": "面向程序员与极客的分享交流社区"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796586312780,
+        "title": "开发环境与部署",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478755,
+            "title": "Visual Studio Code下载",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/code.visualstudio.com.png",
+            "url": "https://code.visualstudio.com/",
+            "description": "微软官方免费代码编辑器，支持多语言开发和丰富插件扩展。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478756,
+            "title": "在线Visual Studio Code",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/vscode.dev.png",
+            "url": "https://vscode.dev/?vscode-lang=zh-cn",
+            "description": "在浏览器中运行VS Code，随时随地在线编程。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478757,
+            "title": "Python.org",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.python.org.png",
+            "url": "https://www.python.org/",
+            "description": "Python官网，权威学习资源与社区交流平台。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478759,
+            "title": "Netlify",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/app.netlify.com.png",
+            "url": "https://app.netlify.com/",
+            "description": "Netlify 是一个现代网站托管平台，支持快速部署、持续集成和自动化构建。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478760,
+            "title": "Vercel",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/vercel.com.png",
+            "url": "https://vercel.com/",
+            "description": "全球领先的云平台，让开发者快速部署网站与无服务器函数。"
+          }
+        ]
+      }
+    ],
+    "emoji": "⌨️"
+  },
+  {
+    "type": "folder",
+    "addDate": 1718526478780,
+    "title": "网站导航",
+    "children": [
+      {
+        "type": "folder",
+        "addDate": 1718526478781,
         "title": "简约启始页",
         "children": [
           {
             "type": "link",
-            "addDate": 1718526478740,
+            "addDate": 1718526478782,
             "title": "青柠起始页",
-            "icon": "assets/logo/limestart.cn.png",
+            "icon": "https://favicon.im/limestart.cn",
             "url": "https://www.limestart.cn/",
             "description": "清新简约的浏览器起始页，集成搜索、书签与实用工具，助你高效开启每一天。"
           },
           {
             "type": "link",
-            "addDate": 1718526478741,
+            "addDate": 1718526478783,
             "title": "iLinks",
-            "icon": "assets/logo/xydh.fun.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/xydh.fun.png",
             "url": "https://xydh.fun/",
             "description": "一站式个人导航网站，聚合常用网址，让网络生活更高效便捷。"
           },
           {
             "type": "link",
-            "addDate": 1718526478742,
+            "addDate": 1718526478784,
             "title": "找一找新标签",
-            "icon": "assets/logo/zyzwz.cn.png",
+            "icon": "https://favicon.im/zyzwz.cn",
             "url": "https://zyzwz.cn/",
             "description": "找一找新标签，智能推荐优质网站，助你高效发现网络新天地。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478785,
+            "title": "抓鱼鸭",
+            "icon": "https://favicon.im/zhuayuya.com",
+            "url": "https://zhuayuya.com/",
+            "description": "抓鱼鸭，汇聚全网优惠信息，每日更新，轻松购物更省钱。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478786,
+            "title": "HiPC",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.haipc.cn.png",
+            "url": "https://www.haipc.cn/?10l_2307e",
+            "description": "HiPC：一站式AI助手，助力高效学习、办公与创作。"
           }
         ]
       },
       {
         "type": "folder",
-        "addDate": 1718526478751,
+        "addDate": 1718526478793,
         "title": "综合类导航",
         "children": [
           {
             "type": "link",
-            "addDate": 1718526478752,
+            "addDate": 1718526478794,
             "title": "聚神铺导航",
-            "icon": "assets/logo/jspoo.com.png",
+            "icon": "https://favicon.im/jspoo.com",
             "url": "https://www.jspoo.com/",
             "description": "聚神铺导航，一站汇聚全网优质资源，助你高效直达所需网站。"
           },
           {
             "type": "link",
-            "addDate": 1718526478753,
-            "title": "龙轩导航",
-            "icon": "assets/logo/ilxdh.com.png",
-            "url": "http://ilxdh.com/",
-            "description": "龙轩导航：汇聚全网优质资源，简洁高效的一站式网址导航。"
-          },
-          {
-            "type": "link",
-            "addDate": 1718526478754,
+            "addDate": 1718526478796,
             "title": "OpenI上网导航",
-            "icon": "assets/logo/ai.openi.cn.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/ai.openi.cn.png",
             "url": "https://ai.openi.cn/",
             "description": "OpenI上网导航，聚合各类优质网站资源，助你高效探索互联网世界。"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "type": "folder",
-    "addDate": 1718526478976,
-    "title": "内容资讯",
-    "emoji": "📰",
-    "children": [
-      {
-        "type": "folder",
-        "addDate": 1718526478977,
-        "title": "个人网站",
-        "children": [
-          {
-            "type": "link",
-            "addDate": 1718526478978,
-            "title": "AI研究所",
-            "icon": "assets/logo/www.aiyjs.com.png",
-            "url": "https://www.aiyjs.com/",
-            "description": "专注AI技术分享，汇聚前沿资讯与实用工具，助你探索智能未来。"
           },
           {
             "type": "link",
-            "addDate": 1718526478979,
-            "title": "神器集",
-            "icon": "assets/logo/shenqi.io.png",
-            "url": "https://shenqi.io/",
-            "description": "发现并下载实用好用的电脑软件，尽在神器集。"
+            "addDate": 1718526478797,
+            "title": "789热门网址导航",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/789bh.com.png",
+            "url": "https://789bh.com/",
+            "description": "精选热门网站导航，一站式快速访问常用资源。"
           },
           {
             "type": "link",
-            "addDate": 1718526478980,
-            "title": "一网一匠",
-            "icon": "assets/logo/ywyj.cn.png",
-            "url": "https://ywyj.cn/",
-            "description": "汇聚匠心工艺，一站式打造品质家居生活。"
+            "addDate": 1718526478798,
+            "title": "迷鹿导航",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.plnav.com.png",
+            "url": "https://www.plnav.com/",
+            "description": "轻松发现优质网站，迷鹿导航助你快速找到心仪资源。"
           }
         ]
       },
       {
         "type": "folder",
-        "addDate": 1718526478993,
+        "addDate": 1718526478910,
+        "title": "设计导航",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478911,
+            "title": "搜图导航",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.91sotu.com.png",
+            "url": "https://www.91sotu.com/",
+            "description": "汇集海量图片资源，一键搜索轻松获取高清素材。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478912,
+            "title": "黑导航",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/heidh.com.png",
+            "url": "https://heidh.com/",
+            "description": "一站式黑科技资源导航，聚合全网实用工具与精品网站。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478913,
+            "title": "拜拜导航",
+            "icon": "https://favicon.im/88sheji.cn",
+            "url": "https://www.88sheji.cn/",
+            "description": "专业设计资源导航站，汇集海量灵感与实用工具。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478914,
+            "title": "美工吧",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.meigong8.com.png",
+            "url": "https://www.meigong8.com/",
+            "description": "专业美工教程与设计资源分享平台，助你轻松提升设计技能。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478933,
+        "title": "it技术导航",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478934,
+            "title": "技术导航网",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.jishu5.com.png",
+            "url": "https://www.jishu5.com/",
+            "description": "技术导航网：精选优质技术资源，一站发现编程开发必备工具与教程。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478935,
+            "title": "vipbic导航",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.vipbic.com.png",
+            "url": "https://www.vipbic.com/discover",
+            "description": "VIPBIC导航：精选优质网站，一站式快速访问常用资源。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478936,
+            "title": "苦心ios导航",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/93665.xin.png",
+            "url": "https://93665.xin/",
+            "description": "最全最实用的iOS应用导航，一站解决你的下载需求。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478937,
+            "title": "前端导航",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/lee.js.org.png",
+            "url": "https://lee.js.org/My-Nav/FrontEnd/",
+            "description": "前端开发者必备资源导航，汇集各类工具、框架与学习资料。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478942,
+        "title": "AI工具导航",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478975,
+            "title": "AIBase",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.aibase.com.png",
+            "url": "https://www.aibase.com/zh",
+            "langUrl": "https://www.aibase.com/zh",
+            "description": "人工智能工具发现与评测的导航平台"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478978,
+            "title": "ToolAI",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/toolai.io.png",
+            "url": "https://www.toolai.io/zh",
+            "langUrl": "https://www.toolai.io/zh",
+            "description": "人工智能工具的导航网站"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478944,
+            "title": "AI工具集官网",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/ai-bot.cn.png",
+            "url": "https://ai-bot.cn/",
+            "description": "探索AI工具集官网，发现实用AI工具，提升效率与创造力。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478945,
+            "title": "AI工具箱",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.aiodt.com.png",
+            "url": "https://www.aiodt.com/",
+            "description": "AI工具箱，一站式聚合海量AI工具，助您高效解决工作与创作难题。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478980,
+        "title": "办公学习导航",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478981,
+            "title": "典籍导航",
+            "icon": "https://favicon.im/m.505dh.com",
+            "url": "http://m.505dh.com/",
+            "description": "提供经典古籍在线查询与阅读，助力便捷获取中华传统文化知识。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478982,
+            "title": "图钉办公导航",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.tudingyy.com.png",
+            "url": "https://www.tudingyy.com/",
+            "description": "一站式办公资源导航，海量工具与模板助力高效办公。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478986,
+            "title": "办公人导航",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.bgrdh.com.png",
+            "url": "https://www.bgrdh.com/",
+            "description": "专注办公效率提升，聚合海量实用工具与资源，助你高效工作。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478988,
+            "title": "学吧导航",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.xue8nav.com.png",
+            "url": "https://www.xue8nav.com/",
+            "description": "学吧导航，优质学习资源一站式发现与分享平台。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478992,
+        "title": "图片资源导航",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478993,
+            "title": "灵感导航",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.jusotu.com.png",
+            "url": "https://www.jusotu.com/",
+            "description": "灵感导航，发现创意的起点，汇聚海量设计资源与灵感启发。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526478995,
+        "title": "影视导航",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526478997,
+            "title": "BT磁力搜索",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.cilimiao.cn.png",
+            "url": "https://www.cilimiao.cn/",
+            "description": "BT磁力搜索，提供海量磁力链接资源，支持快速精准查找。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478998,
+            "title": "迅雷磁力导航",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/xunleis.cc.png",
+            "url": "https://xunleis.cc/",
+            "description": "一站式磁力链接搜索引擎，聚合全网资源，轻松发现热门影视与下载内容。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526478999,
+            "title": "安逸影视导航",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/anee.cc.png",
+            "url": "https://anee.cc/",
+            "description": "安逸影视导航，海量资源精准分类，一站直达心仪影片。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479000,
+            "title": "一流影视导航",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/16ys.top.png",
+            "url": "https://16ys.top/",
+            "description": "发现全球一流影视资源，专业导航带你直达精彩内容。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526479005,
+        "title": "电子书导航",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796586041220,
+            "title": "熊猫搜索导航",
+            "icon": "assets/logo/xmsoushu.com.ico",
+            "url": "https://xmsoushu.com/",
+            "description": "电子书与学习资源聚合搜索导航"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526479013,
+        "title": "音乐导航",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526479014,
+            "title": "zaimusic音乐导航",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.zaimusic.cn.png",
+            "url": "http://www.zaimusic.cn/",
+            "description": "专业音乐导航站，精选全网优质音乐资源，助你快速找到心仪歌曲。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526479008,
+        "title": "AGC导航",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526479009,
+            "title": "ACG导航",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.acgdh.top.png",
+            "url": "https://www.acgdh.top/",
+            "description": "一站式ACG资源导航，轻松发现动漫、游戏、漫画等优质内容。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479010,
+            "title": "次元狗",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/acgdog.com.png",
+            "url": "https://acgdog.com/",
+            "description": "汇聚热门动漫资源，提供免费高清在线观看与下载。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479012,
+            "title": "Mio导航",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/nav.kasuie.cc.png",
+            "url": "https://nav.kasuie.cc/",
+            "description": "Mio导航：简洁高效的个人网址导航，轻松定制你的专属上网起点。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796586041357,
+            "title": "AniFun",
+            "icon": "assets/logo/anifun.cn.jpg",
+            "url": "https://anifun.cn/",
+            "description": "动漫与 ACG 资源导航"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526479015,
+        "title": "其他导航",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526479016,
+            "title": "Boomcatcher",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/boomcatcher.com.png",
+            "url": "https://boomcatcher.com/",
+            "description": "虚拟游乐园！小众好玩摸鱼网址导航"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479017,
+            "title": "BlogDo导航",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.blog.do.png",
+            "url": "https://www.blog.do/",
+            "description": "国内权威的博客与站长资源导航站"
+          }
+        ]
+      }
+    ],
+    "emoji": "🧭"
+  },
+  {
+    "type": "folder",
+    "addDate": 1718526479018,
+    "title": "资讯媒体",
+    "children": [
+      {
+        "type": "folder",
+        "addDate": 1718526479019,
+        "title": "个人网站",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526479029,
+            "title": "蓝衫科技",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.bluelsqkj.com.png",
+            "url": "https://www.bluelsqkj.com/zh_cn/%e5%8d%9a%e5%ae%a2/",
+            "langUrl": "https://www.bluelsqkj.com/zh_cn/%e5%8d%9a%e5%ae%a2/",
+            "description": "蓝衫科技博客，分享前沿技术见解与行业动态，助力科技从业者成长。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479022,
+            "title": "一网一匠",
+            "icon": "https://favicon.im/ywyj.cn",
+            "url": "https://ywyj.cn/",
+            "description": "汇聚匠心工艺，一站式打造品质家居生活。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479023,
+            "title": "有趣的开源社区",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/hellogithub.com.png",
+            "url": "https://hellogithub.com/",
+            "description": "发现和分享有趣的开源项目，让技术爱好者轻松探索优质代码。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479024,
+            "title": "ABABTOOLS",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/ababtools.com.png",
+            "url": "https://ababtools.com/",
+            "description": "AI工具一站尽享，提升效率，轻松玩转智能创作。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1718526479035,
         "title": "自媒体网站",
         "children": [
           {
             "type": "link",
-            "addDate": 1718526478994,
+            "addDate": 1718526479036,
             "title": "小众软件",
-            "icon": "assets/logo/www.appinn.com.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.appinn.com.png",
             "url": "https://www.appinn.com/",
             "description": "发现、分享有趣实用的免费软件与手机应用。"
           },
           {
             "type": "link",
-            "addDate": 1718526478995,
+            "addDate": 1718526479037,
             "title": "Topbook",
-            "icon": "assets/logo/topbook.cc.png",
+            "icon": "https://favicon.im/topbook.cc",
             "url": "https://topbook.cc/",
             "description": "专注于提升个人与团队效率的数字工具与技巧分享平台"
           },
           {
             "type": "link",
-            "addDate": 1718526478996,
+            "addDate": 1718526479038,
             "title": "少数派",
-            "icon": "assets/logo/sspai.com.png",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/sspai.com.png",
             "url": "https://sspai.com/",
             "description": "发现优质应用，打造高效数字生活指南"
           }
         ]
       }
-    ]
+    ],
+    "emoji": "📰"
   },
   {
     "type": "folder",
-    "addDate": 1718526478997,
-    "title": "趣味网站",
-    "emoji": "🎮",
+    "addDate": 1718526479039,
+    "title": "休闲娱乐",
     "children": [
       {
-        "type": "link",
-        "addDate": 1718526478998,
-        "title": "FUUN.FUN",
-        "icon": "assets/logo/fuun.fun.png",
-        "url": "https://fuun.fun/",
-        "description": "FUUN.FUN：发现创意灵感，探索设计美学与实用工具。"
+        "type": "folder",
+        "addDate": 1796582418648,
+        "title": "打开就玩",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796582215881,
+            "title": "Poki",
+            "icon": "assets/logo/poki.cn.png",
+            "url": "https://poki.com/zh",
+            "langUrl": "https://poki.com/zh",
+            "description": "两万多个免费网页小游戏，打开即玩"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215920,
+            "title": "塔防小游戏",
+            "icon": "assets/logo/www.tafang123.com.png",
+            "url": "http://www.tafang123.com/zh/",
+            "langUrl": "http://www.tafang123.com/zh/",
+            "description": "能玩一天的塔防网页小游戏"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479058,
+            "title": "OL Puzzle",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.olpuzzle.com.png",
+            "url": "https://www.olpuzzle.com/zh",
+            "langUrl": "https://www.olpuzzle.com/zh",
+            "description": "在线免费拼图游戏 (OL Puzzle) 是一个提供大量精选优质免费在线拼图游戏的平台。它致力于为用户提供智趣无限的拼图体验，用户可以在平台上制作、玩、分享拼图，并与其他用户竞争。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215902,
+            "title": "小霸王游戏机",
+            "icon": "assets/logo/www.yikm.net.png",
+            "url": "https://www.yikm.net",
+            "description": "经典小霸王游戏在线玩，找回童年乐趣"
+          }
+        ]
       },
       {
-        "type": "link",
-        "addDate": 1718526478999,
-        "title": "书签地球",
-        "icon": "assets/logo/www.bookmarkearth.cn.png",
-        "url": "https://www.bookmarkearth.cn/",
-        "description": "书签地球：汇集全球用户分享的优质书签，轻松发现与收藏实用网页资源。"
+        "type": "folder",
+        "addDate": 1796582419045,
+        "title": "脑筋挑战",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796582215956,
+            "title": "数独 Sudoku",
+            "icon": "assets/logo/sudoku.com.png",
+            "url": "https://sudoku.com/zh",
+            "description": "免费在线数独，多难度与每日挑战"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215789,
+            "title": "中国省份猜一猜",
+            "icon": "assets/logo/shengfen.top.png",
+            "url": "https://shengfen.top",
+            "description": "看地图猜省份，测试你对国内地理的熟悉度"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215993,
+            "title": "SBTI 人格测试",
+            "icon": "assets/logo/www.sbti.sbs.png",
+            "url": "https://www.sbti.sbs",
+            "description": "玩梗版人格测试，十几道题出一份报告"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215938,
+            "title": "找到隐藏的牛",
+            "icon": "assets/logo/findtheinvisiblecow.com.png",
+            "url": "https://findtheinvisiblecow.com",
+            "description": "靠声音判断隐藏的牛在哪里的小游戏"
+          }
+        ]
       },
       {
-        "type": "link",
-        "addDate": 1718526479000,
-        "title": "NASA",
-        "icon": "assets/logo/images.nasa.gov.png",
-        "url": "https://images.nasa.gov/",
-        "description": "探索宇宙奇观，NASA官方图片库免费下载高清影像。"
+        "type": "folder",
+        "addDate": 1796582421979,
+        "title": "沉浸模拟",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526479044,
+            "title": "GeoFS",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.geo-fs.com.png",
+            "url": "https://www.geo-fs.com/",
+            "description": "在浏览器中飞遍全球，免费体验真实地理环境的飞行模拟器。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479046,
+            "title": "Drive & Listen",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/drivenlisten.com.png",
+            "url": "https://drivefromhome.com/",
+            "description": "模拟真实驾驶，边开车边听各地电台，体验全球风景。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215826,
+            "title": "无人机模拟飞行",
+            "icon": "assets/logo/start.dji.com.png",
+            "url": "https://start.dji.com",
+            "description": "大疆官方网页版无人机模拟飞行"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215844,
+            "title": "模拟黑客电脑",
+            "icon": "assets/logo/geektyper.com.jpg",
+            "url": "https://geektyper.com",
+            "description": "把桌面伪装成黑客电影里的滚屏界面"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796582420674,
+        "title": "环游视界",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1796582215698,
+            "title": "AirPano",
+            "icon": "assets/logo/www.airpano.com.png",
+            "url": "https://www.airpano.com",
+            "description": "全球热门景点的 360 度全景图与全景视频"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479061,
+            "title": "WindowSwap",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.window-swap.com.png",
+            "url": "https://www.window-swap.com/",
+            "description": "分享来自世界各地的真实窗户景观"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479048,
+            "title": "全球高清实况摄像头",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.camscape.com.png",
+            "url": "https://www.camscape.com/showing/cityscapes/",
+            "description": "足不出户，通过高清摄像头实时欣赏全球各大城市的街景风光。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215715,
+            "title": "核弹地图 NUKEMAP",
+            "icon": "assets/logo/nuclearsecrecy.com.png",
+            "url": "https://nuclearsecrecy.com/nukemap",
+            "description": "在真实地图上可视化核弹爆炸的影响范围"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796582425531,
+        "title": "摸鱼解压",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526479043,
+            "title": "沙雕新闻",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/shadiao.plus.png",
+            "url": "https://shadiao.plus/",
+            "description": "汇集全球奇葩趣闻，每日更新，让你笑出腹肌的沙雕新闻集散地。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215863,
+            "title": "今日热榜",
+            "icon": "assets/logo/tophub.today.png",
+            "url": "https://tophub.today",
+            "description": "全网新闻与平台热搜榜的聚合页"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479050,
+            "title": "神奇海螺",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/x.magiconch.com.png",
+            "url": "https://x.magiconch.com/",
+            "description": "一键生成带「电子包浆」的梗图"
+          },
+          {
+            "type": "link",
+            "addDate": 1796581935393,
+            "title": "纪妖",
+            "icon": "assets/logo/www.cbaigui.com.png",
+            "url": "https://www.cbaigui.com/",
+            "description": "收集中国古今神仙妖怪的图鉴网站"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796582419895,
+        "title": "手工与创意",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526479057,
+            "title": "PaperTexture",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/papertexture.io.png",
+            "url": "https://papertexture.io/zh",
+            "langUrl": "https://papertexture.io/zh",
+            "description": "PaperTexture 是一款 AI 驱动的复古纸张背景在线生成器，旨在帮助设计师和创作者快速生成各种风格的高质量纸张纹理图片。"
+          },
+          {
+            "type": "link",
+            "addDate": 1796582215751,
+            "title": "中国制霸生成器",
+            "icon": "assets/logo/lab.magiconch.com.png",
+            "url": "https://lab.magiconch.com/china-ex",
+            "description": "生成自己的足迹地图，看你去过哪些省份"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479052,
+            "title": "Origami-Club",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/cn.origami-club.com.png",
+            "url": "http://cn.origami-club.com/",
+            "description": "Origami-Club是一个折纸教学平台，为全球折纸爱好者提供丰富的学习资源和交流空间。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479054,
+            "title": "Fold 'N Fly",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.foldnfly.com.png",
+            "url": "https://www.foldnfly.com/",
+            "description": "FoldNFly是一个专注于纸飞机设计与折叠教学的专业网站，自2008年起步以来，已发展成为全球纸飞机爱好者必备的在线资源库。"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "addDate": 1796582421910,
+        "title": "实用小玩意",
+        "children": [
+          {
+            "type": "link",
+            "addDate": 1718526479063,
+            "title": "识鸟",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/birdfinder.app.png",
+            "url": "https://birdfinder.app/zh",
+            "langUrl": "https://birdfinder.app/zh",
+            "description": "免费AI鸟类识别工具 | 上传图片，秒速识别上万种鸟类"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479064,
+            "title": "地铁通",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/www.metroman.cn.png",
+            "url": "https://www.metroman.cn/",
+            "description": "中国50+城市地铁线路查询与换乘规划指南"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479065,
+            "title": "To Be Live（活着呢）",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/to-be-live.me.png",
+            "url": "https://to-be-live.me/login",
+            "description": "To Be Live（活着呢）：极简开源独居安全签到应用，让独居者每天轻松签到报平安，告别失联焦虑。"
+          },
+          {
+            "type": "link",
+            "addDate": 1718526479059,
+            "title": "MyNoise",
+            "icon": "https://www.meowtool.com/miaonav/assets/logo/mynoise.net.png",
+            "url": "https://mynoise.net/",
+            "description": "MyNoise 是一个提供定制化环境音的网站"
+          }
+        ]
       }
-    ]
+    ],
+    "emoji": "🎮"
   }
 ]

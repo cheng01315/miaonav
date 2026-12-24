@@ -533,11 +533,13 @@ class FaviconService:
                                "(KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36"
             })
         self.api_endpoints = [
-            "https://www.google.com/s2/favicons?domain={}&sz=256",
-            "https://api.faviconkit.com/{}/256",
+            # 国内可用优先（favicon.im 对 .cn 域名效果好，yandex / icon.horse 国内直连通）
+            "https://favicon.im/{}",
             "https://favicon.yandex.net/favicon/{}/256",
-            "https://icons.duckduckgo.com/ip3/{}.ico",
             "https://icon.horse/icon/{}",
+            # 国外源放后面（国内可能被墙，超时短、快速跳过）
+            "https://icons.duckduckgo.com/ip3/{}.ico",
+            "https://www.google.com/s2/favicons?domain={}&sz=256",
         ]
         self.log_callback = log_callback
 
@@ -548,18 +550,27 @@ class FaviconService:
             print(msg)
 
     def get_favicon_url(self, domain):
-        """尝试多个公共 API 获取图标二进制内容，成功返回 (url, content)。"""
+        """尝试多个公共 API 获取图标二进制内容，成功返回 (url, content)。
+        国内可用源排前面（超时 10s），国外源排后面（超时 5s，被墙时快速跳过）。"""
         if self.session is None:
             return None, None
-        for api_url in self.api_endpoints:
+        domestic = 3  # 前 3 个为国内可用源
+        for i, api_url in enumerate(self.api_endpoints):
             try:
                 url = api_url.format(domain)
-                resp = self.session.get(url, timeout=10)
+                timeout = 10 if i < domestic else 5
+                resp = self.session.get(url, timeout=timeout)
                 if resp.status_code == 200 and len(resp.content) > 0:
                     content = resp.content
                     ctype = resp.headers.get("content-type", "").lower()
-                    # 大小不作为过滤条件：小于 70KB 的图标一律正常下载；
-                    # 仅当响应既不是图片类型、内容也不像图片二进制时才跳过（防错误页）
+                    # 大小不作为常规过滤条件：小于 70KB 的图标一律正常下载；
+                    # 仅当响应既不是图片类型、内容也不像图片二进制时才跳过（防错误页）。
+                    # 例外：≤ 70 字节的"图片"是 1x1 透明占位图（faviconkit 失效后返回的
+                    # 就是这种），不是真图标——跳过它继续试下一个 API，
+                    # 否则 download_one 会把它当"过小"丢弃并误判整个域名下载失败。
+                    if len(content) <= 70:
+                        self.log(f"跳过占位图: {domain} ({len(content)} 字节) {api_url.split('/')[2]}")
+                        continue
                     if "image" in ctype or "octet-stream" in ctype or self._is_image_bytes(content):
                         return url, content
                     self.log(f"跳过非图片内容: {domain} ({ctype or '未知类型'}, {len(content)} 字节)")

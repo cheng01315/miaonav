@@ -30,6 +30,11 @@
 - 内置百度 / 腾讯翻译，增量翻译生成 `pintree.en.json`（边翻边落盘、中断可续翻）
 <<<<<<< HEAD
 - 提供中文界面版（`Website navigation tool.py`）与英文界面版（`Website navigation tool EN.py`），两者功能完全一致
+
+**其他**
+
+=======
+>>>>>>> 02bac6d959ad3c5c9a70ef47ce184a888324b2f4
 - 完善的 SEO 标签（canonical / Open Graph / Twitter Card）
 
 ---
@@ -121,6 +126,12 @@ python "Website navigation tool/Website navigation tool EN.py"
 ---
 
 ## 四、更新日志
+
+### V2.1.1（2026-12-24）
+
+- **图标下载 bug 修复**：`api.faviconkit.com` 已失效（对所有域名 301 到 70 字节 1×1 透明占位图），原代码将其当作有效图标返回，`download_one` 判定 `size ≤ 70` 后直接判整域名失败、不再尝试后续 API。修复：① 从 `api_endpoints` 移除失效的 faviconkit；② `get_favicon_url` 中对 ≤70 字节的「图片」识别为占位图，跳过并继续尝试下一个 API（yandex / icon.horse 有真图可用）
+- **图标下载源重排**：国内可用源（favicon.im / yandex / icon.horse）排前面，国外源（duckduckgo / google）排后面；国内源超时 10s、国外源超时 5s，被墙时快速跳过不空等
+- 新增 `download_icons.py`：headless 批量下载脚本，无需启动 GUI，直接对 `pintree.json` 全量数据跑图标下载（支持 `--force` 强制重下、`--limit N` 限批调试）
 
 ### V2.1.0（2026-09-24）
 

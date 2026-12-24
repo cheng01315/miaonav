@@ -278,9 +278,9 @@
         : 'Failed to load data. Please open via a local HTTP server (not by double-clicking file://).',
     };
 
-    /* emoji：直接取 folder 数据自带的 emoji 字段（Excel 维护、导出进 JSON）。
-       json 的每个 folder 都带 emoji（中/英一致），无需也不应再用「分类名→图标」
-       的中文查表回退——那会让英文数据失配，且与 json 数据源不一致。 */
+    /* emoji：直接取 folder 数据自带的 emoji 字段（Excel 维护、写进数据库）。
+       每个 folder 都带 emoji（中/英一致），无需也不应再用「分类名→图标」
+       的中文查表回退——那会让英文数据失配，且与数据库数据源不一致。 */
     function catIcon(cat) {
       return (cat && cat.emoji) || '📁';
     }
@@ -821,13 +821,36 @@
       else applyLightTheme();
     });
 
+    /* ================= 案例展示过滤（不全量展示） ================= */
+    // 每个叶子分类最多展示的链接数；设为 0 或负数则恢复全量展示
+    const SHOWCASE_MAX_LINKS = 5;
+    function applyShowcaseFilter(data) {
+      if (!SHOWCASE_MAX_LINKS || SHOWCASE_MAX_LINKS < 0) return data;
+      const trim = (node) => {
+        if (node.type !== 'folder') return node;
+        const kept = [];
+        let linkCount = 0;
+        for (const child of node.children || []) {
+          const t = trim(child);
+          if (t.type === 'folder') {
+            if (t.children && t.children.length) kept.push(t);  // 空分类自动隐藏
+          } else if (linkCount < SHOWCASE_MAX_LINKS) {
+            kept.push(t);
+            linkCount++;
+          }
+        }
+        return { ...node, children: kept };
+      };
+      return data.map(trim).filter(f => f.children && f.children.length);
+    }
+
     /* ================= 数据加载（仅一次） ================= */
     document.addEventListener('DOMContentLoaded', () => {
-      fetch('json/pintree.json')
+      fetch('https://www.meowtool.com/miaonav/api/pintree.php?lang=zh_CN')
         .then(response => response.json())
         .then(data => {
           document.getElementById('loading-spinner').style.display = 'none';
-          topLevelData = data;
+          topLevelData = applyShowcaseFilter(data);
 
           buildSidebarNav();
           renderHome();
